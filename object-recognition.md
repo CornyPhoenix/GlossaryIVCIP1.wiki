@@ -4,6 +4,6 @@ _See_ [Objekterkennung](objekterkennung)
 
 ***
 
-* [See all](Home)
+* [Go to Overview](Home)
 * Previous: [Natürlichsprachliche Beschreibung](natuerlichsprachliche-beschreibung)
 * Next: [Objekterkennung](objekterkennung)

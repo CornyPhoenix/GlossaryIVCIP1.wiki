@@ -5,6 +5,7 @@ Maschinensehen beschreibt einen generelleren Begriff für das ganze Feld; beinha
 
 ***
 
-* [See all](Home)
+* [Go to Overview](Home)
+* See also [Kognitionswissenschaft](kognitionswissenschaft)
 * Previous: [Korrespondenzproblem](korrespondenzproblem)
 * Next: [Mehrdeutige Sensor-Antwort](mehrdeutige-sensor-antwort)

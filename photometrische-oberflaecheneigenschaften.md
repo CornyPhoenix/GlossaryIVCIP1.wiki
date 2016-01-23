@@ -7,6 +7,6 @@ Photometrische Oberflächeneigenschaften die Möglichkeit einer Oberfläche um L
 
 ***
 
-* [See all](Home)
+* [Go to Overview](Home)
 * Previous: [Octree](octree)
 * Next: [Pixel](pixel)

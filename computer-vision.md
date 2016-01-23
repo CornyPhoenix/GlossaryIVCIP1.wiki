@@ -4,6 +4,6 @@ _See_ [Maschinensehen](maschinensehen)
 
 ***
 
-* [See all](Home)
+* [Go to Overview](Home)
 * Previous: [Bildverstehen](bildverstehen)
 * Next: [Farbmodelle](farbmodelle)

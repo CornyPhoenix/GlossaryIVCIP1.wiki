@@ -6,6 +6,8 @@ Spektrum ein bestimmter Farbkanal, also etwa „Rot“ oder eine andere Farbe, �
 
 ***
 
-* [See all](Home)
+* [Go to Overview](Home)
+* See also [Multispektrale Bilder](multispektrale-bilder)
+* See also [RGB](rgb)
 * Previous: [Sobel-Operator](sobel-operator)
 * Next: [Szene](szene)

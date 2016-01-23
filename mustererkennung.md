@@ -5,6 +5,6 @@ Mustererkennung beschreibt Objektklassifizierung basierend auf Vektoren. Es ist 
 
 ***
 
-* [See all](Home)
+* [Go to Overview](Home)
 * Previous: [Multispektrale Bilder](multispektrale-bilder)
 * Next: [NCS*](ncs)

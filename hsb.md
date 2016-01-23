@@ -4,6 +4,6 @@ HSB ([Farbmodell](farbmodelle)) steht für Farbwert (Hue), Sättigung (Saturatio
 
 ***
 
-* [See all](Home)
+* [Go to Overview](Home)
 * Previous: [Farbmodelle](farbmodelle)
 * Next: [Intensität von Sensorsignalen](intensitaet-von-sensorsignalen)

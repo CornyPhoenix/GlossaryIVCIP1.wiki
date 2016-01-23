@@ -5,6 +5,7 @@ Pixel ist die Zelle eines [Bildes](bild) (Picture Cell).
 
 ***
 
-* [See all](Home)
+* [Go to Overview](Home)
+* See also [Schattierung](schattierung)
 * Previous: [Photometrische Oberflächeneigenschaften](photometrische-oberflaecheneigenschaften)
 * Next: [RGB](rgb)

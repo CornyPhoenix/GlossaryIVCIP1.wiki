@@ -4,6 +4,7 @@ _There is no content for Szeneninterpretation yet!_
 
 ***
 
-* [See all](Home)
+* [Go to Overview](Home)
+* See also [Bildverstehen](bildverstehen)
 * Previous: [Szene](szene)
 * Next: [YUV](yuv)

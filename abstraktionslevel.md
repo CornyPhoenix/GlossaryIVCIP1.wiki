@@ -5,5 +5,5 @@ Abstraktionslevel bestehen aus Wissenslevel, algorithmischem Level und Implement
 
 ***
 
-* [See all](Home)
+* [Go to Overview](Home)
 * Next: [Aufgabenorientierung](aufgabenorientierung)

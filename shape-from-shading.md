@@ -5,6 +5,6 @@ Shape-from-Shading ist ein Verfahren um eine Höhenkarte oder eine Form anhand e
 
 ***
 
-* [See all](Home)
+* [Go to Overview](Home)
 * Previous: [Shading](shading)
 * Next: [Sobel-Operator](sobel-operator)

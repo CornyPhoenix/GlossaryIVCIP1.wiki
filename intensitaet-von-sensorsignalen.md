@@ -5,6 +5,6 @@ Intensität von Sensorsignalen ist abhängig von Ort auf der Sensorebene, der Ze
 
 ***
 
-* [See all](Home)
+* [Go to Overview](Home)
 * Previous: [HSB](hsb)
 * Next: [JPEG](jpeg)

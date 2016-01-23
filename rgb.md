@@ -4,6 +4,7 @@ RGB steht für die [Spektren](spektrum) Rot (575 nm), Grün (535 nm) und Blau (4
 
 ***
 
-* [See all](Home)
+* [Go to Overview](Home)
+* See also [Multispektrale Bilder](multispektrale-bilder)
 * Previous: [Pixel](pixel)
 * Next: [Rekonstruktion und Interpretation](rekonstruktion-und-interpretation)

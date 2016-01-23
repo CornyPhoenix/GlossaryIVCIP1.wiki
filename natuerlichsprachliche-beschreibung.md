@@ -5,6 +5,7 @@ Natürlichsprachliche Beschreibung ist das Schildern einer Situation in Prosa.
 
 ***
 
-* [See all](Home)
+* [Go to Overview](Home)
+* See also [Bildverstehen](bildverstehen)
 * Previous: [Natürliche Bilder](natuerliche-bilder)
 * Next: [Object Recognition](object-recognition)

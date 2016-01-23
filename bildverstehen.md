@@ -7,6 +7,7 @@ Bildverstehen ist das Berechnen der Bedeutung von Bildern, z.B. [Objekterkennung
 
 ***
 
-* [See all](Home)
+* [Go to Overview](Home)
+* See also [Maschinensehen](maschinensehen)
 * Previous: [Bildverarbeitung](bildverarbeitung)
 * Next: [Computer Vision](computer-vision)

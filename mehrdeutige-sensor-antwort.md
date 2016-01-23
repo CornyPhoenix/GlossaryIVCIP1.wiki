@@ -6,6 +6,6 @@ _There is no content for Mehrdeutige Sensor-Antwort yet!_
 
 ***
 
-* [See all](Home)
+* [Go to Overview](Home)
 * Previous: [Maschinensehen](maschinensehen)
 * Next: [Motion Tracking](motion-tracking)

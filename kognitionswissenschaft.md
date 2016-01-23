@@ -5,6 +5,6 @@ Kognitionswissenschaft ist eine biologische Disziplin um mithilfe empirischer Mo
 
 ***
 
-* [See all](Home)
+* [Go to Overview](Home)
 * Previous: [Kantenerkennung](kantenerkennung)
 * Next: [Korrespondenzproblem](korrespondenzproblem)

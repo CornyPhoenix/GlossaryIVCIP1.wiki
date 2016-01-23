@@ -7,6 +7,6 @@ Bildformation beschreibt die Ermittlung von Bildern, z.B. [Natürliche Bilder](n
 
 ***
 
-* [See all](Home)
+* [Go to Overview](Home)
 * Previous: [Bildanalyse](bildanalyse)
 * Next: [Bildverarbeitung](bildverarbeitung)

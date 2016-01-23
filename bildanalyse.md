@@ -5,6 +5,8 @@ Bildanalyse ist das Berechnen von Bildkomponenten und deren Eigenschaften, z.B. 
 
 ***
 
-* [See all](Home)
+* [Go to Overview](Home)
+* See also [Maschinensehen](maschinensehen)
+* See also [Mustererkennung](mustererkennung)
 * Previous: [Bild](bild)
 * Next: [Bildformation](bildformation)

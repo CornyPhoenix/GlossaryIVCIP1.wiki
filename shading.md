@@ -4,6 +4,6 @@ _See_ [Schattierung](schattierung)
 
 ***
 
-* [See all](Home)
+* [Go to Overview](Home)
 * Previous: [Schattierung](schattierung)
 * Next: [Shape-from-Shading](shape-from-shading)

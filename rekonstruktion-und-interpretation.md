@@ -5,6 +5,6 @@ Rekonstruktion und Interpretation sind Computer-interne Beschreibungen einer [Sz
 
 ***
 
-* [See all](Home)
+* [Go to Overview](Home)
 * Previous: [RGB](rgb)
 * Next: [Scharr-Operator](scharr-operator)

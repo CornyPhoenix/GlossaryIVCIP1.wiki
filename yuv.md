@@ -4,5 +4,5 @@ YUV ist das bei [JPEG](jpeg) verwendete [Farbmodell](farbmodelle), bestehend aus
 
 ***
 
-* [See all](Home)
+* [Go to Overview](Home)
 * Previous: [Szeneninterpretation](szeneninterpretation)
