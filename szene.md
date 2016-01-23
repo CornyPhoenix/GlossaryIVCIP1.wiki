@@ -1,5 +1,5 @@
 # Szene
-> tagged with: [`#BV1`](tags/BV1)
+> tagged with: [`#BV1`](BV1)
 
 Szene ist eine Sektion der realen Welt.  
 

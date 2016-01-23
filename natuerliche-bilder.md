@@ -1,5 +1,5 @@
 # Natürliche Bilder
-> tagged with: [`#BV1`](tags/BV1)
+> tagged with: [`#BV1`](BV1)
 
 Natürliche Bilder werden durch Illuminierung einer Oberfläche und der Messung der entstehenden Reflektionen aufgenommen.  
 

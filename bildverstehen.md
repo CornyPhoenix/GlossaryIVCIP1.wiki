@@ -1,5 +1,5 @@
 # Bildverstehen
-> tagged with: [`#BV1`](tags/BV1)
+> tagged with: [`#BV1`](BV1)
 
 Bildverstehen ist das Berechnen der Bedeutung von Bildern, z.B. [Objekterkennung](objekterkennung), [Szeneninterpretation](szeneninterpretation) und der [natürlichsprachlichen Beschreibung](natuerlichsprachliche-beschreibung).  
 
