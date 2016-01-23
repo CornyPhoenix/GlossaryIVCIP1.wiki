@@ -1,0 +1,10 @@
+# Schattierung
+> tagged with: `#BV1`
+
+Schattierung ist der Grauwert eines [Pixels](pixel), welchen dieser einnimmt, um  
+
+***
+
+* [See all](Home)
+* Previous: [Scharr-Operator](scharr-operator)
+* Next: [Shading](shading)

@@ -1,10 +1,12 @@
 # Bildverstehen
-> tagged with: `BV1`
+> tagged with: `#BV1`
 
-Bildverstehen ist das Berechnen der Bedeutung von Bildern, z.B. [Objekterkennung](objekterkennung), [Szeneninterpretation](szeneninterpretation) und der [natürlichsprachlichen Beschreibung](natuerlichsprachliche-beschreibung). Es erinnert an das Verstehen eines Stummfilms: es beruht auf Allgemeinwissen und wahrgenommenen Emotionen.  
+Bildverstehen ist das Berechnen der Bedeutung von Bildern, z.B. [Objekterkennung](objekterkennung), [Szeneninterpretation](szeneninterpretation) und der [natürlichsprachlichen Beschreibung](natuerlichsprachliche-beschreibung).  
+
+![process](img/process.png)
 
 ***
 
 * [See all](Home)
-* [See previous: Bildverarbeitung](bildverarbeitung)
-* [See next: Computer Vision](computer-vision)
+* Previous: [Bildverarbeitung](bildverarbeitung)
+* Next: [Computer Vision](computer-vision)

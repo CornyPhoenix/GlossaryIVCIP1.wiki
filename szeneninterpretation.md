@@ -5,4 +5,5 @@ _There is no content for Szeneninterpretation yet!_
 ***
 
 * [See all](Home)
-* [See previous: Sobel-Operator](sobel-operator)
+* Previous: [Szene](szene)
+* Next: [YUV](yuv)

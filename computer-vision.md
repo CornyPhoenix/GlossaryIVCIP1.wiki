@@ -5,5 +5,5 @@ _See_ [Maschinensehen](maschinensehen)
 ***
 
 * [See all](Home)
-* [See previous: Bildverstehen](bildverstehen)
-* [See next: Kantenerkennung](kantenerkennung)
+* Previous: [Bildverstehen](bildverstehen)
+* Next: [Farbmodelle](farbmodelle)
