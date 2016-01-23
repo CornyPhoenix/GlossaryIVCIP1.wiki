@@ -1,5 +1,9 @@
 # Bildanalyse
+> tagged with: `BV1`
 
-ist das Berechnen von Bildkomponenten und deren Eigenschaften, z.B. \glslink{kantenerkennung}{\ding{222}~\textbf{Kantenerkennung}}, \glslink{objektlokalisierung}{\ding{222}~\textbf{Objektlokalisierung}}, \glslink{motion-tracking}{\ding{222}~\textbf{Motion Tracking}}.  
+Bildanalyse ist das Berechnen von Bildkomponenten und deren Eigenschaften, z.B. [Kantenerkennung](kantenerkennung), [Objektlokalisierung](objektlokalisierung), [Motion Tracking](motion-tracking).  
 
-**** [See all](Home)
+***
+
+* [See all](Home)
+* [See next: Bildverarbeitung](bildverarbeitung)

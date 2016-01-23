@@ -1,5 +1,10 @@
 # Natürlichsprachliche Beschreibung
+> tagged with: `BV1`
 
-ist das Schildern einer Situation in Prosa.  
+Natürlichsprachliche Beschreibung ist das Schildern einer Situation in Prosa.  
 
-**** [See all](Home)
+***
+
+* [See all](Home)
+* [See previous: Mustererkennung](mustererkennung)
+* [See next: Object Recognition](object-recognition)

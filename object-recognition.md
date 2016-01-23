@@ -1,5 +1,9 @@
 # Object Recognition
 
-\textit{\seename} \glslink{objekterkennung}{\ding{222}~\textbf{Objekterkennung}}
+_See_ [Objekterkennung](objekterkennung)
 
-**** [See all](Home)
+***
+
+* [See all](Home)
+* [See previous: Natürlichsprachliche Beschreibung](natuerlichsprachliche-beschreibung)
+* [See next: Objekterkennung](objekterkennung)

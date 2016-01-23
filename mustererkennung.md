@@ -1,5 +1,10 @@
 # Mustererkennung
+> tagged with: `BV1`
 
-beschreibt Objektklassifizierung basierend auf Vektoren. Es ist ähnlich zu \glslink{bildanalyse}{\ding{222}~\textbf{Bildanalyse}}, aber auch auf andere Modalitäten anwendbar.  
+Mustererkennung beschreibt Objektklassifizierung basierend auf Vektoren. Es ist ähnlich zu [Bildanalyse](bildanalyse), aber auch auf andere Modalitäten anwendbar.  
 
-**** [See all](Home)
+***
+
+* [See all](Home)
+* [See previous: Motion Tracking](motion-tracking)
+* [See next: Natürlichsprachliche Beschreibung](natuerlichsprachliche-beschreibung)
