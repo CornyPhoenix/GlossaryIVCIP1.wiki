@@ -1,6 +1,6 @@
 # Farbmodelle
 
-Farbmodelle   
+Farbmodelle die in der Vorlesung behandelt wurden: [HSB](hsb), [RGB](rgb), [YUV](yuv) und [NCS*](ncs).  
 
 ***
 

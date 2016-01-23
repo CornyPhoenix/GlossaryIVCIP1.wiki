@@ -1,5 +1,5 @@
 # Natürlichsprachliche Beschreibung
-> tagged with: `#BV1`
+> tagged with: [`#BV1`](tags/BV1)
 
 Natürlichsprachliche Beschreibung ist das Schildern einer Situation in Prosa.  
 
