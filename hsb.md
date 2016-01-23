@@ -2,6 +2,8 @@
 
 HSB ([Farbmodell](farbmodelle)) steht für Farbwert (Hue), Sättigung (Saturation) und Helligkeit (Brightness).  
 
+
+
 ***
 
 * [Go to Overview](Home)

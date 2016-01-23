@@ -3,6 +3,8 @@
 
 Natürlichsprachliche Beschreibung ist das Schildern einer Situation in Prosa.  
 
+
+
 ***
 
 * [Go to Overview](Home)

@@ -3,6 +3,8 @@
 
 Schattierung ist der Grauwert eines [Pixels](pixel), welchen dieser einnimmt, um  
 
+
+
 ***
 
 * [Go to Overview](Home)

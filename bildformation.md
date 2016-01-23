@@ -5,6 +5,8 @@ Bildformation beschreibt die Ermittlung von Bildern, z.B. [Natürliche Bilder](n
 
 ![formation](img/formation.png)
 
+
+
 ***
 
 * [Go to Overview](Home)

@@ -3,6 +3,8 @@
 
 Abstraktionslevel bestehen aus Wissenslevel, algorithmischem Level und Implementationslevel.  
 
+
+
 ***
 
 * [Go to Overview](Home)

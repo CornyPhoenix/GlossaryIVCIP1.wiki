@@ -4,6 +4,8 @@ Spektrum ein bestimmter Farbkanal, also etwa „Rot“ oder eine andere Farbe, �
 
 ![spektrum](img/spektrum.png)
 
+
+
 ***
 
 * [Go to Overview](Home)

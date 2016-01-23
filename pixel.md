@@ -3,6 +3,8 @@
 
 Pixel ist die Zelle eines [Bildes](bild) (Picture Cell).  
 
+
+
 ***
 
 * [Go to Overview](Home)

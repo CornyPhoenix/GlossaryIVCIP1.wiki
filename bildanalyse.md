@@ -3,6 +3,8 @@
 
 Bildanalyse ist das Berechnen von Bildkomponenten und deren Eigenschaften, z.B. [Kantenerkennung](kantenerkennung), [Objektlokalisierung](objektlokalisierung), [Motion Tracking](motion-tracking).  
 
+
+
 ***
 
 * [Go to Overview](Home)

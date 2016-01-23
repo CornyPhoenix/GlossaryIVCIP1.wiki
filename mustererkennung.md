@@ -3,6 +3,8 @@
 
 Mustererkennung beschreibt Objektklassifizierung basierend auf Vektoren. Es ist ähnlich zu [Bildanalyse](bildanalyse), aber auch auf andere Modalitäten anwendbar.  
 
+
+
 ***
 
 * [Go to Overview](Home)

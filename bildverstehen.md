@@ -5,6 +5,8 @@ Bildverstehen ist das Berechnen der Bedeutung von Bildern, z.B. [Objekterkennung
 
 ![process](img/process.png)
 
+
+
 ***
 
 * [Go to Overview](Home)

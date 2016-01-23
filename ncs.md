@@ -4,6 +4,8 @@ NCS* ist ein [Farbmodell](farbmodelle), welches als Spindel dargestellt wird.
 
 ![ncs](img/ncs.png)
 
+
+
 ***
 
 * [Go to Overview](Home)
