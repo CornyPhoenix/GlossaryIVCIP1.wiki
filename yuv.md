@@ -1,4 +1,5 @@
 # YUV
+> tagged with: [`#BV1`](BV1)
 
 YUV ist das bei [JPEG](jpeg) verwendete [Farbmodell](farbmodelle), bestehend aus Helligkeit (16 Bit), Röte und Bläue (jeweils 8 Bit).  
 
@@ -8,4 +9,5 @@ YUV ist das bei [JPEG](jpeg) verwendete [Farbmodell](farbmodelle), bestehend aus
 
 * [Go to Overview](Home)
 * See also [Farbmodelle](farbmodelle)
-* Previous: [Szeneninterpretation](szeneninterpretation)
+* Previous: [Trianguläre Raster](triangulaere-raster)
+* Next: [Zeitliche Quantisierung](zeitliche-quantisierung)

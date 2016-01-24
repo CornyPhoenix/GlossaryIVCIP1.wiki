@@ -7,5 +7,5 @@ _There is no content for Scharr-Operator yet!_
 ***
 
 * [Go to Overview](Home)
-* Previous: [Rekonstruktion und Interpretation](rekonstruktion-und-interpretation)
+* Previous: [Räumliche Quantisierung](raeumliche-quantisierung)
 * Next: [Schattierung](schattierung)

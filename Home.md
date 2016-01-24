@@ -6,6 +6,8 @@
 ***
 
 * [Abstraktionslevel](abstraktionslevel)
+* [Aliasing](aliasing)
+* [Approximation](approximation)
 * [Aufgabenorientierung](aufgabenorientierung)
 
 
@@ -21,7 +23,14 @@
 
 ***
 
+* [CMYK](cmyk)
 * [Computer Vision](computer-vision)
+
+
+***
+
+* [Diskretisierung](diskretisierung)
+* [Druck-Farbmodelle](druck-farbmodelle)
 
 
 ***
@@ -31,12 +40,21 @@
 
 ***
 
+* [Grauwert-Quantisierung](grauwert-quantisierung)
+
+
+***
+
 * [HSB](hsb)
+* [HSI](hsi)
+* [HSV](hsv)
+* [Hexagonale Raster](hexagonale-raster)
 
 
 ***
 
 * [Intensität von Sensorsignalen](intensitaet-von-sensorsignalen)
+* [Interpolation](interpolation)
 
 
 ***
@@ -53,6 +71,7 @@
 
 ***
 
+* [MSE](mse)
 * [Maschinensehen](maschinensehen)
 * [Mehrdeutige Sensor-Antwort](mehrdeutige-sensor-antwort)
 * [Motion Tracking](motion-tracking)
@@ -83,8 +102,16 @@
 
 ***
 
+* [Quantisierung](quantisierung)
+
+
+***
+
 * [RGB](rgb)
+* [Raster](raster)
+* [Rechteckige Raster](rechteckige-raster)
 * [Rekonstruktion und Interpretation](rekonstruktion-und-interpretation)
+* [Räumliche Quantisierung](raeumliche-quantisierung)
 
 
 ***
@@ -92,6 +119,7 @@
 * [Scharr-Operator](scharr-operator)
 * [Schattierung](schattierung)
 * [Shading](shading)
+* [Shannons Abtasttheorem](shannons-abtasttheorem)
 * [Shape-from-Shading](shape-from-shading)
 * [Sobel-Operator](sobel-operator)
 * [Spektrum](spektrum)
@@ -101,7 +129,18 @@
 
 ***
 
+* [Treppeneffekt](treppeneffekt)
+* [Trianguläre Raster](triangulaere-raster)
+
+
+***
+
 * [YUV](yuv)
 
 
-*Last updated at 2016-01-23*
+***
+
+* [Zeitliche Quantisierung](zeitliche-quantisierung)
+
+
+*Last updated at 2016-01-24*

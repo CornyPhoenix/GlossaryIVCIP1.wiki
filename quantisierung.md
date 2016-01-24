@@ -1,0 +1,15 @@
+# Quantisierung
+> tagged with: [`#BV1`](BV1)
+
+Quantisierung ist die Umsetzung eines analogen Signals in ein digitales, bei der [diskretisiert](diskretisierung) wird.  
+
+
+
+***
+
+* [Go to Overview](Home)
+* See also [Grauwert-Quantisierung](grauwert-quantisierung)
+* See also [Räumliche Quantisierung](raeumliche-quantisierung)
+* See also [Zeitliche Quantisierung](zeitliche-quantisierung)
+* Previous: [Pixel](pixel)
+* Next: [RGB](rgb)

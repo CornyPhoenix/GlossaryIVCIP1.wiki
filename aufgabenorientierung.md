@@ -8,5 +8,5 @@ Aufgabenorientierung meint Aktionen, die zum erfüllen einer bestimmten Aufgabe 
 ***
 
 * [Go to Overview](Home)
-* Previous: [Abstraktionslevel](abstraktionslevel)
+* Previous: [Approximation](approximation)
 * Next: [Bidirektionale Reflektanz-Verteilungs-Funktion (BRDF)](bidirektionale-reflektanz-verteilungs-funktion-brdf)

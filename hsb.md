@@ -1,6 +1,9 @@
 # HSB
+> tagged with: [`#BV1`](BV1)
 
-HSB ([Farbmodell](farbmodelle)) steht für Farbwert (Hue), Sättigung (Saturation) und Helligkeit (Brightness).  
+HSB ([Farbmodell](farbmodelle)) steht für Farbwert (Hue), Sättigung (Saturation) und Helligkeit (Brightness); siehe auch [HSI](hsi).  
+
+![hsb](img/hsb.png)
 
 
 
@@ -8,5 +11,6 @@ HSB ([Farbmodell](farbmodelle)) steht für Farbwert (Hue), Sättigung (Saturatio
 
 * [Go to Overview](Home)
 * See also [Farbmodelle](farbmodelle)
-* Previous: [Farbmodelle](farbmodelle)
-* Next: [Intensität von Sensorsignalen](intensitaet-von-sensorsignalen)
+* See also [HSI](hsi)
+* Previous: [Grauwert-Quantisierung](grauwert-quantisierung)
+* Next: [HSI](hsi)

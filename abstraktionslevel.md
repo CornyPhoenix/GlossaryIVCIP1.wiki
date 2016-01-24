@@ -8,4 +8,4 @@ Abstraktionslevel bestehen aus Wissenslevel, algorithmischem Level und Implement
 ***
 
 * [Go to Overview](Home)
-* Next: [Aufgabenorientierung](aufgabenorientierung)
+* Next: [Aliasing](aliasing)

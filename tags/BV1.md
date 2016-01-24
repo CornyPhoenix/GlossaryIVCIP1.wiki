@@ -1,12 +1,17 @@
 # Tag #BV1
 
 * [Abstraktionslevel](abstraktionslevel)
+* [Approximation](approximation)
 * [Aufgabenorientierung](aufgabenorientierung)
 * [Bild](bild)
 * [Bildanalyse](bildanalyse)
 * [Bildformation](bildformation)
 * [Bildverstehen](bildverstehen)
+* [Grauwert-Quantisierung](grauwert-quantisierung)
+* [HSB](hsb)
+* [HSI](hsi)
 * [Intensität von Sensorsignalen](intensitaet-von-sensorsignalen)
+* [Interpolation](interpolation)
 * [Kognitionswissenschaft](kognitionswissenschaft)
 * [Maschinensehen](maschinensehen)
 * [Mustererkennung](mustererkennung)
@@ -14,10 +19,15 @@
 * [Natürlichsprachliche Beschreibung](natuerlichsprachliche-beschreibung)
 * [Photometrische Oberflächeneigenschaften](photometrische-oberflaecheneigenschaften)
 * [Pixel](pixel)
+* [Quantisierung](quantisierung)
 * [Rekonstruktion und Interpretation](rekonstruktion-und-interpretation)
+* [Räumliche Quantisierung](raeumliche-quantisierung)
 * [Schattierung](schattierung)
+* [Shannons Abtasttheorem](shannons-abtasttheorem)
 * [Shape-from-Shading](shape-from-shading)
 * [Szene](szene)
+* [YUV](yuv)
+* [Zeitliche Quantisierung](zeitliche-quantisierung)
 
 
 ***

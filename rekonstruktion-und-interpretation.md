@@ -8,5 +8,5 @@ Rekonstruktion und Interpretation sind Computer-interne Beschreibungen einer [Sz
 ***
 
 * [Go to Overview](Home)
-* Previous: [RGB](rgb)
-* Next: [Scharr-Operator](scharr-operator)
+* Previous: [Rechteckige Raster](rechteckige-raster)
+* Next: [Räumliche Quantisierung](raeumliche-quantisierung)
