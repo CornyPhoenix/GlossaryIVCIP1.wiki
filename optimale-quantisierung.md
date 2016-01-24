@@ -1,4 +1,5 @@
 # Optimale Quantisierung
+> tagged with: [#BV1](BV1)
 
 Optimale Quantisierung *Annahme:* Wahrscheinlichkeitsdichte für kontinuierliche Grauwerte und Nummern der Quantisierungsstufen N sind bekannt. 
 

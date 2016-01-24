@@ -1,6 +1,6 @@
 # Bildformate
 
-Bildformate aus der Vorlesung: binär, graustufig und farbig (also multi[spektral](spektrum)).  
+Bildformate aus der Vorlesung: [binär](binaerbild), graustufig und farbig (also multi[spektral](spektrum)).  
 
 
 

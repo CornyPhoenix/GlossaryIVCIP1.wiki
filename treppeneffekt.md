@@ -10,5 +10,5 @@ Treppeneffekt tritt auf, wenn ein Bild mit zu wenig Aufnahmen rekonstruiert wird
 ***
 
 * [Go to Overview](Home)
-* Previous: [Szeneninterpretation](szeneninterpretation)
+* Previous: [Threshold](threshold)
 * Next: [Trianguläre Raster](triangulaere-raster)

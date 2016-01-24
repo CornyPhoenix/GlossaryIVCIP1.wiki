@@ -23,6 +23,8 @@
 * [Bildrate](bildrate)
 * [Bildverarbeitung](bildverarbeitung)
 * [Bildverstehen](bildverstehen)
+* [Binärbild](binaerbild)
+* [Binarisierung](binarisierung)
 
 
 ***
@@ -124,11 +126,14 @@
 * [Sampling](sampling)
 * [Scharr-Operator](scharr-operator)
 * [Schattierung](schattierung)
+* [Schwellwert](schwellwert)
 * [Shading](shading)
 * [Shannons Abtasttheorem](shannons-abtasttheorem)
 * [Shape-from-Shading](shape-from-shading)
 * [Shape-preserving Sampling Theorem](shape-preserving-sampling-theorem)
+* [Slit Illumination](slit-illumination)
 * [Sobel-Operator](sobel-operator)
+* [Spaltlampenverfahren](spaltlampenverfahren)
 * [Spektrum](spektrum)
 * [Szene](szene)
 * [Szeneninterpretation](szeneninterpretation)
@@ -136,6 +141,7 @@
 
 ***
 
+* [Threshold](threshold)
 * [Treppeneffekt](treppeneffekt)
 * [Trianguläre Raster](triangulaere-raster)
 

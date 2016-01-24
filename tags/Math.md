@@ -4,6 +4,7 @@
 * [Diskretisierung](diskretisierung)
 * [Interpolation](interpolation)
 * [MSE](mse)
+* [Schwellwert](schwellwert)
 
 
 ***
