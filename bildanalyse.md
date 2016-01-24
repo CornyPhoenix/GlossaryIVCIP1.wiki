@@ -11,4 +11,4 @@ Bildanalyse ist das Berechnen von Bildkomponenten und deren Eigenschaften, z.B. 
 * See also [Maschinensehen](maschinensehen)
 * See also [Mustererkennung](mustererkennung)
 * Previous: [Bild](bild)
-* Next: [Bildformation](bildformation)
+* Next: [Bilder pro Sekunde](bilder-pro-sekunde)

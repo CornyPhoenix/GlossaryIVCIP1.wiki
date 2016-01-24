@@ -1,0 +1,11 @@
+# Bildformate
+
+Bildformate aus der Vorlesung: binär, graustufig und farbig (also multi[spektral](spektrum)).  
+
+
+
+***
+
+* [Go to Overview](Home)
+* Previous: [Bilder pro Sekunde](bilder-pro-sekunde)
+* Next: [Bildformation](bildformation)

@@ -10,5 +10,5 @@ Photometrische Oberflächeneigenschaften die Möglichkeit einer Oberfläche um L
 ***
 
 * [Go to Overview](Home)
-* Previous: [Octree](octree)
+* Previous: [PAL-Standard](pal-standard)
 * Next: [Pixel](pixel)

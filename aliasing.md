@@ -7,5 +7,5 @@ _See_ [Treppeneffekt](treppeneffekt)
 ***
 
 * [Go to Overview](Home)
-* Previous: [Abstraktionslevel](abstraktionslevel)
+* Previous: [Abtasten](abtasten)
 * Next: [Approximation](approximation)

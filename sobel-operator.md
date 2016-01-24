@@ -7,5 +7,5 @@ _There is no content for Sobel-Operator yet!_
 ***
 
 * [Go to Overview](Home)
-* Previous: [Shape-from-Shading](shape-from-shading)
+* Previous: [Shape-preserving Sampling Theorem](shape-preserving-sampling-theorem)
 * Next: [Spektrum](spektrum)

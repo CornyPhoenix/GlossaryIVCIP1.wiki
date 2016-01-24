@@ -14,4 +14,4 @@ Farbmodelle die in der Vorlesung behandelt wurden: [HSB](hsb), [RGB](rgb), [YUV]
 * See also [RGB](rgb)
 * See also [YUV](yuv)
 * Previous: [Druck-Farbmodelle](druck-farbmodelle)
-* Next: [Grauwert-Quantisierung](grauwert-quantisierung)
+* Next: [Form-konservierendes Abtasttheorem](form-konservierendes-abtasttheorem)

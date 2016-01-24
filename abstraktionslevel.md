@@ -8,4 +8,4 @@ Abstraktionslevel bestehen aus Wissenslevel, algorithmischem Level und Implement
 ***
 
 * [Go to Overview](Home)
-* Next: [Aliasing](aliasing)
+* Next: [Abtasten](abtasten)

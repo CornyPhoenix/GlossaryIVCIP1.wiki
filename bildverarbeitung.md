@@ -8,5 +8,5 @@ _There is no content for Bildverarbeitung yet!_
 
 * [Go to Overview](Home)
 * See also [Maschinensehen](maschinensehen)
-* Previous: [Bildformation](bildformation)
+* Previous: [Bildrate](bildrate)
 * Next: [Bildverstehen](bildverstehen)

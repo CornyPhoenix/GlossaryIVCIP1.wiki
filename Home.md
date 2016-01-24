@@ -6,6 +6,7 @@
 ***
 
 * [Abstraktionslevel](abstraktionslevel)
+* [Abtasten](abtasten)
 * [Aliasing](aliasing)
 * [Approximation](approximation)
 * [Aufgabenorientierung](aufgabenorientierung)
@@ -16,7 +17,10 @@
 * [Bidirektionale Reflektanz-Verteilungs-Funktion (BRDF)](bidirektionale-reflektanz-verteilungs-funktion-brdf)
 * [Bild](bild)
 * [Bildanalyse](bildanalyse)
+* [Bilder pro Sekunde](bilder-pro-sekunde)
+* [Bildformate](bildformate)
 * [Bildformation](bildformation)
+* [Bildrate](bildrate)
 * [Bildverarbeitung](bildverarbeitung)
 * [Bildverstehen](bildverstehen)
 
@@ -36,15 +40,12 @@
 ***
 
 * [Farbmodelle](farbmodelle)
+* [Form-konservierendes Abtasttheorem](form-konservierendes-abtasttheorem)
 
 
 ***
 
-* [Grauwert-Quantisierung](grauwert-quantisierung)
-
-
-***
-
+* [Helligkeit](helligkeit)
 * [Hexagonale Raster](hexagonale-raster)
 * [HSB](hsb)
 * [HSI](hsi)
@@ -92,10 +93,12 @@
 * [Objekterkennung](objekterkennung)
 * [Objektlokalisierung](objektlokalisierung)
 * [Octree](octree)
+* [Optimale Quantisierung](optimale-quantisierung)
 
 
 ***
 
+* [PAL-Standard](pal-standard)
 * [Photometrische Oberflächeneigenschaften](photometrische-oberflaecheneigenschaften)
 * [Pixel](pixel)
 
@@ -103,6 +106,7 @@
 ***
 
 * [Quantisierung](quantisierung)
+* [Quantisierung von Grauwerten](quantisierung-von-grauwerten)
 
 
 ***
@@ -110,17 +114,20 @@
 * [Raster](raster)
 * [Räumliche Quantisierung](raeumliche-quantisierung)
 * [Rechteckige Raster](rechteckige-raster)
+* [Rekonstruktion einer Bildfunktion von Aufnahmen](rekonstruktion-einer-bildfunktion-von-aufnahmen)
 * [Rekonstruktion und Interpretation](rekonstruktion-und-interpretation)
 * [RGB](rgb)
 
 
 ***
 
+* [Sampling](sampling)
 * [Scharr-Operator](scharr-operator)
 * [Schattierung](schattierung)
 * [Shading](shading)
 * [Shannons Abtasttheorem](shannons-abtasttheorem)
 * [Shape-from-Shading](shape-from-shading)
+* [Shape-preserving Sampling Theorem](shape-preserving-sampling-theorem)
 * [Sobel-Operator](sobel-operator)
 * [Spektrum](spektrum)
 * [Szene](szene)

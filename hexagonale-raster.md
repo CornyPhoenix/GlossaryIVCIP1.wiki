@@ -10,5 +10,5 @@ _There is no content for Hexagonale Raster yet!_
 
 * [Go to Overview](Home)
 * See also [Raster](raster)
-* Previous: [Grauwert-Quantisierung](grauwert-quantisierung)
+* Previous: [Helligkeit](helligkeit)
 * Next: [HSB](hsb)

@@ -9,6 +9,7 @@ Spektrum ein bestimmter Farbkanal, also etwa „Rot“ oder eine andere Farbe, �
 ***
 
 * [Go to Overview](Home)
+* See also [Bildformate](bildformate)
 * See also [CMYK](cmyk)
 * See also [Multispektrale Bilder](multispektrale-bilder)
 * See also [RGB](rgb)

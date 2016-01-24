@@ -8,5 +8,5 @@ Rekonstruktion und Interpretation sind Computer-interne Beschreibungen einer [Sz
 ***
 
 * [Go to Overview](Home)
-* Previous: [Rechteckige Raster](rechteckige-raster)
+* Previous: [Rekonstruktion einer Bildfunktion von Aufnahmen](rekonstruktion-einer-bildfunktion-von-aufnahmen)
 * Next: [RGB](rgb)

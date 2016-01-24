@@ -1,5 +1,5 @@
 # Interpolation
-> tagged with: [#BV1](BV1)
+> tagged with: [#BV1](BV1), [#Math](Math)
 
 Interpolation ist ein Verfahren, bei dem versucht wird, eine Funktion zu finden, die durch alle gegebenen Punkte verläuft. Es ist eine Alternative zu [Approximation](approximation).  
 
