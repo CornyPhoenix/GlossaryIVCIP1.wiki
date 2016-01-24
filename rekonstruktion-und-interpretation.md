@@ -1,5 +1,5 @@
 # Rekonstruktion und Interpretation
-> tagged with: [`#BV1`](BV1)
+> tagged with: [#BV1](BV1)
 
 Rekonstruktion und Interpretation sind Computer-interne Beschreibungen einer [Szene](szene).  
 

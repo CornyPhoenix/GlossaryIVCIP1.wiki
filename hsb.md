@@ -1,5 +1,5 @@
 # HSB
-> tagged with: [`#BV1`](BV1)
+> tagged with: [#BV1](BV1)
 
 HSB ([Farbmodell](farbmodelle)) steht für Farbwert (Hue), Sättigung (Saturation) und Helligkeit (Brightness); siehe auch [HSI](hsi).  
 

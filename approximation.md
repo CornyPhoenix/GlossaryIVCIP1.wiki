@@ -1,5 +1,5 @@
 # Approximation
-> tagged with: [`#BV1`](BV1)
+> tagged with: [#BV1](BV1)
 
 Approximation ist ein Verfahren, bei dem versucht wird, eine Funktion zu finden, die alle gegebenen Punkte annähernd verbindet. Die Funktion wird mithilfe eines [MSE](mse) berechnet. Es ist eine Alternative zu [Interpolation](interpolation).  
 

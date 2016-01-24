@@ -1,5 +1,5 @@
 # Shape-from-Shading
-> tagged with: [`#BV1`](BV1)
+> tagged with: [#BV1](BV1)
 
 Shape-from-Shading ist ein Verfahren um eine Höhenkarte oder eine Form anhand einer Schattierung zu erhalten.  
 

@@ -1,5 +1,5 @@
 # YUV
-> tagged with: [`#BV1`](BV1)
+> tagged with: [#BV1](BV1)
 
 YUV ist das bei [JPEG](jpeg) verwendete [Farbmodell](farbmodelle), bestehend aus Helligkeit (16 Bit), Röte und Bläue (jeweils 8 Bit).  
 

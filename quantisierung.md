@@ -1,5 +1,5 @@
 # Quantisierung
-> tagged with: [`#BV1`](BV1)
+> tagged with: [#BV1](BV1)
 
 Quantisierung ist die Umsetzung eines analogen Signals in ein digitales, bei der [diskretisiert](diskretisierung) wird.  
 

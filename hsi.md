@@ -1,5 +1,5 @@
 # HSI
-> tagged with: [`#BV1`](BV1)
+> tagged with: [#BV1](BV1)
 
 HSI ([Farbmodell](farbmodelle)) steht für Farbwert (Hue), Sättigung (Saturation) und Intensität (Intensity); siehe auch [HSB](hsb).  
 

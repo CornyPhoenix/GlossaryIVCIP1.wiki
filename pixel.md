@@ -1,5 +1,5 @@
 # Pixel
-> tagged with: [`#BV1`](BV1)
+> tagged with: [#BV1](BV1)
 
 Pixel ist die Zelle eines [Bildes](bild) (Picture Cell).  
 
