@@ -8,5 +8,5 @@ _There is no content for Motion Tracking yet!_
 
 * [Go to Overview](Home)
 * See also [Bildanalyse](bildanalyse)
-* Previous: [Mehrdeutige Sensor-Antwort](mehrdeutige-sensor-antwort)
+* Previous: [Mexican Hat](mexican-hat)
 * Next: [MSE](mse)

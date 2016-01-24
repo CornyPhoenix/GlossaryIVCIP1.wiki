@@ -1,0 +1,13 @@
+# Translation
+> tagged with: [#BV1](BV1), [#IVC](IVC)
+
+Translation ist eine [Koordinaten-Transformation](koordinaten-transformationen) für das Verschieben eines Objekts in X-, Y- und Z-Richtung. 
+
+
+
+***
+
+* [Go to Overview](Home)
+* See also [Koordinaten-Transformationen](koordinaten-transformationen)
+* Previous: [Threshold](threshold)
+* Next: [Treppeneffekt](treppeneffekt)

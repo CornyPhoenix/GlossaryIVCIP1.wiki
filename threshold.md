@@ -8,4 +8,4 @@ _See_ [Schwellwert](schwellwert)
 
 * [Go to Overview](Home)
 * Previous: [Szeneninterpretation](szeneninterpretation)
-* Next: [Treppeneffekt](treppeneffekt)
+* Next: [Translation](translation)

@@ -9,4 +9,4 @@ PAL-Standard ist ein TV-Signal mit Seitenverhältnis 3:4, 25 vollen [Bildern pro
 
 * [Go to Overview](Home)
 * Previous: [Optimale Quantisierung](optimale-quantisierung)
-* Next: [Photometrische Oberflächeneigenschaften](photometrische-oberflaecheneigenschaften)
+* Next: [Perspektische Projektionstransformation](perspektische-projektionstransformation)

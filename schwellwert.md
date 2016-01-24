@@ -9,5 +9,5 @@ _There is no content for Schwellwert yet!_
 
 * [Go to Overview](Home)
 * See also [Binarisierung](binarisierung)
-* Previous: [Schattierung](schattierung)
+* Previous: [Scherung](scherung)
 * Next: [Shading](shading)

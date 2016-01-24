@@ -10,5 +10,5 @@ Photometrische Oberflächeneigenschaften die Möglichkeit einer Oberfläche um L
 ***
 
 * [Go to Overview](Home)
-* Previous: [PAL-Standard](pal-standard)
+* Previous: [Perspektivische Projektionsgeometrie](perspektivische-projektionsgeometrie)
 * Next: [Pixel](pixel)

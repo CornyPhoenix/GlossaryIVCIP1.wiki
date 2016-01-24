@@ -9,4 +9,4 @@ _There is no content for Abtasten yet!_
 
 * [Go to Overview](Home)
 * Previous: [Abstraktionslevel](abstraktionslevel)
-* Next: [Aliasing](aliasing)
+* Next: [Affine Koordinaten-Transformationen](affine-koordinaten-transformationen)

@@ -10,5 +10,5 @@ _There is no content for Bidirektionale Reflektanz-Verteilungs-Funktion (BRDF) y
 
 * [Go to Overview](Home)
 * See also [Photometrische Oberflächeneigenschaften](photometrische-oberflaecheneigenschaften)
-* Previous: [Aufgabenorientierung](aufgabenorientierung)
-* Next: [Bild](bild)
+* Previous: [Beidäugiges Stereo](beidaeugiges-stereo)
+* Next: [Bikubische Interpolation](bikubische-interpolation)

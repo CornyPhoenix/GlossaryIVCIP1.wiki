@@ -7,5 +7,5 @@ _See_ [Treppeneffekt](treppeneffekt)
 ***
 
 * [Go to Overview](Home)
-* Previous: [Abtasten](abtasten)
+* Previous: [Affine Koordinaten-Transformationen](affine-koordinaten-transformationen)
 * Next: [Approximation](approximation)

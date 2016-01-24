@@ -7,5 +7,5 @@ _See_ [Abtasten](abtasten)
 ***
 
 * [Go to Overview](Home)
-* Previous: [RGB](rgb)
-* Next: [Scharr-Operator](scharr-operator)
+* Previous: [Rotation](rotation)
+* Next: [Schachbrett-Distanz](schachbrett-distanz)

@@ -7,5 +7,5 @@ _There is no content for Scharr-Operator yet!_
 ***
 
 * [Go to Overview](Home)
-* Previous: [Sampling](sampling)
+* Previous: [Schachbrett-Distanz](schachbrett-distanz)
 * Next: [Schattierung](schattierung)

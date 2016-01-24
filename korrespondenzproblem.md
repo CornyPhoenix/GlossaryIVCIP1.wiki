@@ -7,5 +7,5 @@ _There is no content for Korrespondenzproblem yet!_
 ***
 
 * [Go to Overview](Home)
-* Previous: [Kognitionswissenschaft](kognitionswissenschaft)
-* Next: [Maschinensehen](maschinensehen)
+* Previous: [Koordinaten-Transformationen](koordinaten-transformationen)
+* Next: [Manhattan-Distanz](manhattan-distanz)

@@ -8,6 +8,9 @@ Pixel ist die Zelle eines [Bildes](bild) (Picture Cell).
 ***
 
 * [Go to Overview](Home)
+* See also [4-Nachbarschaft](4-nachbarschaft)
+* See also [8-Nachbarschaft](8-nachbarschaft)
+* See also [Konnektivität](konnektivitaet)
 * See also [Räumliche Quantisierung](raeumliche-quantisierung)
 * See also [Schattierung](schattierung)
 * Previous: [Photometrische Oberflächeneigenschaften](photometrische-oberflaecheneigenschaften)

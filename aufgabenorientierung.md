@@ -9,4 +9,4 @@ Aufgabenorientierung meint Aktionen, die zum erfüllen einer bestimmten Aufgabe 
 
 * [Go to Overview](Home)
 * Previous: [Approximation](approximation)
-* Next: [Bidirektionale Reflektanz-Verteilungs-Funktion (BRDF)](bidirektionale-reflektanz-verteilungs-funktion-brdf)
+* Next: [Beidäugiges Stereo](beidaeugiges-stereo)

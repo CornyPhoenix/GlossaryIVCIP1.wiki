@@ -9,5 +9,5 @@ Bild ist Sicht einer [Szene](szene).
 
 * [Go to Overview](Home)
 * See also [Pixel](pixel)
-* Previous: [Bidirektionale Reflektanz-Verteilungs-Funktion (BRDF)](bidirektionale-reflektanz-verteilungs-funktion-brdf)
+* Previous: [Bikubische Interpolation](bikubische-interpolation)
 * Next: [Bildanalyse](bildanalyse)

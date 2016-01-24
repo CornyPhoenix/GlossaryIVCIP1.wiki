@@ -9,4 +9,4 @@ Druck-Farbmodelle sind [Farbmodelle](farbmodelle), die extra für Druckmedien ge
 * [Go to Overview](Home)
 * See also [CMYK](cmyk)
 * Previous: [Diskretisierung](diskretisierung)
-* Next: [Farbmodelle](farbmodelle)
+* Next: [Euklidischen Abstand](euklidischen-abstand)

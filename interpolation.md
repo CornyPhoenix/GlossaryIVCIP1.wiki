@@ -10,4 +10,4 @@ Interpolation ist ein Verfahren, bei dem versucht wird, eine Funktion zu finden,
 * [Go to Overview](Home)
 * See also [Approximation](approximation)
 * Previous: [Intensität von Sensorsignalen](intensitaet-von-sensorsignalen)
-* Next: [JPEG](jpeg)
+* Next: [Inverse Perspektivische Gleichungen](inverse-perspektivische-gleichungen)
