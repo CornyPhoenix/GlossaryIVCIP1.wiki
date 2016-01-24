@@ -11,5 +11,5 @@ Natürliche Bilder werden durch Illuminierung einer Oberfläche und der Messung 
 
 * [Go to Overview](Home)
 * See also [Bildformation](bildformation)
-* Previous: [NCS*](ncs)
+* Previous: [Mustererkennung](mustererkennung)
 * Next: [Natürlichsprachliche Beschreibung](natuerlichsprachliche-beschreibung)

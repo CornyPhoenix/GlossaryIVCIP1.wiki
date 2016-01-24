@@ -8,5 +8,5 @@ MSE (Minimum Squared Error) steht für den kleinsten quadratischen Fehler. Er wi
 
 * [Go to Overview](Home)
 * See also [Approximation](approximation)
-* Previous: [Korrespondenzproblem](korrespondenzproblem)
-* Next: [Maschinensehen](maschinensehen)
+* Previous: [Motion Tracking](motion-tracking)
+* Next: [Multispektrale Bilder](multispektrale-bilder)

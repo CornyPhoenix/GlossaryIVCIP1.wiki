@@ -9,4 +9,4 @@ Grauwert-Quantisierung ist die [Quantisierung](quantisierung), bei der Grauwerte
 
 * [Go to Overview](Home)
 * Previous: [Farbmodelle](farbmodelle)
-* Next: [HSB](hsb)
+* Next: [Hexagonale Raster](hexagonale-raster)

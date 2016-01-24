@@ -7,5 +7,5 @@ Multispektrale Bilder beinhalten mehrere [Spektren](spektrum), ein Beispiel ist 
 ***
 
 * [Go to Overview](Home)
-* Previous: [Motion Tracking](motion-tracking)
+* Previous: [MSE](mse)
 * Next: [Mustererkennung](mustererkennung)

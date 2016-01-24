@@ -12,5 +12,5 @@ HSB ([Farbmodell](farbmodelle)) steht für Farbwert (Hue), Sättigung (Saturatio
 * [Go to Overview](Home)
 * See also [Farbmodelle](farbmodelle)
 * See also [HSI](hsi)
-* Previous: [Grauwert-Quantisierung](grauwert-quantisierung)
+* Previous: [Hexagonale Raster](hexagonale-raster)
 * Next: [HSI](hsi)

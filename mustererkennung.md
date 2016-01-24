@@ -9,4 +9,4 @@ Mustererkennung beschreibt Objektklassifizierung basierend auf Vektoren. Es ist 
 
 * [Go to Overview](Home)
 * Previous: [Multispektrale Bilder](multispektrale-bilder)
-* Next: [NCS*](ncs)
+* Next: [Natürliche Bilder](natuerliche-bilder)

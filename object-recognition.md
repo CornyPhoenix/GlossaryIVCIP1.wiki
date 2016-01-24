@@ -7,5 +7,5 @@ _See_ [Objekterkennung](objekterkennung)
 ***
 
 * [Go to Overview](Home)
-* Previous: [Natürlichsprachliche Beschreibung](natuerlichsprachliche-beschreibung)
+* Previous: [NCS*](ncs)
 * Next: [Objekterkennung](objekterkennung)

@@ -8,5 +8,5 @@ Räumliche Quantisierung ist die [Quantisierung](quantisierung) einer Bildebene 
 ***
 
 * [Go to Overview](Home)
-* Previous: [Rekonstruktion und Interpretation](rekonstruktion-und-interpretation)
-* Next: [Scharr-Operator](scharr-operator)
+* Previous: [Raster](raster)
+* Next: [Rechteckige Raster](rechteckige-raster)

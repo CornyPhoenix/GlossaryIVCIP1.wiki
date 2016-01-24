@@ -7,5 +7,5 @@ Raster sind Einteilungen des Raums. Es gibt [Rechteckige Raster](rechteckige-ras
 ***
 
 * [Go to Overview](Home)
-* Previous: [RGB](rgb)
-* Next: [Rechteckige Raster](rechteckige-raster)
+* Previous: [Quantisierung](quantisierung)
+* Next: [Räumliche Quantisierung](raeumliche-quantisierung)

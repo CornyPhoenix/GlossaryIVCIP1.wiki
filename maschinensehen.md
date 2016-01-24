@@ -9,5 +9,5 @@ Maschinensehen beschreibt einen generelleren Begriff für das ganze Feld; beinha
 
 * [Go to Overview](Home)
 * See also [Kognitionswissenschaft](kognitionswissenschaft)
-* Previous: [MSE](mse)
+* Previous: [Korrespondenzproblem](korrespondenzproblem)
 * Next: [Mehrdeutige Sensor-Antwort](mehrdeutige-sensor-antwort)

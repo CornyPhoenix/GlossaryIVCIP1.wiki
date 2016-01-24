@@ -7,5 +7,5 @@ _There is no content for Scharr-Operator yet!_
 ***
 
 * [Go to Overview](Home)
-* Previous: [Räumliche Quantisierung](raeumliche-quantisierung)
+* Previous: [RGB](rgb)
 * Next: [Schattierung](schattierung)

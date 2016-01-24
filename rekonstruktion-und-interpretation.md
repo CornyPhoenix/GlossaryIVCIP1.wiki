@@ -9,4 +9,4 @@ Rekonstruktion und Interpretation sind Computer-interne Beschreibungen einer [Sz
 
 * [Go to Overview](Home)
 * Previous: [Rechteckige Raster](rechteckige-raster)
-* Next: [Räumliche Quantisierung](raeumliche-quantisierung)
+* Next: [RGB](rgb)

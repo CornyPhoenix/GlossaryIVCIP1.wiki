@@ -12,4 +12,4 @@ Quantisierung ist die Umsetzung eines analogen Signals in ein digitales, bei der
 * See also [Räumliche Quantisierung](raeumliche-quantisierung)
 * See also [Zeitliche Quantisierung](zeitliche-quantisierung)
 * Previous: [Pixel](pixel)
-* Next: [RGB](rgb)
+* Next: [Raster](raster)

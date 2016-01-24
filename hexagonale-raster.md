@@ -10,5 +10,5 @@ _There is no content for Hexagonale Raster yet!_
 
 * [Go to Overview](Home)
 * See also [Raster](raster)
-* Previous: [HSV](hsv)
-* Next: [Intensität von Sensorsignalen](intensitaet-von-sensorsignalen)
+* Previous: [Grauwert-Quantisierung](grauwert-quantisierung)
+* Next: [HSB](hsb)

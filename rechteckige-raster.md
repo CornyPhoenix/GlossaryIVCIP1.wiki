@@ -10,5 +10,5 @@ _There is no content for Rechteckige Raster yet!_
 
 * [Go to Overview](Home)
 * See also [Raster](raster)
-* Previous: [Raster](raster)
+* Previous: [Räumliche Quantisierung](raeumliche-quantisierung)
 * Next: [Rekonstruktion und Interpretation](rekonstruktion-und-interpretation)

@@ -10,5 +10,5 @@ NCS* ist ein [Farbmodell](farbmodelle), welches als Spindel dargestellt wird.
 
 * [Go to Overview](Home)
 * See also [Farbmodelle](farbmodelle)
-* Previous: [Mustererkennung](mustererkennung)
-* Next: [Natürliche Bilder](natuerliche-bilder)
+* Previous: [Natürlichsprachliche Beschreibung](natuerlichsprachliche-beschreibung)
+* Next: [Object Recognition](object-recognition)
