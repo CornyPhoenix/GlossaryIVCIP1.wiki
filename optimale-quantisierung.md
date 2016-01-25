@@ -1,7 +1,7 @@
 # Optimale Quantisierung
 > tagged with: [#BV1](BV1)
 
-Optimale Quantisierung *Annahme:* Wahrscheinlichkeitsdichte für kontinuierliche Grauwerte und Nummern der Quantisierungsstufen N sind bekannt. 
+Optimale Quantisierung *Annahme:* [Wahrscheinlichkeitsdichte](wahrscheinlichkeitsdichte) für kontinuierliche Grauwerte und Nummern der Quantisierungsstufen N sind bekannt. 
 
  *Ziel:* Minimiere den [MSE](mse) für die Quantisierung ![d_q](https://latex.codecogs.com/gif.latex?d_q) durch Wahl der optimalen Intervalgrenzen ![z_n](https://latex.codecogs.com/gif.latex?z_n) und optimalen diskreten Repräsentativen ![q_n](https://latex.codecogs.com/gif.latex?q_n). 
 

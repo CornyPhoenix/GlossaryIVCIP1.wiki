@@ -1,10 +1,12 @@
 # Tag #IVC
 
 * [Affine Koordinaten-Transformationen](affine-koordinaten-transformationen)
+* [Bimodale Durchschnittberechnung](bimodale-durchschnittberechnung)
 * [Helligkeit](helligkeit)
 * [Homogene Koordinaten](homogene-koordinaten)
 * [Koordinaten-Transformationen](koordinaten-transformationen)
 * [Perspektische Projektionstransformation](perspektische-projektionstransformation)
+* [Rauschen](rauschen)
 * [Scherung](scherung)
 * [Skalierung](skalierung)
 * [Slit Illumination](slit-illumination)

@@ -11,4 +11,4 @@ _There is no content for Hexagonale Raster yet!_
 * [Go to Overview](Home)
 * See also [Raster](raster)
 * Previous: [Helligkeit](helligkeit)
-* Next: [Homogene Koordinaten](homogene-koordinaten)
+* Next: [Histogramm](histogramm)

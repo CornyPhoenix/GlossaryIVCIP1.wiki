@@ -11,5 +11,5 @@ Helligkeit ist ein Überbegriff subjektiver Eindrücke und objektiver Messgröß
 * See also [HSB](hsb)
 * See also [Quantisierung von Grauwerten](quantisierung-von-grauwerten)
 * See also [YUV](yuv)
-* Previous: [Form-konservierendes Abtasttheorem](form-konservierendes-abtasttheorem)
+* Previous: [Generalized Cylinders](generalized-cylinders)
 * Next: [Hexagonale Raster](hexagonale-raster)

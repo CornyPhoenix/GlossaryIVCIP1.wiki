@@ -9,5 +9,5 @@ YUV ist das bei [JPEG](jpeg) verwendete [Farbmodell](farbmodelle), bestehend aus
 
 * [Go to Overview](Home)
 * See also [Farbmodelle](farbmodelle)
-* Previous: [Trianguläre Raster](triangulaere-raster)
+* Previous: [Wahrscheinlichkeitsdichte](wahrscheinlichkeitsdichte)
 * Next: [Zeitliche Quantisierung](zeitliche-quantisierung)

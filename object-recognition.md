@@ -7,5 +7,5 @@ _See_ [Objekterkennung](objekterkennung)
 ***
 
 * [Go to Overview](Home)
-* Previous: [NCS*](ncs)
+* Previous: [Noise](noise)
 * Next: [Objekterkennung](objekterkennung)

@@ -8,4 +8,4 @@ _See_ [Maschinensehen](maschinensehen)
 
 * [Go to Overview](Home)
 * Previous: [CMYK](cmyk)
-* Next: [Diskretisierung](diskretisierung)
+* Next: [Cross-Section](cross-section)

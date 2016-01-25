@@ -33,6 +33,7 @@
 * [Bildrate](bildrate)
 * [Bildverarbeitung](bildverarbeitung)
 * [Bildverstehen](bildverstehen)
+* [Bimodale Durchschnittberechnung](bimodale-durchschnittberechnung)
 * [Binärbild](binaerbild)
 * [Binarisierung](binarisierung)
 
@@ -41,16 +42,21 @@
 
 * [CMYK](cmyk)
 * [Computer Vision](computer-vision)
+* [Cross-Section](cross-section)
 
 
 ***
 
 * [Diskretisierung](diskretisierung)
 * [Druck-Farbmodelle](druck-farbmodelle)
+* [Durchschnittberechnung](durchschnittberechnung)
 
 
 ***
 
+* [Einfache Glättung](einfache-glaettung)
+* [Empirischer Mittelwert](empirischer-mittelwert)
+* [Empirische Varianz](empirische-varianz)
 * [Euklidischen Abstand](euklidischen-abstand)
 
 
@@ -62,8 +68,17 @@
 
 ***
 
+* [Gauß'sche Wahrscheinlichkeitsdichte](gauss-sche-wahrscheinlichkeitsdichte)
+* [Generalized Cylinders](generalized-cylinders)
+
+
+***
+
 * [Helligkeit](helligkeit)
 * [Hexagonale Raster](hexagonale-raster)
+* [Histogramm](histogramm)
+* [Histogramm-Angleichung](histogramm-angleichung)
+* [Histogramm-Projektionen](histogramm-projektionen)
 * [Homogene Koordinaten](homogene-koordinaten)
 * [HSB](hsb)
 * [HSI](hsi)
@@ -85,6 +100,7 @@
 ***
 
 * [Kantenerkennung](kantenerkennung)
+* [Klique](klique)
 * [Kognitionswissenschaft](kognitionswissenschaft)
 * [Konnektivität](konnektivitaet)
 * [Koordinaten-Transformationen](koordinaten-transformationen)
@@ -93,10 +109,16 @@
 
 ***
 
+* [Lokale Nachbarschaftsoperationen](lokale-nachbarschaftsoperationen)
+
+
+***
+
 * [Manhattan-Distanz](manhattan-distanz)
 * [Maschinensehen](maschinensehen)
 * [Mehrdeutige Sensor-Antwort](mehrdeutige-sensor-antwort)
 * [Mexican Hat](mexican-hat)
+* [Mittelwert](mittelwert)
 * [Motion Tracking](motion-tracking)
 * [MSE](mse)
 * [Multispektrale Bilder](multispektrale-bilder)
@@ -108,6 +130,7 @@
 * [Natürliche Bilder](natuerliche-bilder)
 * [Natürlichsprachliche Beschreibung](natuerlichsprachliche-beschreibung)
 * [NCS*](ncs)
+* [Noise](noise)
 
 
 ***
@@ -132,23 +155,28 @@
 
 * [Quantisierung](quantisierung)
 * [Quantisierung von Grauwerten](quantisierung-von-grauwerten)
+* [Querschnitt](querschnitt)
 
 
 ***
 
 * [Raster](raster)
 * [Räumliche Quantisierung](raeumliche-quantisierung)
+* [Rauschen](rauschen)
 * [Rechteckige Raster](rechteckige-raster)
 * [Rekonstruktion einer Bildfunktion von Aufnahmen](rekonstruktion-einer-bildfunktion-von-aufnahmen)
 * [Rekonstruktion und Interpretation](rekonstruktion-und-interpretation)
+* [Relational Models](relational-models)
 * [RGB](rgb)
 * [Rotation](rotation)
+* [Rotierende Maske](rotierende-maske)
 
 
 ***
 
 * [Sampling](sampling)
 * [Schachbrett-Distanz](schachbrett-distanz)
+* [Schärfen](schaerfen)
 * [Scharr-Operator](scharr-operator)
 * [Schattierung](schattierung)
 * [Scherung](scherung)
@@ -177,6 +205,16 @@
 
 ***
 
+* [Varianz](varianz)
+
+
+***
+
+* [Wahrscheinlichkeitsdichte](wahrscheinlichkeitsdichte)
+
+
+***
+
 * [YUV](yuv)
 
 
@@ -185,4 +223,4 @@
 * [Zeitliche Quantisierung](zeitliche-quantisierung)
 
 
-*Last updated at 2016-01-24*
+*Last updated at 2016-01-25*

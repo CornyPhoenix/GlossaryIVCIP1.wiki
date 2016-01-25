@@ -1,7 +1,7 @@
 # Skalierung
 > tagged with: [#BV1](BV1), [#IVC](IVC)
 
-Skalierung ist eine [Koordinaten-Transformation](koordinaten-transformationen) für das Vergrößern oder Verkleinern eines Objekts in X-, Y- und Z-Richtung. 
+Skalierung ist eine [Koordinaten-Transformation](koordinaten-transformationen) für das Vergrößern oder Verkleinern eines Objekts in X-, Y- und Z-Richtung.  
 
 
 

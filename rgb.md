@@ -9,5 +9,5 @@ RGB steht für die [Spektren](spektrum) Rot (575 nm), Grün (535 nm) und Blau (4
 * [Go to Overview](Home)
 * See also [Farbmodelle](farbmodelle)
 * See also [Multispektrale Bilder](multispektrale-bilder)
-* Previous: [Rekonstruktion und Interpretation](rekonstruktion-und-interpretation)
+* Previous: [Relational Models](relational-models)
 * Next: [Rotation](rotation)

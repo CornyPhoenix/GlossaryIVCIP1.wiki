@@ -1,7 +1,7 @@
 # 8-Nachbarschaft
 > tagged with: [#BV1](BV1)
 
-8-Nachbarschaft umfasst alle vier direkt anschließenden [Pixel](pixel) sowie die diagonal anliegenden. 
+8-Nachbarschaft umfasst alle vier direkt anschließenden [Pixel](pixel) sowie die diagonal anliegenden.  
 
 ![8nei](img/8nei.png)
 

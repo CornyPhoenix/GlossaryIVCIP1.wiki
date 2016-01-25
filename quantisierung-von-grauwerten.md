@@ -11,4 +11,4 @@ Quantisierung von Grauwerten ist die [Quantisierung](quantisierung), bei der Gra
 
 * [Go to Overview](Home)
 * Previous: [Quantisierung](quantisierung)
-* Next: [Raster](raster)
+* Next: [Querschnitt](querschnitt)

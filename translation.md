@@ -1,7 +1,7 @@
 # Translation
 > tagged with: [#BV1](BV1), [#IVC](IVC)
 
-Translation ist eine [Koordinaten-Transformation](koordinaten-transformationen) für das Verschieben eines Objekts in X-, Y- und Z-Richtung. 
+Translation ist eine [Koordinaten-Transformation](koordinaten-transformationen) für das Verschieben eines Objekts in X-, Y- und Z-Richtung.  
 
 
 

@@ -10,5 +10,5 @@ _There is no content for Rechteckige Raster yet!_
 
 * [Go to Overview](Home)
 * See also [Raster](raster)
-* Previous: [Räumliche Quantisierung](raeumliche-quantisierung)
+* Previous: [Rauschen](rauschen)
 * Next: [Rekonstruktion einer Bildfunktion von Aufnahmen](rekonstruktion-einer-bildfunktion-von-aufnahmen)

@@ -11,5 +11,5 @@ Diskretisierung beschreibt den mathematischen Prozess der Überführung von kont
 * See also [Quantisierung](quantisierung)
 * See also [Quantisierung von Grauwerten](quantisierung-von-grauwerten)
 * See also [Zeitliche Quantisierung](zeitliche-quantisierung)
-* Previous: [Computer Vision](computer-vision)
+* Previous: [Cross-Section](cross-section)
 * Next: [Druck-Farbmodelle](druck-farbmodelle)

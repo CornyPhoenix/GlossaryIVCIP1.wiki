@@ -11,4 +11,4 @@ _There is no content for Trianguläre Raster yet!_
 * [Go to Overview](Home)
 * See also [Raster](raster)
 * Previous: [Treppeneffekt](treppeneffekt)
-* Next: [YUV](yuv)
+* Next: [Varianz](varianz)

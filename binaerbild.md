@@ -10,5 +10,5 @@ _There is no content for Binärbild yet!_
 * [Go to Overview](Home)
 * See also [Bildformate](bildformate)
 * See also [Binarisierung](binarisierung)
-* Previous: [Bildverstehen](bildverstehen)
+* Previous: [Bimodale Durchschnittberechnung](bimodale-durchschnittberechnung)
 * Next: [Binarisierung](binarisierung)

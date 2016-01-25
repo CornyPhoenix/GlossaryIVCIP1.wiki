@@ -7,5 +7,5 @@ _See_ [Abtasten](abtasten)
 ***
 
 * [Go to Overview](Home)
-* Previous: [Rotation](rotation)
+* Previous: [Rotierende Maske](rotierende-maske)
 * Next: [Schachbrett-Distanz](schachbrett-distanz)

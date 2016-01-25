@@ -1,6 +1,6 @@
 # Perspektivische Projektionsgeometrie
 
-Perspektivische Projektionsgeometrie bewegt ein Element auf einer Bildebene entsprechend den Transformationen in einer Szene. 
+Perspektivische Projektionsgeometrie bewegt ein Element auf einer Bildebene entsprechend den Transformationen in einer Szene.  
 
 ![persprojgeo](img/persprojgeo.png)
 

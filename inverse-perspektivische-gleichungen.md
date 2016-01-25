@@ -1,6 +1,6 @@
 # Inverse Perspektivische Gleichungen
 
-Inverse Perspektivische Gleichungen sollen die Frage lösen, ob aus Bildkoordinaten wieder Weltkoordinaten gewonnen werden können. 
+Inverse Perspektivische Gleichungen sollen die Frage lösen, ob aus Bildkoordinaten wieder Weltkoordinaten gewonnen werden können.  
 
 
 
