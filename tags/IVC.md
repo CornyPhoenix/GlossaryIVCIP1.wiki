@@ -2,6 +2,8 @@
 
 * [Affine Koordinaten-Transformationen](affine-koordinaten-transformationen)
 * [Bimodale Durchschnittberechnung](bimodale-durchschnittberechnung)
+* [Eulersche Formel](eulersche-formel)
+* [Filter](filter)
 * [Helligkeit](helligkeit)
 * [Homogene Koordinaten](homogene-koordinaten)
 * [Koordinaten-Transformationen](koordinaten-transformationen)

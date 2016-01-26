@@ -9,4 +9,4 @@ Histogramm-Projektionen erstellen Profile pro Zeile und Spalte. Dafür werden al
 
 * [Go to Overview](Home)
 * Previous: [Histogramm-Angleichung](histogramm-angleichung)
-* Next: [Homogene Koordinaten](homogene-koordinaten)
+* Next: [Hochpassfilter](hochpassfilter)

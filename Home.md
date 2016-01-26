@@ -22,6 +22,7 @@
 
 ***
 
+* [Bandpassfilter](bandpassfilter)
 * [Beidäugiges Stereo](beidaeugiges-stereo)
 * [Bidirektionale Reflektanz-Verteilungs-Funktion (BRDF)](bidirektionale-reflektanz-verteilungs-funktion-brdf)
 * [Bikubische Interpolation](bikubische-interpolation)
@@ -31,6 +32,7 @@
 * [Bildformate](bildformate)
 * [Bildformation](bildformation)
 * [Bildrate](bildrate)
+* [Bildrestauration](bildrestauration)
 * [Bildverarbeitung](bildverarbeitung)
 * [Bildverstehen](bildverstehen)
 * [Bimodale Durchschnittberechnung](bimodale-durchschnittberechnung)
@@ -42,11 +44,14 @@
 
 * [CMYK](cmyk)
 * [Computer Vision](computer-vision)
+* [Cooley & Tukey Decomposition](cooley-tukey-decomposition)
 * [Cross-Section](cross-section)
 
 
 ***
 
+* [DCT](dct)
+* [DFT](dft)
 * [Diskretisierung](diskretisierung)
 * [Druck-Farbmodelle](druck-farbmodelle)
 * [Durchschnittberechnung](durchschnittberechnung)
@@ -58,12 +63,21 @@
 * [Empirischer Mittelwert](empirischer-mittelwert)
 * [Empirische Varianz](empirische-varianz)
 * [Euklidischen Abstand](euklidischen-abstand)
+* [Eulersche Formel](eulersche-formel)
 
 
 ***
 
+* [Faltung](faltung)
 * [Farbmodelle](farbmodelle)
+* [Fast Fourier-Transform](fast-fourier-transform)
+* [FFT](fft)
+* [Filter](filter)
 * [Form-konservierendes Abtasttheorem](form-konservierendes-abtasttheorem)
+* [Fourier-Transformation](fourier-transformation)
+* [Frequency Domain](frequency-domain)
+* [Frequenzdomäne](frequenzdomaene)
+* [Frequenz-Spektrum](frequenz-spektrum)
 
 
 ***
@@ -79,10 +93,12 @@
 * [Histogramm](histogramm)
 * [Histogramm-Angleichung](histogramm-angleichung)
 * [Histogramm-Projektionen](histogramm-projektionen)
+* [Hochpassfilter](hochpassfilter)
 * [Homogene Koordinaten](homogene-koordinaten)
 * [HSB](hsb)
 * [HSI](hsi)
 * [HSV](hsv)
+* [Huffman-Kodierung](huffman-kodierung)
 
 
 ***
@@ -104,7 +120,9 @@
 * [Kognitionswissenschaft](kognitionswissenschaft)
 * [Konnektivität](konnektivitaet)
 * [Koordinaten-Transformationen](koordinaten-transformationen)
+* [Korrelation](korrelation)
 * [Korrespondenzproblem](korrespondenzproblem)
+* [Kosinustransformation](kosinustransformation)
 
 
 ***
@@ -161,6 +179,7 @@
 ***
 
 * [Raster](raster)
+* [Raumdomäne](raumdomaene)
 * [Räumliche Quantisierung](raeumliche-quantisierung)
 * [Rauschen](rauschen)
 * [Rechteckige Raster](rechteckige-raster)
@@ -190,6 +209,8 @@
 * [Slit Illumination](slit-illumination)
 * [Sobel-Operator](sobel-operator)
 * [Spaltlampenverfahren](spaltlampenverfahren)
+* [Spatial Domain](spatial-domain)
+* [Spektrale Bildeigenschaften](spektrale-bildeigenschaften)
 * [Spektrum](spektrum)
 * [Szene](szene)
 * [Szeneninterpretation](szeneninterpretation)
@@ -198,6 +219,7 @@
 ***
 
 * [Threshold](threshold)
+* [Tiefpassfilter](tiefpassfilter)
 * [Translation](translation)
 * [Treppeneffekt](treppeneffekt)
 * [Trianguläre Raster](triangulaere-raster)
@@ -223,4 +245,4 @@
 * [Zeitliche Quantisierung](zeitliche-quantisierung)
 
 
-*Last updated at 2016-01-25*
+*Last updated at 2016-01-26*

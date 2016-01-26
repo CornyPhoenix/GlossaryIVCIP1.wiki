@@ -8,4 +8,4 @@ _See_ [Maschinensehen](maschinensehen)
 
 * [Go to Overview](Home)
 * Previous: [CMYK](cmyk)
-* Next: [Cross-Section](cross-section)
+* Next: [Cooley & Tukey Decomposition](cooley-tukey-decomposition)

@@ -10,4 +10,4 @@ Euklidischen Abstand ![D_E((i,j),(h,k)) = \sqrt{(i - h)^2 + (j - k)^2}](https://
 * [Go to Overview](Home)
 * See also [Abstand](abstand)
 * Previous: [Empirische Varianz](empirische-varianz)
-* Next: [Farbmodelle](farbmodelle)
+* Next: [Eulersche Formel](eulersche-formel)

@@ -10,5 +10,5 @@ Beidäugiges Stereo ist ein Prinzip, bei welchem zwei Kameras eine [Szene](szene
 ***
 
 * [Go to Overview](Home)
-* Previous: [Aufgabenorientierung](aufgabenorientierung)
+* Previous: [Bandpassfilter](bandpassfilter)
 * Next: [Bidirektionale Reflektanz-Verteilungs-Funktion (BRDF)](bidirektionale-reflektanz-verteilungs-funktion-brdf)

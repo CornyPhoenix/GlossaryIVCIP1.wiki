@@ -8,5 +8,5 @@ Räumliche Quantisierung ist die [Quantisierung](quantisierung) einer Bildebene 
 ***
 
 * [Go to Overview](Home)
-* Previous: [Raster](raster)
+* Previous: [Raumdomäne](raumdomaene)
 * Next: [Rauschen](rauschen)

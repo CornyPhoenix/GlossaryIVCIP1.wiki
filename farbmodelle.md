@@ -13,5 +13,5 @@ Farbmodelle die in der Vorlesung behandelt wurden: [HSB](hsb), [RGB](rgb), [YUV]
 * See also [NCS*](ncs)
 * See also [RGB](rgb)
 * See also [YUV](yuv)
-* Previous: [Euklidischen Abstand](euklidischen-abstand)
-* Next: [Form-konservierendes Abtasttheorem](form-konservierendes-abtasttheorem)
+* Previous: [Faltung](faltung)
+* Next: [Fast Fourier-Transform](fast-fourier-transform)

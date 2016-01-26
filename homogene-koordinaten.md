@@ -8,5 +8,5 @@ Homogene Koordinaten ergänzen in 3D die Vektoren um eine vierte, bei 2D um eine
 ***
 
 * [Go to Overview](Home)
-* Previous: [Histogramm-Projektionen](histogramm-projektionen)
+* Previous: [Hochpassfilter](hochpassfilter)
 * Next: [HSB](hsb)

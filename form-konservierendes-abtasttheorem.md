@@ -12,5 +12,5 @@ Form-konservierendes Abtasttheorem (Shape-preserving Sampling of Binary Images) 
 ***
 
 * [Go to Overview](Home)
-* Previous: [Farbmodelle](farbmodelle)
-* Next: [Gauß'sche Wahrscheinlichkeitsdichte](gauss-sche-wahrscheinlichkeitsdichte)
+* Previous: [Filter](filter)
+* Next: [Fourier-Transformation](fourier-transformation)

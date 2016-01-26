@@ -8,4 +8,4 @@ _See_ [Schwellwert](schwellwert)
 
 * [Go to Overview](Home)
 * Previous: [Szeneninterpretation](szeneninterpretation)
-* Next: [Translation](translation)
+* Next: [Tiefpassfilter](tiefpassfilter)

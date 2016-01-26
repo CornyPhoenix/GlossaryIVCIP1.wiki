@@ -8,7 +8,9 @@ Quantisierung ist die Umsetzung eines analogen Signals in ein digitales, bei der
 ***
 
 * [Go to Overview](Home)
+* See also [Fourier-Transformation](fourier-transformation)
 * See also [Histogramm](histogramm)
+* See also [JPEG](jpeg)
 * See also [Quantisierung von Grauwerten](quantisierung-von-grauwerten)
 * See also [Räumliche Quantisierung](raeumliche-quantisierung)
 * See also [Zeitliche Quantisierung](zeitliche-quantisierung)

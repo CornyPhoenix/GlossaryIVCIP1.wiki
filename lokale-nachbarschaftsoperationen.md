@@ -8,5 +8,5 @@ Lokale Nachbarschaftsoperationen siehe [Durchschnittberechnung](durchschnittbere
 ***
 
 * [Go to Overview](Home)
-* Previous: [Korrespondenzproblem](korrespondenzproblem)
+* Previous: [Kosinustransformation](kosinustransformation)
 * Next: [Manhattan-Distanz](manhattan-distanz)

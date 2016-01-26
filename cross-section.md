@@ -7,5 +7,5 @@ _See_ [Querschnitt](querschnitt)
 ***
 
 * [Go to Overview](Home)
-* Previous: [Computer Vision](computer-vision)
-* Next: [Diskretisierung](diskretisierung)
+* Previous: [Cooley & Tukey Decomposition](cooley-tukey-decomposition)
+* Next: [DCT](dct)

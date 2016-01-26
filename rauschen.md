@@ -8,5 +8,6 @@ Rauschen sind zusätzliche Störsignale, welche ein tatsächliches [Bild](bild) 
 ***
 
 * [Go to Overview](Home)
+* See also [Spektrale Bildeigenschaften](spektrale-bildeigenschaften)
 * Previous: [Räumliche Quantisierung](raeumliche-quantisierung)
 * Next: [Rechteckige Raster](rechteckige-raster)

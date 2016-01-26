@@ -8,5 +8,5 @@ Intensität von Sensorsignalen ist abhängig von Ort auf der Sensorebene, der Ze
 ***
 
 * [Go to Overview](Home)
-* Previous: [HSV](hsv)
+* Previous: [Huffman-Kodierung](huffman-kodierung)
 * Next: [Interpolation](interpolation)

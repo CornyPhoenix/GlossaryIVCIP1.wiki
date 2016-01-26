@@ -8,4 +8,4 @@ Raster sind Einteilungen des Raums. Es gibt [Rechteckige Raster](rechteckige-ras
 
 * [Go to Overview](Home)
 * Previous: [Querschnitt](querschnitt)
-* Next: [Räumliche Quantisierung](raeumliche-quantisierung)
+* Next: [Raumdomäne](raumdomaene)
