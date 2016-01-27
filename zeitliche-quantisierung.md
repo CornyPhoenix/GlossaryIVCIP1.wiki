@@ -9,3 +9,4 @@ Zeitliche Quantisierung ist die [Quantisierung](quantisierung), bei der Grauwert
 
 * [Go to Overview](Home)
 * Previous: [YUV](yuv)
+* Next: [Zentralprojektion](zentralprojektion)

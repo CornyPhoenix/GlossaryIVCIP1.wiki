@@ -14,5 +14,5 @@ Quantisierung ist die Umsetzung eines analogen Signals in ein digitales, bei der
 * See also [Quantisierung von Grauwerten](quantisierung-von-grauwerten)
 * See also [Räumliche Quantisierung](raeumliche-quantisierung)
 * See also [Zeitliche Quantisierung](zeitliche-quantisierung)
-* Previous: [Pixel](pixel)
+* Previous: [Projektionsmatrix](projektionsmatrix)
 * Next: [Quantisierung von Grauwerten](quantisierung-von-grauwerten)

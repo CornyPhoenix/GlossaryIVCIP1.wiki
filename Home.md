@@ -14,6 +14,7 @@
 * [Abstand](abstand)
 * [Abstraktionslevel](abstraktionslevel)
 * [Abtasten](abtasten)
+* [Additive Farbmischung](additive-farbmischung)
 * [Affine Koordinaten-Transformationen](affine-koordinaten-transformationen)
 * [Aliasing](aliasing)
 * [Antialiasing-Filter](antialiasing-filter)
@@ -23,6 +24,7 @@
 
 ***
 
+* [Bandbreite](bandbreite)
 * [Bandpassfilter](bandpassfilter)
 * [Beidäugiges Stereo](beidaeugiges-stereo)
 * [Bidirektionale Reflektanz-Verteilungs-Funktion (BRDF)](bidirektionale-reflektanz-verteilungs-funktion-brdf)
@@ -43,6 +45,7 @@
 
 ***
 
+* [Canny-Algorithmus](canny-algorithmus)
 * [CMYK](cmyk)
 * [Computer Vision](computer-vision)
 * [Cooley & Tukey Decomposition](cooley-tukey-decomposition)
@@ -75,7 +78,10 @@
 * [Fast Fourier-Transform](fast-fourier-transform)
 * [FFT](fft)
 * [Filter](filter)
+* [Flat-Shading](flat-shading)
 * [Form-konservierendes Abtasttheorem](form-konservierendes-abtasttheorem)
+* [Fourier-Dekomposition](fourier-dekomposition)
+* [Fourierspektrum](fourierspektrum)
 * [Fourier-Transformation](fourier-transformation)
 * [Frequency Domain](frequency-domain)
 * [Frequenzdomäne](frequenzdomaene)
@@ -86,10 +92,14 @@
 
 * [Gauß'sche Wahrscheinlichkeitsdichte](gauss-sche-wahrscheinlichkeitsdichte)
 * [Generalized Cylinders](generalized-cylinders)
+* [Gouraud-Shading](gouraud-shading)
+* [Gradientenoperator](gradientenoperator)
+* [Grenzfrequenz](grenzfrequenz)
 
 
 ***
 
+* [Händigkeit](haendigkeit)
 * [Hauptkomponentenanalyse](hauptkomponentenanalyse)
 * [Helligkeit](helligkeit)
 * [Hexagonale Raster](hexagonale-raster)
@@ -121,8 +131,11 @@
 
 * [Kantenerkennung](kantenerkennung)
 * [Karhunen-Loève-Transformation](karhunen-lo-ve-transformation)
+* [Kirsch-Operator](kirsch-operator)
 * [Klique](klique)
 * [Kognitionswissenschaft](kognitionswissenschaft)
+* [Kommutativgesetz](kommutativgesetz)
+* [Komplementärfarben](komplementaerfarben)
 * [Kompression](kompression)
 * [Konnektivität](konnektivitaet)
 * [Koordinaten-Transformationen](koordinaten-transformationen)
@@ -133,7 +146,9 @@
 
 ***
 
+* [Laplace-Operator](laplace-operator)
 * [Lauflängenkodierung](lauflaengenkodierung)
+* [Lochkamera](lochkamera)
 * [Lokale Nachbarschaftsoperationen](lokale-nachbarschaftsoperationen)
 
 
@@ -156,11 +171,13 @@
 * [Natürlichsprachliche Beschreibung](natuerlichsprachliche-beschreibung)
 * [NCS*](ncs)
 * [Noise](noise)
+* [Normalenvektor](normalenvektor)
 
 
 ***
 
 * [Object Recognition](object-recognition)
+* [Objekte](objekte)
 * [Objekterkennung](objekterkennung)
 * [Objektlokalisierung](objektlokalisierung)
 * [Octree](octree)
@@ -170,10 +187,13 @@
 ***
 
 * [PAL-Standard](pal-standard)
+* [Parallelprojektion](parallelprojektion)
 * [Perspektische Projektionstransformation](perspektische-projektionstransformation)
 * [Perspektivische Projektionsgeometrie](perspektivische-projektionsgeometrie)
+* [Phong-Shading](phong-shading)
 * [Photometrische Oberflächeneigenschaften](photometrische-oberflaecheneigenschaften)
 * [Pixel](pixel)
+* [Projektionsmatrix](projektionsmatrix)
 
 
 ***
@@ -195,6 +215,7 @@
 * [Rekonstruktion und Interpretation](rekonstruktion-und-interpretation)
 * [Relational Models](relational-models)
 * [RGB](rgb)
+* [Robert's Cross-Operator](robert-s-cross-operator)
 * [Rotation](rotation)
 * [Rotierende Maske](rotierende-maske)
 * [Run-Length Encoding](run-length-encoding)
@@ -222,6 +243,7 @@
 * [Spatial Domain](spatial-domain)
 * [Spektrale Bildeigenschaften](spektrale-bildeigenschaften)
 * [Spektrum](spektrum)
+* [Subtraktive Farbmischung](subtraktive-farbmischung)
 * [Szene](szene)
 * [Szeneninterpretation](szeneninterpretation)
 
@@ -255,6 +277,7 @@
 ***
 
 * [Zeitliche Quantisierung](zeitliche-quantisierung)
+* [Zentralprojektion](zentralprojektion)
 
 
 *Last updated at 2016-01-27*

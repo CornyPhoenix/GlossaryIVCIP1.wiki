@@ -7,7 +7,7 @@ Formel für 1D: ![(f \ast g)(x) = \int\limits_{-\infty}^\infty f(r) \cdot g(x - 
 
 Formel für 2D: ![(f \ast g)(x) = \int\limits_{-\infty}^\infty \int\limits_{-\infty}^\infty f(r, s) \cdot g(x - r, y - s)\; dr\, ds](https://latex.codecogs.com/gif.latex?%28f%20%5Cast%20g%29%28x%29%20%3D%20%5Cint%5Climits_%7B-%5Cinfty%7D%5E%5Cinfty%20%5Cint%5Climits_%7B-%5Cinfty%7D%5E%5Cinfty%20f%28r%2C%20s%29%20%5Ccdot%20g%28x%20-%20r%2C%20y%20-%20s%29%5C%3B%20dr%5C%2C%20ds)
 
-Die Faltung ist assoziativ, kommutativ und distributiv. Außerdem gibt es das Gesetz der *Dualität* der Faltung zur [Fourier-Transformation](fourier-transformation), sodass eine Faltung zweier Funktionen der [Raumdomäne](raumdomaene) gleich der Multiplikation in der [Frequenzdomäne](frequenzdomaene) ist.  
+Die Faltung ist assoziativ, [kommutativ](kommutativgesetz) und distributiv. Außerdem gibt es das Gesetz der *Dualität* der Faltung zur [Fourier-Transformation](fourier-transformation), sodass eine Faltung zweier Funktionen der [Raumdomäne](raumdomaene) gleich der Multiplikation in der [Frequenzdomäne](frequenzdomaene) ist.  
 
 
 

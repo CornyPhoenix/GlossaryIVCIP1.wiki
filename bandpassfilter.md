@@ -9,5 +9,5 @@ Bandpassfilter lässt einen bestimmten Bereich von Frequenzen durch, [filtert](f
 
 * [Go to Overview](Home)
 * See also [Filter](filter)
-* Previous: [Aufgabenorientierung](aufgabenorientierung)
+* Previous: [Bandbreite](bandbreite)
 * Next: [Beidäugiges Stereo](beidaeugiges-stereo)

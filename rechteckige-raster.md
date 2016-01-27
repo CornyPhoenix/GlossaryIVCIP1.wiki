@@ -1,6 +1,7 @@
 # Rechteckige Raster
+> tagged with: [#BV1](BV1)
 
-_There is no content for Rechteckige Raster yet!_
+Rechteckige Raster ist ein [Raster](raster) mit rechteckigen [Pixeln](pixel).  
 
 ![rect](img/rect.png)
 

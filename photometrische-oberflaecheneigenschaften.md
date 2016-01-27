@@ -1,7 +1,7 @@
 # Photometrische Oberflächeneigenschaften
 > tagged with: [#BV1](BV1)
 
-Photometrische Oberflächeneigenschaften die Möglichkeit einer Oberfläche um Licht zu reflektieren, gegeben durch die [](bidirektionale-reflektanz-verteilungs-funktion-brdf).  
+Photometrische Oberflächeneigenschaften die Möglichkeit einer Oberfläche um Licht zu reflektieren, gegeben durch die [Bidirektionale Reflektanz-Verteilungs-Funktion (BRDF)](bidirektionale-reflektanz-verteilungs-funktion-brdf).  
 
 ![photosurprop](img/photosurprop.png)
 
@@ -10,5 +10,5 @@ Photometrische Oberflächeneigenschaften die Möglichkeit einer Oberfläche um L
 ***
 
 * [Go to Overview](Home)
-* Previous: [Perspektivische Projektionsgeometrie](perspektivische-projektionsgeometrie)
+* Previous: [Phong-Shading](phong-shading)
 * Next: [Pixel](pixel)

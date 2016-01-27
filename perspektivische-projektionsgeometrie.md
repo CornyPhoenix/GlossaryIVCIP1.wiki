@@ -10,4 +10,4 @@ Perspektivische Projektionsgeometrie bewegt ein Element auf einer Bildebene ents
 
 * [Go to Overview](Home)
 * Previous: [Perspektische Projektionstransformation](perspektische-projektionstransformation)
-* Next: [Photometrische Oberflächeneigenschaften](photometrische-oberflaecheneigenschaften)
+* Next: [Phong-Shading](phong-shading)

@@ -13,4 +13,4 @@ Filter lassen nur bestimmte Frequenzen eines Signals passieren. Sie können mith
 * See also [Hochpassfilter](hochpassfilter)
 * See also [Tiefpassfilter](tiefpassfilter)
 * Previous: [FFT](fft)
-* Next: [Form-konservierendes Abtasttheorem](form-konservierendes-abtasttheorem)
+* Next: [Flat-Shading](flat-shading)

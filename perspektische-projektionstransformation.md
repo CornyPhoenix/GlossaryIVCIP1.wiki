@@ -13,5 +13,5 @@ Perspektische Projektionstransformation ist eine Transformation in drei Schritte
 
 * [Go to Overview](Home)
 * See also [Homogene Koordinaten](homogene-koordinaten)
-* Previous: [PAL-Standard](pal-standard)
+* Previous: [Parallelprojektion](parallelprojektion)
 * Next: [Perspektivische Projektionsgeometrie](perspektivische-projektionsgeometrie)

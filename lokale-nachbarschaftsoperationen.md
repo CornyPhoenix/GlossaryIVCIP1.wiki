@@ -8,5 +8,5 @@ Lokale Nachbarschaftsoperationen siehe [Durchschnittberechnung](durchschnittbere
 ***
 
 * [Go to Overview](Home)
-* Previous: [Lauflängenkodierung](lauflaengenkodierung)
+* Previous: [Lochkamera](lochkamera)
 * Next: [Manhattan-Distanz](manhattan-distanz)

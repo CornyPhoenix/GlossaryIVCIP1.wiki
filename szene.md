@@ -11,5 +11,5 @@ Szene ist eine Sektion der realen Welt.
 * See also [Beidäugiges Stereo](beidaeugiges-stereo)
 * See also [Bild](bild)
 * See also [Rekonstruktion und Interpretation](rekonstruktion-und-interpretation)
-* Previous: [Spektrum](spektrum)
+* Previous: [Subtraktive Farbmischung](subtraktive-farbmischung)
 * Next: [Szeneninterpretation](szeneninterpretation)

@@ -1,6 +1,7 @@
 # Farbmodelle
+> tagged with: [#BV1](BV1), [#IVC](IVC)
 
-Farbmodelle die in der Vorlesung behandelt wurden: [HSB](hsb), [RGB](rgb), [YUV](yuv), [](ncs) und [HSI](hsi).  
+Farbmodelle die in der Vorlesung behandelt wurden: [HSB](hsb), [RGB](rgb), [YUV](yuv), [NCS*](ncs) und [HSI](hsi). Außerdem gibt es die [Subtraktive Farbmischung](subtraktive-farbmischung) und [Additive Farbmischung](additive-farbmischung).  
 
 
 

@@ -8,5 +8,5 @@ CMYK ist ein [Druck-Farbmodell](druck-farbmodelle), bestehend aus den [Spektren]
 
 * [Go to Overview](Home)
 * See also [Druck-Farbmodelle](druck-farbmodelle)
-* Previous: [Binarisieren](binarisieren)
+* Previous: [Canny-Algorithmus](canny-algorithmus)
 * Next: [Computer Vision](computer-vision)

@@ -11,6 +11,7 @@ Bild ist Sicht einer [Szene](szene).
 * See also [Empirischer Mittelwert](empirischer-mittelwert)
 * See also [Fourier-Transformation](fourier-transformation)
 * See also [Frequenzdomäne](frequenzdomaene)
+* See also [Grenzfrequenz](grenzfrequenz)
 * See also [Histogramm](histogramm)
 * See also [Pixel](pixel)
 * See also [Querschnitt](querschnitt)

@@ -1,7 +1,7 @@
 # Treppeneffekt
 > tagged with: [#BV1](BV1), [#IVC](IVC)
 
-Treppeneffekt tritt auf, wenn ein Bild mit zu wenig Aufnahmen rekonstruiert wird. Dies ist dann der Fall, wenn [](shannons-abtasttheorem) verletzt wird.  
+Treppeneffekt tritt auf, wenn ein Bild mit zu wenig Aufnahmen rekonstruiert wird. Dies ist dann der Fall, wenn [Shannons Abtasttheorem](shannons-abtasttheorem) verletzt wird.  
 
 ![aliasing](img/aliasing.png)
 

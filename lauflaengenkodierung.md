@@ -11,5 +11,5 @@ Lauflängenkodierung speichert Informationen als Sammlung von Tupeln der Form (I
 
 * [Go to Overview](Home)
 * See also [Verlustfreie Kompression](verlustfreie-kompression)
-* Previous: [Kosinustransformation](kosinustransformation)
-* Next: [Lokale Nachbarschaftsoperationen](lokale-nachbarschaftsoperationen)
+* Previous: [Laplace-Operator](laplace-operator)
+* Next: [Lochkamera](lochkamera)

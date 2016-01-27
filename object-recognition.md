@@ -7,5 +7,5 @@ _See_ [Objekterkennung](objekterkennung)
 ***
 
 * [Go to Overview](Home)
-* Previous: [Noise](noise)
-* Next: [Objekterkennung](objekterkennung)
+* Previous: [Normalenvektor](normalenvektor)
+* Next: [Objekte](objekte)

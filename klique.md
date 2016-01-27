@@ -9,5 +9,5 @@ Klique ist ein vollständiger Subgraph.
 
 * [Go to Overview](Home)
 * See also [Relational Models](relational-models)
-* Previous: [Karhunen-Loève-Transformation](karhunen-lo-ve-transformation)
+* Previous: [Kirsch-Operator](kirsch-operator)
 * Next: [Kognitionswissenschaft](kognitionswissenschaft)

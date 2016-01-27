@@ -1,5 +1,5 @@
 # Abtasten
-> tagged with: [#BV1](BV1)
+> tagged with: [#BV1](BV1), [#IVC](IVC)
 
 _There is no content for Abtasten yet!_
 
@@ -9,4 +9,4 @@ _There is no content for Abtasten yet!_
 
 * [Go to Overview](Home)
 * Previous: [Abstraktionslevel](abstraktionslevel)
-* Next: [Affine Koordinaten-Transformationen](affine-koordinaten-transformationen)
+* Next: [Additive Farbmischung](additive-farbmischung)

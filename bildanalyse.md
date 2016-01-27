@@ -1,7 +1,7 @@
 # Bildanalyse
 > tagged with: [#BV1](BV1)
 
-Bildanalyse ist das Berechnen von Bildkomponenten und deren Eigenschaften, z.B. [Kantenerkennung](kantenerkennung), [Objektlokalisierung](objektlokalisierung), [](motion-tracking).  
+Bildanalyse ist das Berechnen von Bildkomponenten und deren Eigenschaften, z.B. [Kantenerkennung](kantenerkennung), [Objektlokalisierung](objektlokalisierung), [Motion Tracking](motion-tracking).  
 
 
 

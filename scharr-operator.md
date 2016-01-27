@@ -1,6 +1,7 @@
 # Scharr-Operator
+> tagged with: [#BV1](BV1), [#IVC](IVC)
 
-_There is no content for Scharr-Operator yet!_
+Scharr-Operator ist ein [Gradientenoperator](gradientenoperator). Er stellt eine Weiterentwicklung des [Sobel-Operators](sobel-operator) mit genaueren Koeffizienten dar.  
 
 
 

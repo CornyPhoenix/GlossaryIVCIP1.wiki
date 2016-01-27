@@ -9,5 +9,6 @@ Skalierung ist eine [Koordinaten-Transformation](koordinaten-transformationen) f
 
 * [Go to Overview](Home)
 * See also [Koordinaten-Transformationen](koordinaten-transformationen)
+* See also [Translation](translation)
 * Previous: [Shape-preserving Sampling Theorem](shape-preserving-sampling-theorem)
 * Next: [Skewing](skewing)

@@ -1,6 +1,7 @@
 # Hexagonale Raster
+> tagged with: [#BV1](BV1)
 
-_There is no content for Hexagonale Raster yet!_
+Hexagonale Raster ist ein [Raster](raster) mit sechseckigen [Pixeln](pixel).  
 
 ![hexag](img/hexag.png)
 

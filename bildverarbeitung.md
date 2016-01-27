@@ -1,6 +1,7 @@
 # Bildverarbeitung
+> tagged with: [#BV1](BV1), [#IVC](IVC)
 
-_There is no content for Bildverarbeitung yet!_
+Bildverarbeitung beschreibt die Aufgabe, Informationen aus einem Bild zu berechnen und in ein maschinenlesbares Format zu überführen.  
 
 
 

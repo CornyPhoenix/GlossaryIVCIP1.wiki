@@ -1,7 +1,7 @@
 # Wahrscheinlichkeitsdichte
 > tagged with: [#Math](Math)
 
-Wahrscheinlichkeitsdichte ist ein Hilfsmittel zur Beschreibung einer stetigen Wahrscheinlichkeitsverteilung. Sehr populär ist die [](gauss-sche-wahrscheinlichkeitsdichte).  
+Wahrscheinlichkeitsdichte ist ein Hilfsmittel zur Beschreibung einer stetigen Wahrscheinlichkeitsverteilung. Sehr populär ist die [Gauß'sche Wahrscheinlichkeitsdichte](gauss-sche-wahrscheinlichkeitsdichte).  
 
 
 

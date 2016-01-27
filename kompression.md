@@ -8,5 +8,5 @@ Kompression versucht Daten in ihrer Größe zu optimieren. Sie kann [verlustfrei
 ***
 
 * [Go to Overview](Home)
-* Previous: [Kognitionswissenschaft](kognitionswissenschaft)
+* Previous: [Komplementärfarben](komplementaerfarben)
 * Next: [Konnektivität](konnektivitaet)

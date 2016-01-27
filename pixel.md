@@ -1,7 +1,7 @@
 # Pixel
-> tagged with: [#BV1](BV1)
+> tagged with: [#BV1](BV1), [#IVC](IVC)
 
-Pixel ist die Zelle eines [Bildes](bild) (Picture Cell).  
+Pixel ist eine Rasterelement eines gerasterten [Bildes](bild) (Picture Cell).  
 
 
 
@@ -12,11 +12,15 @@ Pixel ist die Zelle eines [Bildes](bild) (Picture Cell).
 * See also [8-Nachbarschaft](8-nachbarschaft)
 * See also [Empirischer Mittelwert](empirischer-mittelwert)
 * See also [Empirische Varianz](empirische-varianz)
+* See also [Gradientenoperator](gradientenoperator)
+* See also [Hexagonale Raster](hexagonale-raster)
 * See also [Konnektivität](konnektivitaet)
 * See also [Querschnitt](querschnitt)
 * See also [Räumliche Quantisierung](raeumliche-quantisierung)
+* See also [Rechteckige Raster](rechteckige-raster)
 * See also [Redundanz](redundanz)
 * See also [Rotierende Maske](rotierende-maske)
 * See also [Schattierung](schattierung)
+* See also [Trianguläre Raster](triangulaere-raster)
 * Previous: [Photometrische Oberflächeneigenschaften](photometrische-oberflaecheneigenschaften)
-* Next: [Quantisierung](quantisierung)
+* Next: [Projektionsmatrix](projektionsmatrix)

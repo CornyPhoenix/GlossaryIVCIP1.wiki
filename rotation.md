@@ -14,5 +14,6 @@ Rotation Rotation über Z-Achse: *kippen* (tilt), mit *Roll*-Winkel (roll).
 
 * [Go to Overview](Home)
 * See also [Koordinaten-Transformationen](koordinaten-transformationen)
-* Previous: [RGB](rgb)
+* See also [Translation](translation)
+* Previous: [Robert's Cross-Operator](robert-s-cross-operator)
 * Next: [Rotierende Maske](rotierende-maske)
