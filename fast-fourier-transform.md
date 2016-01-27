@@ -9,4 +9,4 @@ Fast Fourier-Transform ist eine Umformung der [Fourier-Transformation](fourier-t
 
 * [Go to Overview](Home)
 * Previous: [Farbmodelle](farbmodelle)
-* Next: [FFT](fft)
+* Next: [FFT](fast-fourier-transform)

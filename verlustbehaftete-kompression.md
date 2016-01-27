@@ -10,5 +10,7 @@ Verlustbehaftete Kompression ist zum Beispiel [JPEG](jpeg).
 * [Go to Overview](Home)
 * See also [Karhunen-Loève-Transformation](karhunen-lo-ve-transformation)
 * See also [Kompression](kompression)
-* Previous: [Varianz](varianz)
+* See also [Kosinustransformation](kosinustransformation)
+* See also [Lossy Prediction](lossy-prediction)
+* Previous: [Varianz](empirische-varianz)
 * Next: [Verlustfreie Kompression](verlustfreie-kompression)

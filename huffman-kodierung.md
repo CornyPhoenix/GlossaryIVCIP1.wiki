@@ -12,5 +12,5 @@ Huffman-Kodierung ist eine [verlustfreie Kompression](verlustfreie-kompression),
 * [Go to Overview](Home)
 * See also [JPEG](jpeg)
 * See also [Verlustfreie Kompression](verlustfreie-kompression)
-* Previous: [HSV](hsv)
+* Previous: [HSV](hsi)
 * Next: [Intensität von Sensorsignalen](intensitaet-von-sensorsignalen)

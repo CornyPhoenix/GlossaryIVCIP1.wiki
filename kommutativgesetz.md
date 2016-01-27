@@ -10,5 +10,5 @@ Kommutativgesetz gilt, wenn die Argumente einer Operation vertauscht werden kön
 * [Go to Overview](Home)
 * See also [Faltung](faltung)
 * See also [Translation](translation)
-* Previous: [Kognitionswissenschaft](kognitionswissenschaft)
+* Previous: [kommutativ](kommutativgesetz)
 * Next: [Komplementärfarben](komplementaerfarben)

@@ -1,6 +1,5 @@
 # Glossar für IVC und BV1
 
-*Author:* Konstantin Möllers
 
 
 ***
@@ -13,43 +12,39 @@
 
 * [Abstand](abstand)
 * [Abstraktionslevel](abstraktionslevel)
-* [Abtasten](abtasten)
-* [Additive Farbmischung](additive-farbmischung)
-* [Affine Koordinaten-Transformationen](affine-koordinaten-transformationen)
-* [Aliasing](aliasing)
+* [Aliasing](treppeneffekt)
 * [Antialiasing-Filter](antialiasing-filter)
 * [Approximation](approximation)
+* [assoziativ](assoziativgesetz)
+* [Assoziativgesetz](assoziativgesetz)
 * [Aufgabenorientierung](aufgabenorientierung)
 
 
 ***
 
-* [Bandbreite](bandbreite)
+* [Bandbreite](grenzfrequenz)
 * [Bandpassfilter](bandpassfilter)
 * [Beidäugiges Stereo](beidaeugiges-stereo)
-* [Bidirektionale Reflektanz-Verteilungs-Funktion (BRDF)](bidirektionale-reflektanz-verteilungs-funktion-brdf)
 * [Bikubische Interpolation](bikubische-interpolation)
 * [Bild](bild)
 * [Bildanalyse](bildanalyse)
 * [Bilder pro Sekunde](bilder-pro-sekunde)
 * [Bildformate](bildformate)
 * [Bildformation](bildformation)
-* [Bildrate](bildrate)
+* [Bildrate](bilder-pro-sekunde)
 * [Bildrestauration](bildrestauration)
 * [Bildverarbeitung](bildverarbeitung)
 * [Bildverstehen](bildverstehen)
 * [Bimodale Durchschnittberechnung](bimodale-durchschnittberechnung)
-* [Binärbild](binaerbild)
 * [Binarisieren](binarisieren)
 
 
 ***
 
-* [Canny-Algorithmus](canny-algorithmus)
 * [CMYK](cmyk)
-* [Computer Vision](computer-vision)
-* [Cooley & Tukey Decomposition](cooley-tukey-decomposition)
-* [Cross-Section](cross-section)
+* [Computer Vision](maschinensehen)
+* [Cooley & Tukey Decomposition](fast-fourier-transform)
+* [Cross-Section](querschnitt)
 
 
 ***
@@ -57,12 +52,17 @@
 * [DCT](dct)
 * [DFT](dft)
 * [Diskretisierung](diskretisierung)
+* [distributiv](distributivgesetz)
+* [Distributivgesetz](distributivgesetz)
 * [Druck-Farbmodelle](druck-farbmodelle)
 * [Durchschnittberechnung](durchschnittberechnung)
 
 
 ***
 
+* [Eigenfaces](eigengesichter)
+* [Eigengesichter](eigengesichter)
+* [Eigenvektor](eigenvektor)
 * [Einfache Glättung](einfache-glaettung)
 * [Empirischer Mittelwert](empirischer-mittelwert)
 * [Empirische Varianz](empirische-varianz)
@@ -76,31 +76,27 @@
 * [Faltung](faltung)
 * [Farbmodelle](farbmodelle)
 * [Fast Fourier-Transform](fast-fourier-transform)
-* [FFT](fft)
+* [FFT](fast-fourier-transform)
 * [Filter](filter)
-* [Flat-Shading](flat-shading)
 * [Form-konservierendes Abtasttheorem](form-konservierendes-abtasttheorem)
-* [Fourier-Dekomposition](fourier-dekomposition)
 * [Fourierspektrum](fourierspektrum)
 * [Fourier-Transformation](fourier-transformation)
-* [Frequency Domain](frequency-domain)
+* [Frequency Domain](frequenzdomaene)
 * [Frequenzdomäne](frequenzdomaene)
-* [Frequenz-Spektrum](frequenz-spektrum)
+* [Frequenz-Spektrum](fourierspektrum)
 
 
 ***
 
 * [Gauß'sche Wahrscheinlichkeitsdichte](gauss-sche-wahrscheinlichkeitsdichte)
 * [Generalized Cylinders](generalized-cylinders)
-* [Gouraud-Shading](gouraud-shading)
 * [Gradientenoperator](gradientenoperator)
 * [Grenzfrequenz](grenzfrequenz)
 
 
 ***
 
-* [Händigkeit](haendigkeit)
-* [Hauptkomponentenanalyse](hauptkomponentenanalyse)
+* [Hauptkomponentenanalyse](karhunen-lo-ve-transformation)
 * [Helligkeit](helligkeit)
 * [Hexagonale Raster](hexagonale-raster)
 * [Histogramm](histogramm)
@@ -108,10 +104,10 @@
 * [Histogramm-Projektionen](histogramm-projektionen)
 * [Hochpassfilter](hochpassfilter)
 * [Homogene Koordinaten](homogene-koordinaten)
-* [Hotelling Transform](hotelling-transform)
+* [Hotelling Transform](karhunen-lo-ve-transformation)
 * [HSB](hsb)
 * [HSI](hsi)
-* [HSV](hsv)
+* [HSV](hsi)
 * [Huffman-Kodierung](huffman-kodierung)
 
 
@@ -129,38 +125,40 @@
 
 ***
 
-* [Kantenerkennung](kantenerkennung)
 * [Karhunen-Loève-Transformation](karhunen-lo-ve-transformation)
-* [Kirsch-Operator](kirsch-operator)
 * [Klique](klique)
 * [Kognitionswissenschaft](kognitionswissenschaft)
+* [kommutativ](kommutativgesetz)
 * [Kommutativgesetz](kommutativgesetz)
 * [Komplementärfarben](komplementaerfarben)
 * [Kompression](kompression)
 * [Konnektivität](konnektivitaet)
 * [Koordinaten-Transformationen](koordinaten-transformationen)
 * [Korrelation](korrelation)
-* [Korrespondenzproblem](korrespondenzproblem)
 * [Kosinustransformation](kosinustransformation)
+* [Kovarianzmatrix](kovarianzmatrix)
 
 
 ***
 
-* [Laplace-Operator](laplace-operator)
 * [Lauflängenkodierung](lauflaengenkodierung)
-* [Lochkamera](lochkamera)
 * [Lokale Nachbarschaftsoperationen](lokale-nachbarschaftsoperationen)
+* [Lossless Predictive Coding](lossless-predictive-coding)
+* [Lossy Prediction](lossy-prediction)
 
 
 ***
 
 * [Manhattan-Distanz](manhattan-distanz)
 * [Maschinensehen](maschinensehen)
-* [Mehrdeutige Sensor-Antwort](mehrdeutige-sensor-antwort)
-* [Mexican Hat](mexican-hat)
-* [Mittelwert](mittelwert)
-* [Motion Tracking](motion-tracking)
+* [Mexican Hat](bikubische-interpolation)
+* [Mittelwert](empirischer-mittelwert)
+* [Moving Picture Experts Group](mpeg)
+* [MPEG](mpeg)
+* [MPEG-7](mpeg-7)
+* [MPEG-Kompression](mpeg)
 * [MSE](mse)
+* [Multimedia](multimedia)
 * [Multispektrale Bilder](multispektrale-bilder)
 * [Mustererkennung](mustererkennung)
 
@@ -170,34 +168,29 @@
 * [Natürliche Bilder](natuerliche-bilder)
 * [Natürlichsprachliche Beschreibung](natuerlichsprachliche-beschreibung)
 * [NCS*](ncs)
-* [Noise](noise)
-* [Normalenvektor](normalenvektor)
+* [Noise](rauschen)
 
 
 ***
 
-* [Object Recognition](object-recognition)
-* [Objekte](objekte)
-* [Objekterkennung](objekterkennung)
-* [Objektlokalisierung](objektlokalisierung)
-* [Octree](octree)
+* [Object Recognition](objekterkennung)
 * [Optimale Quantisierung](optimale-quantisierung)
 
 
 ***
 
 * [PAL-Standard](pal-standard)
-* [Parallelprojektion](parallelprojektion)
 * [Perspektische Projektionstransformation](perspektische-projektionstransformation)
 * [Perspektivische Projektionsgeometrie](perspektivische-projektionsgeometrie)
-* [Phong-Shading](phong-shading)
 * [Photometrische Oberflächeneigenschaften](photometrische-oberflaecheneigenschaften)
 * [Pixel](pixel)
-* [Projektionsmatrix](projektionsmatrix)
+* [Progressive Kodierung](progressive-kodierung)
 
 
 ***
 
+* [Quadtree](quadtree)
+* [quantisiert](quantisierung)
 * [Quantisierung](quantisierung)
 * [Quantisierung von Grauwerten](quantisierung-von-grauwerten)
 * [Querschnitt](querschnitt)
@@ -215,43 +208,40 @@
 * [Rekonstruktion und Interpretation](rekonstruktion-und-interpretation)
 * [Relational Models](relational-models)
 * [RGB](rgb)
-* [Robert's Cross-Operator](robert-s-cross-operator)
 * [Rotation](rotation)
 * [Rotierende Maske](rotierende-maske)
-* [Run-Length Encoding](run-length-encoding)
+* [Run-Length Encoding](lauflaengenkodierung)
 
 
 ***
 
-* [Sampling](sampling)
+* [Sampling](abtasten)
 * [Schachbrett-Distanz](schachbrett-distanz)
 * [Schärfen](schaerfen)
 * [Scharr-Operator](scharr-operator)
-* [Scharzweiß-Bild](scharzweiss-bild)
+* [Scharzweiß-Bild](binaerbild)
 * [Schattierung](schattierung)
 * [Scherung](scherung)
 * [Schwellwert](schwellwert)
-* [Shading](shading)
+* [Shading](schattierung)
 * [Shannons Abtasttheorem](shannons-abtasttheorem)
 * [Shape-from-Shading](shape-from-shading)
-* [Shape-preserving Sampling Theorem](shape-preserving-sampling-theorem)
+* [Shape-preserving Sampling Theorem](form-konservierendes-abtasttheorem)
 * [Skalierung](skalierung)
-* [Skewing](skewing)
+* [Skewing](scherung)
 * [Slit Illumination](slit-illumination)
-* [Sobel-Operator](sobel-operator)
-* [Spaltlampenverfahren](spaltlampenverfahren)
-* [Spatial Domain](spatial-domain)
+* [Spaltlampenverfahren](slit-illumination)
+* [Spatial Domain](raumdomaene)
 * [Spektrale Bildeigenschaften](spektrale-bildeigenschaften)
 * [Spektrum](spektrum)
-* [Subtraktive Farbmischung](subtraktive-farbmischung)
 * [Szene](szene)
-* [Szeneninterpretation](szeneninterpretation)
 
 
 ***
 
-* [Threshold](threshold)
+* [Threshold](schwellwert)
 * [Tiefpassfilter](tiefpassfilter)
+* [Ton](ton)
 * [Translation](translation)
 * [Treppeneffekt](treppeneffekt)
 * [Trianguläre Raster](triangulaere-raster)
@@ -259,9 +249,10 @@
 
 ***
 
-* [Varianz](varianz)
+* [Varianz](empirische-varianz)
 * [Verlustbehaftete Kompression](verlustbehaftete-kompression)
 * [Verlustfreie Kompression](verlustfreie-kompression)
+* [Video](video)
 
 
 ***
@@ -277,7 +268,7 @@
 ***
 
 * [Zeitliche Quantisierung](zeitliche-quantisierung)
-* [Zentralprojektion](zentralprojektion)
 
 
-*Last updated at 2016-01-27*
+***
+

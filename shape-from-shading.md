@@ -9,4 +9,4 @@ Shape-from-Shading ist ein Verfahren um eine Höhenkarte oder eine Form anhand e
 
 * [Go to Overview](Home)
 * Previous: [Shannons Abtasttheorem](shannons-abtasttheorem)
-* Next: [Shape-preserving Sampling Theorem](shape-preserving-sampling-theorem)
+* Next: [Shape-preserving Sampling Theorem](form-konservierendes-abtasttheorem)

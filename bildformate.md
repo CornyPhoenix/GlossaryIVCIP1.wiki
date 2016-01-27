@@ -8,5 +8,6 @@ Bildformate aus der Vorlesung: [binär](binaerbild), graustufig und farbig (also
 ***
 
 * [Go to Overview](Home)
+* See also [JPEG](jpeg)
 * Previous: [Bilder pro Sekunde](bilder-pro-sekunde)
 * Next: [Bildformation](bildformation)

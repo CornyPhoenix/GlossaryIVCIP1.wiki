@@ -11,4 +11,4 @@ HSI ([Farbmodell](farbmodelle)) steht für Farbwert (Hue), Sättigung (Saturatio
 * See also [Farbmodelle](farbmodelle)
 * See also [HSB](hsb)
 * Previous: [HSB](hsb)
-* Next: [HSV](hsv)
+* Next: [HSV](hsi)

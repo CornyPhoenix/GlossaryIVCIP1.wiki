@@ -2,7 +2,10 @@
 
 * [Abstand](abstand)
 * [Approximation](approximation)
+* [Assoziativgesetz](assoziativgesetz)
 * [Diskretisierung](diskretisierung)
+* [Distributivgesetz](distributivgesetz)
+* [Eigenvektor](eigenvektor)
 * [Empirischer Mittelwert](empirischer-mittelwert)
 * [Empirische Varianz](empirische-varianz)
 * [Euklidischen Abstand](euklidischen-abstand)

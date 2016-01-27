@@ -8,5 +8,5 @@ _There is no content for Normalenvektor yet!_
 ***
 
 * [Go to Overview](Home)
-* Previous: [Noise](noise)
-* Next: [Object Recognition](object-recognition)
+* Previous: [Noise](rauschen)
+* Next: [Object Recognition](objekterkennung)

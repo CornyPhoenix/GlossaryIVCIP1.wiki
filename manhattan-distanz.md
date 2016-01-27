@@ -10,5 +10,5 @@ Manhattan-Distanz ![D_4((i,j),(h,k)) = |i - h| + |j - k|](https://latex.codecogs
 * [Go to Overview](Home)
 * See also [Abstand](abstand)
 * See also [Schachbrett-Distanz](schachbrett-distanz)
-* Previous: [Lokale Nachbarschaftsoperationen](lokale-nachbarschaftsoperationen)
+* Previous: [Lossy Prediction](lossy-prediction)
 * Next: [Maschinensehen](maschinensehen)

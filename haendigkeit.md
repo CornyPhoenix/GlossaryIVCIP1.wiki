@@ -1,7 +1,7 @@
 # Händigkeit
 > tagged with: [#IVC](IVC)
 
-Händigkeit   
+_There is no content for Händigkeit yet!_
 
 
 
@@ -9,4 +9,4 @@ Händigkeit
 
 * [Go to Overview](Home)
 * Previous: [Grenzfrequenz](grenzfrequenz)
-* Next: [Hauptkomponentenanalyse](hauptkomponentenanalyse)
+* Next: [Hauptkomponentenanalyse](karhunen-lo-ve-transformation)

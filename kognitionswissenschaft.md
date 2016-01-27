@@ -9,4 +9,4 @@ Kognitionswissenschaft ist eine biologische Disziplin um mithilfe empirischer Mo
 
 * [Go to Overview](Home)
 * Previous: [Klique](klique)
-* Next: [Kommutativgesetz](kommutativgesetz)
+* Next: [kommutativ](kommutativgesetz)

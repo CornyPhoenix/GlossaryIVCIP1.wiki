@@ -9,4 +9,4 @@ Lokale Nachbarschaftsoperationen siehe [Durchschnittberechnung](durchschnittbere
 
 * [Go to Overview](Home)
 * Previous: [Lochkamera](lochkamera)
-* Next: [Manhattan-Distanz](manhattan-distanz)
+* Next: [Lossless Predictive Coding](lossless-predictive-coding)

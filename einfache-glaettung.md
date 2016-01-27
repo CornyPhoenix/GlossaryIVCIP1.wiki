@@ -9,5 +9,5 @@ Einfache Glättung ist eine Operation bei der entweder 1. eine *[Durchschnittber
 
 * [Go to Overview](Home)
 * See also [Durchschnittberechnung](durchschnittberechnung)
-* Previous: [Durchschnittberechnung](durchschnittberechnung)
+* Previous: [Eigenvektor](eigenvektor)
 * Next: [Empirischer Mittelwert](empirischer-mittelwert)

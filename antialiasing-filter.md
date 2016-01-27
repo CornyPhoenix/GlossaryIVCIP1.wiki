@@ -8,5 +8,5 @@ Antialiasing-Filter ist (in der Regel) ein [Tiefpassfilter](tiefpassfilter), wel
 ***
 
 * [Go to Overview](Home)
-* Previous: [Aliasing](aliasing)
+* Previous: [Aliasing](treppeneffekt)
 * Next: [Approximation](approximation)

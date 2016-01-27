@@ -12,5 +12,5 @@ Filter lassen nur bestimmte Frequenzen eines Signals passieren. Sie können mith
 * See also [Faltung](faltung)
 * See also [Hochpassfilter](hochpassfilter)
 * See also [Tiefpassfilter](tiefpassfilter)
-* Previous: [FFT](fft)
+* Previous: [FFT](fast-fourier-transform)
 * Next: [Flat-Shading](flat-shading)

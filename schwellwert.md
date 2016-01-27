@@ -1,7 +1,7 @@
 # Schwellwert
 > tagged with: [#Math](Math)
 
-_There is no content for Schwellwert yet!_
+Schwellwert bezeichnet einen bestimmten Wert, der für ein Verfahren mindestens erreicht werden muss, um einen Effekt/Fall auszulösen. [Perzeptrone](perzeptron) basieren sehr darauf.  
 
 
 
@@ -10,4 +10,4 @@ _There is no content for Schwellwert yet!_
 * [Go to Overview](Home)
 * See also [Binarisieren](binarisieren)
 * Previous: [Scherung](scherung)
-* Next: [Shading](shading)
+* Next: [Shading](schattierung)

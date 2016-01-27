@@ -8,5 +8,6 @@ Kompression versucht Daten in ihrer Größe zu optimieren. Sie kann [verlustfrei
 ***
 
 * [Go to Overview](Home)
+* See also [MPEG](mpeg)
 * Previous: [Komplementärfarben](komplementaerfarben)
 * Next: [Konnektivität](konnektivitaet)

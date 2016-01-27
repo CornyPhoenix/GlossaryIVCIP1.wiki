@@ -10,4 +10,4 @@ _There is no content for Mehrdeutige Sensor-Antwort yet!_
 
 * [Go to Overview](Home)
 * Previous: [Maschinensehen](maschinensehen)
-* Next: [Mexican Hat](mexican-hat)
+* Next: [Mexican Hat](bikubische-interpolation)

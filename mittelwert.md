@@ -7,5 +7,5 @@ _See_ [Empirischer Mittelwert](empirischer-mittelwert)
 ***
 
 * [Go to Overview](Home)
-* Previous: [Mexican Hat](mexican-hat)
+* Previous: [Mexican Hat](bikubische-interpolation)
 * Next: [Motion Tracking](motion-tracking)

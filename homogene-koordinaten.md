@@ -11,4 +11,4 @@ Homogene Koordinaten ergänzen in 3D die Vektoren um eine vierte, bei 2D um eine
 
 * [Go to Overview](Home)
 * Previous: [Hochpassfilter](hochpassfilter)
-* Next: [Hotelling Transform](hotelling-transform)
+* Next: [Hotelling Transform](karhunen-lo-ve-transformation)

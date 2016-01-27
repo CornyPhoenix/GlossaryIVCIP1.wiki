@@ -7,5 +7,5 @@ _See_ [Querschnitt](querschnitt)
 ***
 
 * [Go to Overview](Home)
-* Previous: [Cooley & Tukey Decomposition](cooley-tukey-decomposition)
+* Previous: [Cooley & Tukey Decomposition](fast-fourier-transform)
 * Next: [DCT](dct)

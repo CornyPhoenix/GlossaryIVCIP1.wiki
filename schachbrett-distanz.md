@@ -9,5 +9,5 @@ Schachbrett-Distanz ![D_8((i,j),(h,k)) = \max\{|i - h|, |j - k|\}](https://latex
 
 * [Go to Overview](Home)
 * See also [Abstand](abstand)
-* Previous: [Sampling](sampling)
+* Previous: [Sampling](abtasten)
 * Next: [Schärfen](schaerfen)

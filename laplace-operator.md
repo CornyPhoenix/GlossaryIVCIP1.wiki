@@ -8,5 +8,5 @@ _There is no content for Laplace-Operator yet!_
 ***
 
 * [Go to Overview](Home)
-* Previous: [Kosinustransformation](kosinustransformation)
+* Previous: [Kovarianzmatrix](kovarianzmatrix)
 * Next: [Lauflängenkodierung](lauflaengenkodierung)

@@ -10,5 +10,5 @@ Bildrestauration kann durch Minimieren des [MSE](mse) durchgeführt werden. Dazu
 ***
 
 * [Go to Overview](Home)
-* Previous: [Bildrate](bildrate)
+* Previous: [Bildrate](bilder-pro-sekunde)
 * Next: [Bildverarbeitung](bildverarbeitung)

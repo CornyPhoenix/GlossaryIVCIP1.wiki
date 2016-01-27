@@ -15,4 +15,4 @@ Durchschnittberechnung kann mihilfe einer Maske berechnet werden. Siehe auch [Ei
 * See also [Lokale Nachbarschaftsoperationen](lokale-nachbarschaftsoperationen)
 * See also [Rauschen](rauschen)
 * Previous: [Druck-Farbmodelle](druck-farbmodelle)
-* Next: [Einfache Glättung](einfache-glaettung)
+* Next: [Eigenfaces](eigengesichter)

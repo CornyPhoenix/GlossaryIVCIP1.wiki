@@ -8,5 +8,5 @@ _There is no content for Phong-Shading yet!_
 ***
 
 * [Go to Overview](Home)
-* Previous: [Perspektivische Projektionsgeometrie](perspektivische-projektionsgeometrie)
+* Previous: [Perzeptron](perzeptron)
 * Next: [Photometrische Oberflächeneigenschaften](photometrische-oberflaecheneigenschaften)

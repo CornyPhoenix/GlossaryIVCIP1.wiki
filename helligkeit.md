@@ -11,5 +11,5 @@ Helligkeit ist ein Überbegriff subjektiver Eindrücke und objektiver Messgröß
 * See also [HSB](hsb)
 * See also [Quantisierung von Grauwerten](quantisierung-von-grauwerten)
 * See also [YUV](yuv)
-* Previous: [Hauptkomponentenanalyse](hauptkomponentenanalyse)
+* Previous: [Hauptkomponentenanalyse](karhunen-lo-ve-transformation)
 * Next: [Hexagonale Raster](hexagonale-raster)

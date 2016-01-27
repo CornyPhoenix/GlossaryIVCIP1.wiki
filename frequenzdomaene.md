@@ -9,6 +9,7 @@ Frequenzdomäne meint das Vorliegen einer [Bildfunktion](bild) als Sammlung von 
 
 * [Go to Overview](Home)
 * See also [Faltung](faltung)
+* See also [Progressive Kodierung](progressive-kodierung)
 * See also [Raumdomäne](raumdomaene)
-* Previous: [Frequency Domain](frequency-domain)
-* Next: [Frequenz-Spektrum](frequenz-spektrum)
+* Previous: [Frequency Domain](frequenzdomaene)
+* Next: [Frequenz-Spektrum](fourierspektrum)

@@ -8,4 +8,4 @@ _See_ [Lauflängenkodierung](lauflaengenkodierung)
 
 * [Go to Overview](Home)
 * Previous: [Rotierende Maske](rotierende-maske)
-* Next: [Sampling](sampling)
+* Next: [Sampling](abtasten)

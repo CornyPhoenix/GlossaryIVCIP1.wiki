@@ -7,5 +7,5 @@ _See_ [Abtasten](abtasten)
 ***
 
 * [Go to Overview](Home)
-* Previous: [Run-Length Encoding](run-length-encoding)
+* Previous: [Run-Length Encoding](lauflaengenkodierung)
 * Next: [Schachbrett-Distanz](schachbrett-distanz)

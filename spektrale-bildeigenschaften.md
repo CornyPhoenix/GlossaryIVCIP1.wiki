@@ -10,5 +10,5 @@ Spektrale Bildeigenschaften sind Mengen von Frequenzen, welche die Magnituden de
 ***
 
 * [Go to Overview](Home)
-* Previous: [Spatial Domain](spatial-domain)
+* Previous: [Spatial Domain](raumdomaene)
 * Next: [Spektrum](spektrum)

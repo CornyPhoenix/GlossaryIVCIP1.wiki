@@ -9,5 +9,6 @@ DCT steht für Diskrete [Kosinustransformation](kosinustransformation).
 
 * [Go to Overview](Home)
 * See also [JPEG](jpeg)
-* Previous: [Cross-Section](cross-section)
+* See also [MPEG](mpeg)
+* Previous: [Cross-Section](querschnitt)
 * Next: [DFT](dft)

@@ -19,4 +19,4 @@ Die FT macht aus einem diskreten Signal ein kontinuierliches, welches erneut [qu
 * See also [Korrelation](korrelation)
 * See also [Kosinustransformation](kosinustransformation)
 * Previous: [Fourierspektrum](fourierspektrum)
-* Next: [Frequency Domain](frequency-domain)
+* Next: [Frequency Domain](frequenzdomaene)

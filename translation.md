@@ -9,5 +9,5 @@ Translation ist eine [Koordinaten-Transformation](koordinaten-transformationen) 
 
 * [Go to Overview](Home)
 * See also [Koordinaten-Transformationen](koordinaten-transformationen)
-* Previous: [Tiefpassfilter](tiefpassfilter)
+* Previous: [Ton](ton)
 * Next: [Treppeneffekt](treppeneffekt)
