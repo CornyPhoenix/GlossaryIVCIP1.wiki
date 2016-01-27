@@ -1,7 +1,9 @@
 # Huffman-Kodierung
 > tagged with: [#BV1](BV1)
 
-_There is no content for Huffman-Kodierung yet!_
+Huffman-Kodierung ist eine [verlustfreie Kompression](verlustfreie-kompression), welche die Informationen entsprechend der Häufigkeit ihres Auftretens abspeichert.  
+
+![huffman](img/huffman.png)
 
 
 
@@ -9,5 +11,6 @@ _There is no content for Huffman-Kodierung yet!_
 
 * [Go to Overview](Home)
 * See also [JPEG](jpeg)
+* See also [Verlustfreie Kompression](verlustfreie-kompression)
 * Previous: [HSV](hsv)
 * Next: [Intensität von Sensorsignalen](intensitaet-von-sensorsignalen)

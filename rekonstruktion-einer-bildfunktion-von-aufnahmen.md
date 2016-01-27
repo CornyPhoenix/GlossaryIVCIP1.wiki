@@ -10,5 +10,5 @@ Rekonstruktion einer Bildfunktion von Aufnahmen kann mithilfe einer Abtastfunkti
 ***
 
 * [Go to Overview](Home)
-* Previous: [Rechteckige Raster](rechteckige-raster)
+* Previous: [Redundanz](redundanz)
 * Next: [Rekonstruktion und Interpretation](rekonstruktion-und-interpretation)

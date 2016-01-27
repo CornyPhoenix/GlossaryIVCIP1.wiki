@@ -8,5 +8,5 @@ Schattierung ist der Grauwert eines [Pixels](pixel), welchen dieser einnimmt, um
 ***
 
 * [Go to Overview](Home)
-* Previous: [Scharr-Operator](scharr-operator)
+* Previous: [Scharzweiß-Bild](scharzweiss-bild)
 * Next: [Scherung](scherung)

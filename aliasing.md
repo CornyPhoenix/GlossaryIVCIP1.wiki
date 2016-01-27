@@ -8,4 +8,4 @@ _See_ [Treppeneffekt](treppeneffekt)
 
 * [Go to Overview](Home)
 * Previous: [Affine Koordinaten-Transformationen](affine-koordinaten-transformationen)
-* Next: [Approximation](approximation)
+* Next: [Antialiasing-Filter](antialiasing-filter)

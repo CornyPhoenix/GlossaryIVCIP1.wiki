@@ -15,6 +15,7 @@ Pixel ist die Zelle eines [Bildes](bild) (Picture Cell).
 * See also [Konnektivität](konnektivitaet)
 * See also [Querschnitt](querschnitt)
 * See also [Räumliche Quantisierung](raeumliche-quantisierung)
+* See also [Redundanz](redundanz)
 * See also [Rotierende Maske](rotierende-maske)
 * See also [Schattierung](schattierung)
 * Previous: [Photometrische Oberflächeneigenschaften](photometrische-oberflaecheneigenschaften)

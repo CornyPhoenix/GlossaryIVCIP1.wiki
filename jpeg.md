@@ -8,6 +8,7 @@ JPEG ist ein Bildformat. Es wird berechnet indem eine Umwandlung in den [YUV-Far
 ***
 
 * [Go to Overview](Home)
+* See also [Verlustbehaftete Kompression](verlustbehaftete-kompression)
 * See also [YUV](yuv)
 * Previous: [Inverse Perspektivische Gleichungen](inverse-perspektivische-gleichungen)
 * Next: [Kantenerkennung](kantenerkennung)

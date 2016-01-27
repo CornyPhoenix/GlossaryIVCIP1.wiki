@@ -1,5 +1,5 @@
 # Binärbild
-> tagged with: [#BV1](BV1)
+> tagged with: [#BV1](BV1), [#IVC](IVC)
 
 _There is no content for Binärbild yet!_
 
@@ -9,6 +9,6 @@ _There is no content for Binärbild yet!_
 
 * [Go to Overview](Home)
 * See also [Bildformate](bildformate)
-* See also [Binarisierung](binarisierung)
+* See also [Binarisieren](binarisieren)
 * Previous: [Bimodale Durchschnittberechnung](bimodale-durchschnittberechnung)
-* Next: [Binarisierung](binarisierung)
+* Next: [Binarisieren](binarisieren)

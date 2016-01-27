@@ -1,5 +1,5 @@
 # Shannons Abtasttheorem
-> tagged with: [#BV1](BV1)
+> tagged with: [#BV1](BV1), [#IVC](IVC)
 
 Shannons Abtasttheorem „Eine bandlimitierte Funktion mit Bandbreite ![W](https://latex.codecogs.com/gif.latex?W) kann genau dann exakt rekonstruiert werden, wenn die Abtastdistanz nicht größer ist als ![1/(2W)](https://latex.codecogs.com/gif.latex?1%2F%282W%29).“; siehe Fourier-Dekomposition eines Signals. Das Theorem kann auf 2D erweitert werden (mit Bandbreite ![W_x](https://latex.codecogs.com/gif.latex?W_x) und ![W_y](https://latex.codecogs.com/gif.latex?W_y)).  
 

@@ -12,4 +12,4 @@ Empirische Varianz ist der Durchschnitt aller quadratischen Abweichungen von all
 * [Go to Overview](Home)
 * See also [Rotierende Maske](rotierende-maske)
 * Previous: [Empirischer Mittelwert](empirischer-mittelwert)
-* Next: [Euklidischen Abstand](euklidischen-abstand)
+* Next: [Entropie](entropie)

@@ -8,4 +8,4 @@ _There is no content for Scharr-Operator yet!_
 
 * [Go to Overview](Home)
 * Previous: [Schärfen](schaerfen)
-* Next: [Schattierung](schattierung)
+* Next: [Scharzweiß-Bild](scharzweiss-bild)

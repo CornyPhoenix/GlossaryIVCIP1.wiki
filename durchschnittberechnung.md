@@ -1,7 +1,7 @@
 # Durchschnittberechnung
 > tagged with: [#BV1](BV1)
 
-Durchschnittberechnung kann mihilfe einer Maske berechnet werden. Siehe auch [Einfache Glättung](einfache-glaettung).  
+Durchschnittberechnung kann mihilfe einer Maske berechnet werden. Siehe auch [](einfache-glaettung).  
 
 ![averaging](img/averaging.png)
 

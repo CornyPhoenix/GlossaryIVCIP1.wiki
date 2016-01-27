@@ -9,5 +9,5 @@ Approximation ist ein Verfahren, bei dem versucht wird, eine Funktion zu finden,
 
 * [Go to Overview](Home)
 * See also [Interpolation](interpolation)
-* Previous: [Aliasing](aliasing)
+* Previous: [Antialiasing-Filter](antialiasing-filter)
 * Next: [Aufgabenorientierung](aufgabenorientierung)

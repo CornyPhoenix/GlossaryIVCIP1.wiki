@@ -8,5 +8,5 @@ Konnektivität beschreibt, ob [Pixel](pixel) zusammenhängen. Primär gibt es [4
 ***
 
 * [Go to Overview](Home)
-* Previous: [Kognitionswissenschaft](kognitionswissenschaft)
+* Previous: [Kompression](kompression)
 * Next: [Koordinaten-Transformationen](koordinaten-transformationen)

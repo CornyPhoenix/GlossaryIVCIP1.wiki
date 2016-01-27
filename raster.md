@@ -1,6 +1,6 @@
 # Raster
 
-Raster sind Einteilungen des Raums. Es gibt [Rechteckige Raster](rechteckige-raster), [Hexagonale Raster](hexagonale-raster) und [Trianguläre Raster](triangulaere-raster).  
+Raster sind Einteilungen des Raums. Es gibt [](rechteckige-raster), [](hexagonale-raster) und [](triangulaere-raster).  
 
 
 

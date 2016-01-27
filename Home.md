@@ -16,6 +16,7 @@
 * [Abtasten](abtasten)
 * [Affine Koordinaten-Transformationen](affine-koordinaten-transformationen)
 * [Aliasing](aliasing)
+* [Antialiasing-Filter](antialiasing-filter)
 * [Approximation](approximation)
 * [Aufgabenorientierung](aufgabenorientierung)
 
@@ -37,7 +38,7 @@
 * [Bildverstehen](bildverstehen)
 * [Bimodale Durchschnittberechnung](bimodale-durchschnittberechnung)
 * [Binärbild](binaerbild)
-* [Binarisierung](binarisierung)
+* [Binarisieren](binarisieren)
 
 
 ***
@@ -62,6 +63,7 @@
 * [Einfache Glättung](einfache-glaettung)
 * [Empirischer Mittelwert](empirischer-mittelwert)
 * [Empirische Varianz](empirische-varianz)
+* [Entropie](entropie)
 * [Euklidischen Abstand](euklidischen-abstand)
 * [Eulersche Formel](eulersche-formel)
 
@@ -88,6 +90,7 @@
 
 ***
 
+* [Hauptkomponentenanalyse](hauptkomponentenanalyse)
 * [Helligkeit](helligkeit)
 * [Hexagonale Raster](hexagonale-raster)
 * [Histogramm](histogramm)
@@ -95,6 +98,7 @@
 * [Histogramm-Projektionen](histogramm-projektionen)
 * [Hochpassfilter](hochpassfilter)
 * [Homogene Koordinaten](homogene-koordinaten)
+* [Hotelling Transform](hotelling-transform)
 * [HSB](hsb)
 * [HSI](hsi)
 * [HSV](hsv)
@@ -116,8 +120,10 @@
 ***
 
 * [Kantenerkennung](kantenerkennung)
+* [Karhunen-Loève-Transformation](karhunen-lo-ve-transformation)
 * [Klique](klique)
 * [Kognitionswissenschaft](kognitionswissenschaft)
+* [Kompression](kompression)
 * [Konnektivität](konnektivitaet)
 * [Koordinaten-Transformationen](koordinaten-transformationen)
 * [Korrelation](korrelation)
@@ -127,6 +133,7 @@
 
 ***
 
+* [Lauflängenkodierung](lauflaengenkodierung)
 * [Lokale Nachbarschaftsoperationen](lokale-nachbarschaftsoperationen)
 
 
@@ -183,12 +190,14 @@
 * [Räumliche Quantisierung](raeumliche-quantisierung)
 * [Rauschen](rauschen)
 * [Rechteckige Raster](rechteckige-raster)
+* [Redundanz](redundanz)
 * [Rekonstruktion einer Bildfunktion von Aufnahmen](rekonstruktion-einer-bildfunktion-von-aufnahmen)
 * [Rekonstruktion und Interpretation](rekonstruktion-und-interpretation)
 * [Relational Models](relational-models)
 * [RGB](rgb)
 * [Rotation](rotation)
 * [Rotierende Maske](rotierende-maske)
+* [Run-Length Encoding](run-length-encoding)
 
 
 ***
@@ -197,6 +206,7 @@
 * [Schachbrett-Distanz](schachbrett-distanz)
 * [Schärfen](schaerfen)
 * [Scharr-Operator](scharr-operator)
+* [Scharzweiß-Bild](scharzweiss-bild)
 * [Schattierung](schattierung)
 * [Scherung](scherung)
 * [Schwellwert](schwellwert)
@@ -228,6 +238,8 @@
 ***
 
 * [Varianz](varianz)
+* [Verlustbehaftete Kompression](verlustbehaftete-kompression)
+* [Verlustfreie Kompression](verlustfreie-kompression)
 
 
 ***
@@ -245,4 +257,4 @@
 * [Zeitliche Quantisierung](zeitliche-quantisierung)
 
 
-*Last updated at 2016-01-26*
+*Last updated at 2016-01-27*

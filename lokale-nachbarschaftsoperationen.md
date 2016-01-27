@@ -8,5 +8,5 @@ Lokale Nachbarschaftsoperationen siehe [Durchschnittberechnung](durchschnittbere
 ***
 
 * [Go to Overview](Home)
-* Previous: [Kosinustransformation](kosinustransformation)
+* Previous: [Lauflängenkodierung](lauflaengenkodierung)
 * Next: [Manhattan-Distanz](manhattan-distanz)

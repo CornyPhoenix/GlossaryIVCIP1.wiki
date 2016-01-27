@@ -10,4 +10,4 @@ Kosinustransformation funktioniert ähnlich der [Fourier-Transformation](fourier
 * [Go to Overview](Home)
 * See also [DCT](dct)
 * Previous: [Korrespondenzproblem](korrespondenzproblem)
-* Next: [Lokale Nachbarschaftsoperationen](lokale-nachbarschaftsoperationen)
+* Next: [Lauflängenkodierung](lauflaengenkodierung)

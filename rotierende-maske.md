@@ -12,4 +12,4 @@ Rotierende Maske ist ein [Bimodaler Durchschnittberechnungsalgorithmus](bimodale
 * [Go to Overview](Home)
 * See also [Bimodale Durchschnittberechnung](bimodale-durchschnittberechnung)
 * Previous: [Rotation](rotation)
-* Next: [Sampling](sampling)
+* Next: [Run-Length Encoding](run-length-encoding)
