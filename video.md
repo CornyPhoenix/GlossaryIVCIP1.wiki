@@ -11,4 +11,4 @@ Video ist ein bewegtes [Bild](bild), also eine zeitliche Aneinandereihung eines 
 * See also [MPEG](mpeg)
 * See also [Multimedia](multimedia)
 * Previous: [Verlustfreie Kompression](verlustfreie-kompression)
-* Next: [Wahrscheinlichkeitsdichte](wahrscheinlichkeitsdichte)
+* Next: [Voxel](voxel)

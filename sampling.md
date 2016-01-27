@@ -7,5 +7,5 @@ _See_ [Abtasten](abtasten)
 ***
 
 * [Go to Overview](Home)
-* Previous: [Run-Length Encoding](lauflaengenkodierung)
+* Previous: [Salz-und-Pfeffer-Rauschen](salz-und-pfeffer-rauschen)
 * Next: [Schachbrett-Distanz](schachbrett-distanz)

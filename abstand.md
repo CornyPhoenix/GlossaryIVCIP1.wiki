@@ -8,5 +8,5 @@ Abstand ist die Entfernung zwischen zwei Punkten mit Koordinaten ![(i,j)](https:
 ***
 
 * [Go to Overview](Home)
-* Previous: [8-Nachbarschaft](8-nachbarschaft)
+* Previous: [Abgrenzungen](abgrenzungen)
 * Next: [Abstraktionslevel](abstraktionslevel)

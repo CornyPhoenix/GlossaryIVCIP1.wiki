@@ -11,4 +11,4 @@ Slit Illumination ist ein Verfahren zur [Binarisieren](binarisieren) bei welchem
 
 * [Go to Overview](Home)
 * Previous: [Skewing](scherung)
-* Next: [Sobel-Operator](sobel-operator)
+* Next: [Slope](steigung)

@@ -8,5 +8,5 @@ _There is no content for Gouraud-Shading yet!_
 ***
 
 * [Go to Overview](Home)
-* Previous: [Generalized Cylinders](generalized-cylinders)
+* Previous: [Gerade Linien in diskreter Darstellung](gerade-linien-in-diskreter-darstellung)
 * Next: [Gradientenoperator](gradientenoperator)

@@ -10,5 +10,5 @@ _There is no content for Subtraktive Farbmischung yet!_
 * [Go to Overview](Home)
 * See also [Farbmodelle](farbmodelle)
 * See also [Komplementärfarben](komplementaerfarben)
-* Previous: [Spektrum](spektrum)
+* Previous: [Steigung](steigung)
 * Next: [Szene](szene)

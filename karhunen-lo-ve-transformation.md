@@ -15,4 +15,4 @@ Das Verfahren funktioniert so, dass zu einem Datensatz die Eigenvektoren und Eig
 
 * [Go to Overview](Home)
 * Previous: [Kantenerkennung](kantenerkennung)
-* Next: [Kirsch-Operator](kirsch-operator)
+* Next: [Kettencode](kettencode)

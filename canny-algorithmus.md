@@ -9,4 +9,4 @@ _There is no content for Canny-Algorithmus yet!_
 
 * [Go to Overview](Home)
 * Previous: [Binarisieren](binarisieren)
-* Next: [CMYK](cmyk)
+* Next: [Chain Code](freeman-code)

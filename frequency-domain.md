@@ -7,5 +7,5 @@ _See_ [Frequenzdomäne](frequenzdomaene)
 ***
 
 * [Go to Overview](Home)
-* Previous: [Fourier-Transformation](fourier-transformation)
+* Previous: [Freeman-Code](kettencode)
 * Next: [Frequenzdomäne](frequenzdomaene)

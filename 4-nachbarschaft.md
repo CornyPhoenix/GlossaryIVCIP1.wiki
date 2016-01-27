@@ -10,6 +10,8 @@
 ***
 
 * [Go to Overview](Home)
+* See also [Abgrenzungen](abgrenzungen)
 * See also [Konnektivität](konnektivitaet)
 * See also [Manhattan-Distanz](manhattan-distanz)
+* Previous: [2. Ableitung](kruemmung)
 * Next: [8-Nachbarschaft](8-nachbarschaft)

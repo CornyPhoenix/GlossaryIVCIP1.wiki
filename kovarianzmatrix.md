@@ -10,4 +10,4 @@ Kovarianzmatrix ![V](https://latex.codecogs.com/gif.latex?V) eines [Bildes](bild
 * [Go to Overview](Home)
 * See also [Eigengesichter](eigengesichter)
 * Previous: [Kosinustransformation](kosinustransformation)
-* Next: [Laplace-Operator](laplace-operator)
+* Next: [Krümmung](kruemmung)

@@ -9,5 +9,5 @@ Bilder pro Sekunde ist ein Maß für die Bildrate eines Films oder einer Fernseh
 
 * [Go to Overview](Home)
 * See also [PAL-Standard](pal-standard)
-* Previous: [Bildanalyse](bildanalyse)
+* Previous: [Bildelemente](bildelemente)
 * Next: [Bildformate](bildformate)

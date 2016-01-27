@@ -9,4 +9,4 @@ Generalized Cylinders sind ein Verfahren, bei welchem ein Kreis oder eine andere
 
 * [Go to Overview](Home)
 * Previous: [Gauß'sche Wahrscheinlichkeitsdichte](gauss-sche-wahrscheinlichkeitsdichte)
-* Next: [Gouraud-Shading](gouraud-shading)
+* Next: [Gerade Linien in diskreter Darstellung](gerade-linien-in-diskreter-darstellung)

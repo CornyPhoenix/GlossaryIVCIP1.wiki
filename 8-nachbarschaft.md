@@ -10,7 +10,9 @@
 ***
 
 * [Go to Overview](Home)
+* See also [Abgrenzungen](abgrenzungen)
+* See also [Kettencode](kettencode)
 * See also [Konnektivität](konnektivitaet)
 * See also [Schachbrett-Distanz](schachbrett-distanz)
 * Previous: [4-Nachbarschaft](4-nachbarschaft)
-* Next: [Abstand](abstand)
+* Next: [Abgrenzungen](abgrenzungen)

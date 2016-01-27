@@ -8,6 +8,7 @@ Bildverarbeitung beschreibt die Aufgabe, Informationen aus einem Bild zu berechn
 ***
 
 * [Go to Overview](Home)
+* See also [Bildsegmentierung](bildsegmentierung)
 * See also [Maschinensehen](maschinensehen)
-* Previous: [Bildrestauration](bildrestauration)
+* Previous: [Bildsegmentierung](bildsegmentierung)
 * Next: [Bildverstehen](bildverstehen)

@@ -4,12 +4,15 @@
 
 ***
 
+* [1. Ableitung](steigung)
+* [2. Ableitung](kruemmung)
 * [4-Nachbarschaft](4-nachbarschaft)
 * [8-Nachbarschaft](8-nachbarschaft)
 
 
 ***
 
+* [Abgrenzungen](abgrenzungen)
 * [Abstand](abstand)
 * [Abstraktionslevel](abstraktionslevel)
 * [Aliasing](treppeneffekt)
@@ -28,11 +31,13 @@
 * [Bikubische Interpolation](bikubische-interpolation)
 * [Bild](bild)
 * [Bildanalyse](bildanalyse)
+* [Bildelemente](bildelemente)
 * [Bilder pro Sekunde](bilder-pro-sekunde)
 * [Bildformate](bildformate)
 * [Bildformation](bildformation)
 * [Bildrate](bilder-pro-sekunde)
 * [Bildrestauration](bildrestauration)
+* [Bildsegmentierung](bildsegmentierung)
 * [Bildverarbeitung](bildverarbeitung)
 * [Bildverstehen](bildverstehen)
 * [Bimodale Durchschnittberechnung](bimodale-durchschnittberechnung)
@@ -41,16 +46,19 @@
 
 ***
 
+* [Chain Code](freeman-code)
 * [CMYK](cmyk)
 * [Computer Vision](maschinensehen)
 * [Cooley & Tukey Decomposition](fast-fourier-transform)
 * [Cross-Section](querschnitt)
+* [Curvature](kruemmung)
 
 
 ***
 
 * [DCT](dct)
 * [DFT](dft)
+* [Dilatation](dilatation)
 * [Diskretisierung](diskretisierung)
 * [distributiv](distributivgesetz)
 * [Distributivgesetz](distributivgesetz)
@@ -67,6 +75,7 @@
 * [Empirischer Mittelwert](empirischer-mittelwert)
 * [Empirische Varianz](empirische-varianz)
 * [Entropie](entropie)
+* [Erosion](erosion)
 * [Euklidischen Abstand](euklidischen-abstand)
 * [Eulersche Formel](eulersche-formel)
 
@@ -81,6 +90,7 @@
 * [Form-konservierendes Abtasttheorem](form-konservierendes-abtasttheorem)
 * [Fourierspektrum](fourierspektrum)
 * [Fourier-Transformation](fourier-transformation)
+* [Freeman-Code](kettencode)
 * [Frequency Domain](frequenzdomaene)
 * [Frequenzdomäne](frequenzdomaene)
 * [Frequenz-Spektrum](fourierspektrum)
@@ -90,6 +100,7 @@
 
 * [Gauß'sche Wahrscheinlichkeitsdichte](gauss-sche-wahrscheinlichkeitsdichte)
 * [Generalized Cylinders](generalized-cylinders)
+* [Gerade Linien in diskreter Darstellung](gerade-linien-in-diskreter-darstellung)
 * [Gradientenoperator](gradientenoperator)
 * [Grenzfrequenz](grenzfrequenz)
 
@@ -126,6 +137,7 @@
 ***
 
 * [Karhunen-Loève-Transformation](karhunen-lo-ve-transformation)
+* [Kettencode](kettencode)
 * [Klique](klique)
 * [Kognitionswissenschaft](kognitionswissenschaft)
 * [kommutativ](kommutativgesetz)
@@ -137,6 +149,8 @@
 * [Korrelation](korrelation)
 * [Kosinustransformation](kosinustransformation)
 * [Kovarianzmatrix](kovarianzmatrix)
+* [Krümmung](kruemmung)
+* [k-Steigung und k-Krümmung](k-steigung-und-k-kruemmung)
 
 
 ***
@@ -153,6 +167,7 @@
 * [Maschinensehen](maschinensehen)
 * [Mexican Hat](bikubische-interpolation)
 * [Mittelwert](empirischer-mittelwert)
+* [Morphologische Operationen](morphologische-operationen)
 * [Moving Picture Experts Group](mpeg)
 * [MPEG](mpeg)
 * [MPEG-7](mpeg-7)
@@ -215,6 +230,7 @@
 
 ***
 
+* [Salz-und-Pfeffer-Rauschen](salz-und-pfeffer-rauschen)
 * [Sampling](abtasten)
 * [Schachbrett-Distanz](schachbrett-distanz)
 * [Schärfen](schaerfen)
@@ -230,16 +246,19 @@
 * [Skalierung](skalierung)
 * [Skewing](scherung)
 * [Slit Illumination](slit-illumination)
+* [Slope](steigung)
 * [Spaltlampenverfahren](slit-illumination)
 * [Spatial Domain](raumdomaene)
 * [Spektrale Bildeigenschaften](spektrale-bildeigenschaften)
 * [Spektrum](spektrum)
+* [Steigung](steigung)
 * [Szene](szene)
 
 
 ***
 
 * [Threshold](schwellwert)
+* [Thresholding](thresholding)
 * [Tiefpassfilter](tiefpassfilter)
 * [Ton](ton)
 * [Translation](translation)
@@ -253,6 +272,7 @@
 * [Verlustbehaftete Kompression](verlustbehaftete-kompression)
 * [Verlustfreie Kompression](verlustfreie-kompression)
 * [Video](video)
+* [Voxel](voxel)
 
 
 ***

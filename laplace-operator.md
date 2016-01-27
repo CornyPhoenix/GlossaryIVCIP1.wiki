@@ -8,5 +8,5 @@ _There is no content for Laplace-Operator yet!_
 ***
 
 * [Go to Overview](Home)
-* Previous: [Kovarianzmatrix](kovarianzmatrix)
+* Previous: [k-Steigung und k-Krümmung](k-steigung-und-k-kruemmung)
 * Next: [Lauflängenkodierung](lauflaengenkodierung)

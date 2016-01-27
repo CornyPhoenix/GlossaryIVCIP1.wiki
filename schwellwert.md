@@ -9,5 +9,6 @@ Schwellwert bezeichnet einen bestimmten Wert, der für ein Verfahren mindestens 
 
 * [Go to Overview](Home)
 * See also [Binarisieren](binarisieren)
+* See also [Thresholding](thresholding)
 * Previous: [Scherung](scherung)
 * Next: [Shading](schattierung)

@@ -8,6 +8,8 @@ _There is no content for Objekte yet!_
 ***
 
 * [Go to Overview](Home)
+* See also [Bildelemente](bildelemente)
 * See also [Relational Models](relational-models)
+* See also [Salz-und-Pfeffer-Rauschen](salz-und-pfeffer-rauschen)
 * Previous: [Object Recognition](objekterkennung)
 * Next: [Objekterkennung](objekterkennung)

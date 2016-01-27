@@ -8,5 +8,5 @@ _There is no content for Kirsch-Operator yet!_
 ***
 
 * [Go to Overview](Home)
-* Previous: [Karhunen-Loève-Transformation](karhunen-lo-ve-transformation)
+* Previous: [Kettencode](kettencode)
 * Next: [Klique](klique)

@@ -16,11 +16,13 @@
 * [Klique](klique)
 * [Kommutativgesetz](kommutativgesetz)
 * [Korrelation](korrelation)
+* [Krümmung](kruemmung)
 * [Manhattan-Distanz](manhattan-distanz)
 * [MSE](mse)
 * [Normalenvektor](normalenvektor)
 * [Schachbrett-Distanz](schachbrett-distanz)
 * [Schwellwert](schwellwert)
+* [Steigung](steigung)
 * [Wahrscheinlichkeitsdichte](wahrscheinlichkeitsdichte)
 
 

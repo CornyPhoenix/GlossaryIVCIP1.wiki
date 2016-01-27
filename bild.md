@@ -8,6 +8,7 @@ Bild ist Sicht einer [Szene](szene).
 ***
 
 * [Go to Overview](Home)
+* See also [Bildsegmentierung](bildsegmentierung)
 * See also [Empirischer Mittelwert](empirischer-mittelwert)
 * See also [Fourier-Transformation](fourier-transformation)
 * See also [Frequenzdomäne](frequenzdomaene)

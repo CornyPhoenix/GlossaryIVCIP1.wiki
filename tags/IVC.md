@@ -54,6 +54,7 @@
 * [Translation](translation)
 * [Treppeneffekt](treppeneffekt)
 * [Video](video)
+* [Voxel](voxel)
 * [Zentralprojektion](zentralprojektion)
 
 

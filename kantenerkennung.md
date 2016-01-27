@@ -8,6 +8,7 @@ _There is no content for Kantenerkennung yet!_
 ***
 
 * [Go to Overview](Home)
-* See also [Bildanalyse](bildanalyse)
+* See also [Bildelemente](bildelemente)
+* See also [Bildsegmentierung](bildsegmentierung)
 * Previous: [JPEG](jpeg)
 * Next: [Karhunen-Loève-Transformation](karhunen-lo-ve-transformation)
