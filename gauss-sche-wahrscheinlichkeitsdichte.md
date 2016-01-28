@@ -13,4 +13,4 @@ Gauß'sche Wahrscheinlichkeitsdichte ist eine [Wahrscheinlichkeitsdichte](wahrsc
 * See also [Rauschen](rauschen)
 * See also [Wahrscheinlichkeitsdichte](wahrscheinlichkeitsdichte)
 * Previous: [Frequenz-Spektrum](fourierspektrum)
-* Next: [Generalized Cylinders](generalized-cylinders)
+* Next: [Generality Assumption](generality-assumption)

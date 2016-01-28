@@ -46,6 +46,7 @@
 
 ***
 
+* [Canny-Edge-Detector](canny-edge-detector)
 * [Chain Code](freeman-code)
 * [CMYK](cmyk)
 * [Computer Vision](maschinensehen)
@@ -195,6 +196,7 @@
 ***
 
 * [PAL-Standard](pal-standard)
+* [PCA](karhunen-lo-ve-transformation)
 * [Perspektische Projektionstransformation](perspektische-projektionstransformation)
 * [Perspektivische Projektionsgeometrie](perspektivische-projektionsgeometrie)
 * [Photometrische Oberflächeneigenschaften](photometrische-oberflaecheneigenschaften)

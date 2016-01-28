@@ -11,7 +11,7 @@
 * [Bimodale Durchschnittberechnung](bimodale-durchschnittberechnung)
 * [Binärbild](binaerbild)
 * [Binarisieren](binarisieren)
-* [Canny-Algorithmus](canny-algorithmus)
+* [Canny-Edge-Detector](canny-edge-detector)
 * [Eulersche Formel](eulersche-formel)
 * [Farbmodelle](farbmodelle)
 * [Filter](filter)

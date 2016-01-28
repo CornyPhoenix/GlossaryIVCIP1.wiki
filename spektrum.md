@@ -14,4 +14,4 @@ Spektrum ein bestimmter Farbkanal, also etwa „Rot“ oder eine andere Farbe, �
 * See also [Multispektrale Bilder](multispektrale-bilder)
 * See also [RGB](rgb)
 * Previous: [Spektrale Bildeigenschaften](spektrale-bildeigenschaften)
-* Next: [Steigung](steigung)
+* Next: [Statistical Decision Theory](statistical-decision-theory)

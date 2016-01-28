@@ -8,5 +8,5 @@ Generalized Cylinders sind ein Verfahren, bei welchem ein Kreis oder eine andere
 ***
 
 * [Go to Overview](Home)
-* Previous: [Gauß'sche Wahrscheinlichkeitsdichte](gauss-sche-wahrscheinlichkeitsdichte)
-* Next: [Gerade Linien in diskreter Darstellung](gerade-linien-in-diskreter-darstellung)
+* Previous: [Generality Assumption](generality-assumption)
+* Next: [General Model vs. Appearance Model](general-model-vs-appearance-model)

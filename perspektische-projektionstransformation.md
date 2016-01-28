@@ -13,5 +13,5 @@ Perspektische Projektionstransformation ist eine Transformation in drei Schritte
 
 * [Go to Overview](Home)
 * See also [Homogene Koordinaten](homogene-koordinaten)
-* Previous: [Parallelprojektion](parallelprojektion)
+* Previous: [Perceptron Learning Rule](perceptron-learning-rule)
 * Next: [Perspektivische Projektionsgeometrie](perspektivische-projektionsgeometrie)

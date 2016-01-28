@@ -1,7 +1,7 @@
 # Pixel
 > tagged with: [#BV1](BV1), [#IVC](IVC)
 
-Pixel ist eine Rasterelement eines gerasterten [Bildes](bild) (Picture Cell). 
+Pixel ist eine Rasterelement eines gerasterten [Bildes](bild) (Picture Cell).  
 
 
 

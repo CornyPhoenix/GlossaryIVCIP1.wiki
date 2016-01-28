@@ -3,7 +3,7 @@
 
 Bildsegmentierung ist eine Disziplin der [Bildverarbeitung](bildverarbeitung), bei der versucht wird, aus rohen [Bildern](bild) [Bildelemente](bildelemente) abzuleiten.
 
-Siehe [Thresholding](thresholding), [Kantenerkennung](kantenerkennung). 
+Siehe [Thresholding](thresholding), [Kantenerkennung](kantenerkennung).  
 
 
 

@@ -1,7 +1,7 @@
 # Dilatation
 > tagged with: [#BV1](BV1)
 
-Dilatation umrahmt das Äußere einer Form. Es entspricht einer *ODER*-Operation mit einem Strukturelement. Der Gegensatz dazu ist [Erosion](erosion). 
+Dilatation umrahmt das Äußere einer Form. Es entspricht einer *ODER*-Operation mit einem Strukturelement. Der Gegensatz dazu ist [Erosion](erosion).  
 
 ![erosiondilation](img/erosiondilation.png)
 

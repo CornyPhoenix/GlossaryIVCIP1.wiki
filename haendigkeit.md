@@ -8,5 +8,5 @@ _There is no content for Händigkeit yet!_
 ***
 
 * [Go to Overview](Home)
-* Previous: [Grenzfrequenz](grenzfrequenz)
+* Previous: [Grouping](grouping)
 * Next: [Hauptkomponentenanalyse](karhunen-lo-ve-transformation)

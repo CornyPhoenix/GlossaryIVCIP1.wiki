@@ -12,5 +12,5 @@ Szene ist eine Sektion der realen Welt.
 * See also [Bild](bild)
 * See also [Kovarianzmatrix](kovarianzmatrix)
 * See also [Rekonstruktion und Interpretation](rekonstruktion-und-interpretation)
-* Previous: [Subtraktive Farbmischung](subtraktive-farbmischung)
+* Previous: [Supervised Learning](supervised-learning)
 * Next: [Szeneninterpretation](szeneninterpretation)

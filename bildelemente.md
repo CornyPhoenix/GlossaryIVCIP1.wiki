@@ -1,7 +1,7 @@
 # Bildelemente
 > tagged with: [#BV1](BV1)
 
-Bildelemente sind das Produkt der [Bildsegmentierung](bildsegmentierung) und Edukt der Gruppierung und des Suchens. Sie können ganze [Objekte](objekte) sein, [Kantenlinien](kantenerkennung) oder Kantelemente, Vertixe 
+Bildelemente sind das Produkt der [Bildsegmentierung](bildsegmentierung) und Edukt der Gruppierung und des Suchens. Sie können ganze [Objekte](objekte) sein, [Kantenlinien](kantenerkennung) oder Kantelemente, Vertixe  
 
 
 

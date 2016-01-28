@@ -10,4 +10,4 @@ Binarisieren beschreibt den Vorgang, bei welchem aus einem graustufigen Bild ein
 * [Go to Overview](Home)
 * See also [Slit Illumination](slit-illumination)
 * Previous: [Binärbild](binaerbild)
-* Next: [Canny-Algorithmus](canny-algorithmus)
+* Next: [Canny-Edge-Detector](canny-edge-detector)

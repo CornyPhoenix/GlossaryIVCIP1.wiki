@@ -1,7 +1,7 @@
 # Steigung
 > tagged with: [#Math](Math)
 
-Steigung ist der Abstand eines Signals zur nächsten Stelle. Bei einer Funktion ist dies die 1. Ableitung. 
+Steigung ist der Abstand eines Signals zur nächsten Stelle. Bei einer Funktion ist dies die 1. Ableitung.  
 
 
 
@@ -9,5 +9,5 @@ Steigung ist der Abstand eines Signals zur nächsten Stelle. Bei einer Funktion 
 
 * [Go to Overview](Home)
 * See also [Krümmung](kruemmung)
-* Previous: [Spektrum](spektrum)
+* Previous: [Statistical Decision Theory](statistical-decision-theory)
 * Next: [Subtraktive Farbmischung](subtraktive-farbmischung)

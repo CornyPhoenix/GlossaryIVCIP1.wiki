@@ -1,7 +1,7 @@
 # Krümmung
 > tagged with: [#Math](Math)
 
-Krümmung ist der Abstand der [Steigung](steigung) eines Signals zur nächsten Stelle. Bei einer Funktion ist dies die 2. Ableitung. 
+Krümmung ist der Abstand der [Steigung](steigung) eines Signals zur nächsten Stelle. Bei einer Funktion ist dies die 2. Ableitung.  
 
 
 

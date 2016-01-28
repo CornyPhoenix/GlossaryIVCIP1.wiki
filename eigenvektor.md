@@ -9,5 +9,5 @@ Eigenvektor einer Abbildung ist in der linearen Algebra ein vom Nullvektor versc
 
 * [Go to Overview](Home)
 * See also [Eigengesichter](eigengesichter)
-* Previous: [Eigengesichter](eigengesichter)
+* Previous: [Eigenvector-Analysis](eigenvector-analysis)
 * Next: [Einfache Glättung](einfache-glaettung)

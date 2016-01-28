@@ -1,5 +1,5 @@
 # Tiefpassfilter
-> tagged with: [#BV1](BV1)
+> tagged with: [#BV1](BV1), [#Wichtig](Wichtig)
 
 Tiefpassfilter lässt tiefe Frequenzen durch, [filtert](filter) allerdings hohe Signale weg.  
 

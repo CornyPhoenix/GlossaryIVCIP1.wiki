@@ -10,5 +10,5 @@ Skalierung ist eine [Koordinaten-Transformation](koordinaten-transformationen) f
 * [Go to Overview](Home)
 * See also [Koordinaten-Transformationen](koordinaten-transformationen)
 * See also [Translation](translation)
-* Previous: [Shape-preserving Sampling Theorem](form-konservierendes-abtasttheorem)
+* Previous: [Simple 2D Shape Features](simple-2d-shape-features)
 * Next: [Skewing](scherung)

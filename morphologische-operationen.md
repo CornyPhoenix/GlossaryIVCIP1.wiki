@@ -3,7 +3,7 @@
 
 Morphologische Operationen sind Operationen welche die Struktur betreffen und sind für verschiedene Disziplinen geeignet, insbesondere aber für die [Bildsegmentierung](bildsegmentierung).
 
-Einige Operationen sind: [Dilatation](dilatation), [Erosion](erosion) sowie Opening (Erosion gefolgt von Dilatation) und Closing (Dilatation gefolgt von Erosion) 
+Einige Operationen sind: [Dilatation](dilatation), [Erosion](erosion) sowie Opening (Erosion gefolgt von Dilatation) und Closing (Dilatation gefolgt von Erosion)  
 
 
 

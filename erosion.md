@@ -1,7 +1,7 @@
 # Erosion
 > tagged with: [#BV1](BV1)
 
-Erosion trägt das Innere einer Form ab. Es entspricht einer *UND*-Operation mit einem Strukturelement. Der Gegensatz dazu ist [Dilatation](dilatation). 
+Erosion trägt das Innere einer Form ab. Es entspricht einer *UND*-Operation mit einem Strukturelement. Der Gegensatz dazu ist [Dilatation](dilatation).  
 
 ![erosiondilation](img/erosiondilation.png)
 

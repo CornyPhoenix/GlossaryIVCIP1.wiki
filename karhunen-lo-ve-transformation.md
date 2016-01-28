@@ -1,5 +1,5 @@
 # Karhunen-Loève-Transformation
-> tagged with: [#BV1](BV1)
+> tagged with: [#BV1](BV1), [#Wichtig](Wichtig)
 
 Karhunen-Loève-Transformation ist ein Verfahren zur [verlustbehafteten Kompression](verlustbehaftete-kompression) der multivariaten Statistik. Sie dient dazu, umfangreiche Datensätze zu strukturieren, zu vereinfachen und zu veranschaulichen, indem eine Vielzahl statistischer Variablen durch eine geringere Zahl möglichst aussagekräftiger Linearkombinationen (die „Hauptkomponenten“) genähert wird.
 

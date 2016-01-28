@@ -14,5 +14,5 @@ Optimale Quantisierung *Annahme:* [Wahrscheinlichkeitsdichte](wahrscheinlichkeit
 ***
 
 * [Go to Overview](Home)
-* Previous: [Octree](octree)
+* Previous: [Optical Flow Constraint Equation](optical-flow-constraint-equation)
 * Next: [PAL-Standard](pal-standard)

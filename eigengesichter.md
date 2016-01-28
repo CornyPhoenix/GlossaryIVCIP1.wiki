@@ -11,4 +11,4 @@ Eigengesichter sind [Eigenvektoren](eigenvektor) einer [Kovarianzmatrix](kovaria
 
 * [Go to Overview](Home)
 * Previous: [Eigenfaces](eigengesichter)
-* Next: [Eigenvektor](eigenvektor)
+* Next: [Eigenvector-Analysis](eigenvector-analysis)

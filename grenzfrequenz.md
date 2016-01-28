@@ -11,4 +11,4 @@ Grenzfrequenz ist die höchste Frequenz, für die das [Fourierspektrum](fouriers
 * See also [PAL-Standard](pal-standard)
 * See also [Shannons Abtasttheorem](shannons-abtasttheorem)
 * Previous: [Gradientenoperator](gradientenoperator)
-* Next: [Händigkeit](haendigkeit)
+* Next: [Grouping](grouping)
