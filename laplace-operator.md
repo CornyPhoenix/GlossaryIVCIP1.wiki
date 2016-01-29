@@ -1,7 +1,9 @@
 # Laplace-Operator
 > tagged with: [#IVC](IVC), [#BV1](BV1)
 
-_There is no content for Laplace-Operator yet!_
+Laplace-Operator ist anfällig gegenüber [Bildrauschen](rauschen). Er berechnet die [Krümmung](kruemmung) auf Basis vierer Differenzen.  
+
+![laplace](img/laplace.png)
 
 
 
@@ -9,4 +11,4 @@ _There is no content for Laplace-Operator yet!_
 
 * [Go to Overview](Home)
 * Previous: [k-Steigung und k-Krümmung](k-steigung-und-k-kruemmung)
-* Next: [Lauflängenkodierung](lauflaengenkodierung)
+* Next: [Laplacian of Gaussian](laplacian-of-gaussian)

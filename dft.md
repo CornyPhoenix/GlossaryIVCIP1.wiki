@@ -11,4 +11,4 @@ DFT steht für Diskrete [Fourier-Transformation](fourier-transformation).
 * See also [Frequenzdomäne](frequenzdomaene)
 * See also [Raumdomäne](raumdomaene)
 * Previous: [DCT](dct)
-* Next: [Dilatation](dilatation)
+* Next: [Difference of Gaussians](difference-of-gaussians)

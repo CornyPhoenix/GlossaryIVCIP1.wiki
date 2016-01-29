@@ -1,7 +1,7 @@
 # Kirsch-Operator
 > tagged with: [#IVC](IVC), [#BV1](BV1)
 
-_There is no content for Kirsch-Operator yet!_
+Kirsch-Operator berechnet die [Steigung](steigung) auf Basis einer 3×3-Nachbarschaft, die in 45° Schritten konstruiert wird.  
 
 
 

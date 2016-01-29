@@ -9,5 +9,5 @@ _There is no content for Mehrdeutige Sensor-Antwort yet!_
 ***
 
 * [Go to Overview](Home)
-* Previous: [Maschinensehen](maschinensehen)
-* Next: [Mexican Hat](bikubische-interpolation)
+* Previous: [Maximum-Likelihood-Methode](maximum-likelihood-methode)
+* Next: [Mexican Hat](laplacian-of-gaussian)

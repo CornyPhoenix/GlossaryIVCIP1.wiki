@@ -14,6 +14,7 @@ Die Faltung ist [assoziativ](assoziativgesetz), [kommutativ](kommutativgesetz) u
 ***
 
 * [Go to Overview](Home)
+* See also [Canny-Edge-Detector](canny-edge-detector)
 * See also [Filter](filter)
 * See also [Korrelation](korrelation)
 * Previous: [Eulersche Formel](eulersche-formel)

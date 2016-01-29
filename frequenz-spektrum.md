@@ -8,4 +8,4 @@ _See_ [Fourierspektrum](fourierspektrum)
 
 * [Go to Overview](Home)
 * Previous: [Frequenzdomäne](frequenzdomaene)
-* Next: [Gauß'sche Wahrscheinlichkeitsdichte](gauss-sche-wahrscheinlichkeitsdichte)
+* Next: [Gauß-Filter](gauss-filter)

@@ -9,4 +9,4 @@ Redundanz einer Kodierung individueller [Pixel](pixel) ist ![r = b - H](https://
 
 * [Go to Overview](Home)
 * Previous: [Rechteckige Raster](rechteckige-raster)
-* Next: [Rekonstruktion einer Bildfunktion von Aufnahmen](rekonstruktion-einer-bildfunktion-von-aufnahmen)
+* Next: [Regionen](regionen)

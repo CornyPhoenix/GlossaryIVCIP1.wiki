@@ -10,4 +10,4 @@ Assoziativgesetz gilt, wenn die Reihenfolge der Ausführung einer Operation ![\t
 * [Go to Overview](Home)
 * See also [Faltung](faltung)
 * Previous: [assoziativ](assoziativgesetz)
-* Next: [Aufgabenorientierung](aufgabenorientierung)
+* Next: [atan2](arkustangens-mit-2-argumenten)

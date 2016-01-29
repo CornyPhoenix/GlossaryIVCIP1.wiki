@@ -7,5 +7,5 @@ _See_ [Rauschen](rauschen)
 ***
 
 * [Go to Overview](Home)
-* Previous: [NCS*](ncs)
-* Next: [Normalenvektor](normalenvektor)
+* Previous: [NMS](non-maximal-suppression)
+* Next: [Non-Maximal Suppression](non-maximal-suppression)

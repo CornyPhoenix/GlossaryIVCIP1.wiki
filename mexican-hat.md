@@ -1,6 +1,6 @@
 # Mexican Hat
 
-_See_ [Bikubische Interpolation](bikubische-interpolation)
+_See_ [Laplacian of Gaussian](laplacian-of-gaussian)
 
 
 

@@ -10,4 +10,4 @@ Distributivgesetz gilt, wenn zwei Verknüpfungen ![+](https://latex.codecogs.com
 * [Go to Overview](Home)
 * See also [Faltung](faltung)
 * Previous: [distributiv](distributivgesetz)
-* Next: [Druck-Farbmodelle](druck-farbmodelle)
+* Next: [DoG](difference-of-gaussians)

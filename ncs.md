@@ -11,4 +11,4 @@ NCS* ist ein [Farbmodell](farbmodelle), welches als Spindel dargestellt wird.
 * [Go to Overview](Home)
 * See also [Farbmodelle](farbmodelle)
 * Previous: [Natürlichsprachliche Beschreibung](natuerlichsprachliche-beschreibung)
-* Next: [Noise](rauschen)
+* Next: [NMS](non-maximal-suppression)

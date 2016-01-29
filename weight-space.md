@@ -8,5 +8,5 @@ _There is no content for Weight Space yet!_
 ***
 
 * [Go to Overview](Home)
-* Previous: [Wahrscheinlichkeitsdichte](wahrscheinlichkeitsdichte)
+* Previous: [Wasserscheiden-Segmentation](wasserscheiden-segmentation)
 * Next: [YUV](yuv)

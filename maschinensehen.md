@@ -9,5 +9,5 @@ Maschinensehen beschreibt einen generelleren Begriff für das ganze Feld; beinha
 
 * [Go to Overview](Home)
 * See also [Kognitionswissenschaft](kognitionswissenschaft)
-* Previous: [Manhattan-Distanz](manhattan-distanz)
-* Next: [Mehrdeutige Sensor-Antwort](mehrdeutige-sensor-antwort)
+* Previous: [Marr-Hildreth-Operator](marr-hildreth-operator)
+* Next: [Maximum-Likelihood-Edge-Finding](maximum-likelihood-edge-finding)

@@ -8,5 +8,5 @@ Aufgabenorientierung meint Aktionen, die zum erfüllen einer bestimmten Aufgabe 
 ***
 
 * [Go to Overview](Home)
-* Previous: [Assoziativgesetz](assoziativgesetz)
+* Previous: [atan2](arkustangens-mit-2-argumenten)
 * Next: [Bandbreite](grenzfrequenz)

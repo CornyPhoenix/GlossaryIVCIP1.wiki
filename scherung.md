@@ -12,4 +12,4 @@ Scherung ist eine [Koordinaten-Transformation](koordinaten-transformationen) fü
 * [Go to Overview](Home)
 * See also [Koordinaten-Transformationen](koordinaten-transformationen)
 * Previous: [Schattierung](schattierung)
-* Next: [Schwellwert](schwellwert)
+* Next: [Schwarz-Weiß-Bild](binaerbild)

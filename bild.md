@@ -9,11 +9,13 @@ Bild ist Sicht einer [Szene](szene).
 
 * [Go to Overview](Home)
 * See also [Bildsegmentierung](bildsegmentierung)
+* See also [Canny-Edge-Detector](canny-edge-detector)
 * See also [Empirischer Mittelwert](empirischer-mittelwert)
 * See also [Fourier-Transformation](fourier-transformation)
 * See also [Frequenzdomäne](frequenzdomaene)
 * See also [Grenzfrequenz](grenzfrequenz)
 * See also [Histogramm](histogramm)
+* See also [Hysterese](hysterese)
 * See also [Kovarianzmatrix](kovarianzmatrix)
 * See also [Multimedia](multimedia)
 * See also [Pixel](pixel)

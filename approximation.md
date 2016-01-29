@@ -10,4 +10,4 @@ Approximation ist ein Verfahren, bei dem versucht wird, eine Funktion zu finden,
 * [Go to Overview](Home)
 * See also [Interpolation](interpolation)
 * Previous: [Antialiasing-Filter](antialiasing-filter)
-* Next: [assoziativ](assoziativgesetz)
+* Next: [Arkustangens mit 2 Argumenten](arkustangens-mit-2-argumenten)

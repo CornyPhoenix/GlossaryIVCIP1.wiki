@@ -18,8 +18,10 @@
 * [Aliasing](treppeneffekt)
 * [Antialiasing-Filter](antialiasing-filter)
 * [Approximation](approximation)
+* [Arkustangens mit 2 Argumenten](arkustangens-mit-2-argumenten)
 * [assoziativ](assoziativgesetz)
 * [Assoziativgesetz](assoziativgesetz)
+* [atan2](arkustangens-mit-2-argumenten)
 * [Aufgabenorientierung](aufgabenorientierung)
 
 
@@ -59,10 +61,12 @@
 
 * [DCT](dct)
 * [DFT](dft)
+* [Difference of Gaussians](difference-of-gaussians)
 * [Dilatation](dilatation)
 * [Diskretisierung](diskretisierung)
 * [distributiv](distributivgesetz)
 * [Distributivgesetz](distributivgesetz)
+* [DoG](difference-of-gaussians)
 * [Druck-Farbmodelle](druck-farbmodelle)
 * [Durchschnittberechnung](durchschnittberechnung)
 
@@ -73,6 +77,7 @@
 * [Eigengesichter](eigengesichter)
 * [Eigenvektor](eigenvektor)
 * [Einfache Glättung](einfache-glaettung)
+* [Einheitlichkeitsvermutung](einheitlichkeitsvermutung)
 * [Empirischer Mittelwert](empirischer-mittelwert)
 * [Empirische Varianz](empirische-varianz)
 * [Entropie](entropie)
@@ -99,10 +104,12 @@
 
 ***
 
+* [Gauß-Filter](gauss-filter)
 * [Gauß'sche Wahrscheinlichkeitsdichte](gauss-sche-wahrscheinlichkeitsdichte)
 * [Generalized Cylinders](generalized-cylinders)
 * [Gerade Linien in diskreter Darstellung](gerade-linien-in-diskreter-darstellung)
 * [Gradientenoperator](gradientenoperator)
+* [Grauwert-Unterbrechungen](grauwert-unterbrechungen)
 * [Grenzfrequenz](grenzfrequenz)
 
 
@@ -117,10 +124,12 @@
 * [Hochpassfilter](hochpassfilter)
 * [Homogene Koordinaten](homogene-koordinaten)
 * [Hotelling Transform](karhunen-lo-ve-transformation)
+* [Hough-Transformation](hough-transformation)
 * [HSB](hsb)
 * [HSI](hsi)
 * [HSV](hsi)
 * [Huffman-Kodierung](huffman-kodierung)
+* [Hysterese](hysterese)
 
 
 ***
@@ -139,6 +148,7 @@
 
 * [Karhunen-Loève-Transformation](karhunen-lo-ve-transformation)
 * [Kettencode](kettencode)
+* [Kirsch-Operator](kirsch-operator)
 * [Klique](klique)
 * [Kognitionswissenschaft](kognitionswissenschaft)
 * [kommutativ](kommutativgesetz)
@@ -156,7 +166,10 @@
 
 ***
 
+* [Laplace-Operator](laplace-operator)
+* [Laplacian of Gaussian](laplacian-of-gaussian)
 * [Lauflängenkodierung](lauflaengenkodierung)
+* [LoG](laplacian-of-gaussian)
 * [Lokale Nachbarschaftsoperationen](lokale-nachbarschaftsoperationen)
 * [Lossless Predictive Coding](lossless-predictive-coding)
 * [Lossy Prediction](lossy-prediction)
@@ -165,8 +178,11 @@
 ***
 
 * [Manhattan-Distanz](manhattan-distanz)
+* [Marr-Hildreth-Operator](marr-hildreth-operator)
 * [Maschinensehen](maschinensehen)
-* [Mexican Hat](bikubische-interpolation)
+* [Maximum-Likelihood-Edge-Finding](maximum-likelihood-edge-finding)
+* [Maximum-Likelihood-Methode](maximum-likelihood-methode)
+* [Mexican Hat](laplacian-of-gaussian)
 * [Mittelwert](empirischer-mittelwert)
 * [Morphologische Operationen](morphologische-operationen)
 * [Moving Picture Experts Group](mpeg)
@@ -184,7 +200,9 @@
 * [Natürliche Bilder](natuerliche-bilder)
 * [Natürlichsprachliche Beschreibung](natuerlichsprachliche-beschreibung)
 * [NCS*](ncs)
+* [NMS](non-maximal-suppression)
 * [Noise](rauschen)
+* [Non-Maximal Suppression](non-maximal-suppression)
 
 
 ***
@@ -221,10 +239,12 @@
 * [Rauschen](rauschen)
 * [Rechteckige Raster](rechteckige-raster)
 * [Redundanz](redundanz)
+* [Regionen](regionen)
 * [Rekonstruktion einer Bildfunktion von Aufnahmen](rekonstruktion-einer-bildfunktion-von-aufnahmen)
 * [Rekonstruktion und Interpretation](rekonstruktion-und-interpretation)
 * [Relational Models](relational-models)
 * [RGB](rgb)
+* [Robert's Cross-Operator](robert-s-cross-operator)
 * [Rotation](rotation)
 * [Rotierende Maske](rotierende-maske)
 * [Run-Length Encoding](lauflaengenkodierung)
@@ -240,6 +260,7 @@
 * [Scharzweiß-Bild](binaerbild)
 * [Schattierung](schattierung)
 * [Scherung](scherung)
+* [Schwarz-Weiß-Bild](binaerbild)
 * [Schwellwert](schwellwert)
 * [Shading](schattierung)
 * [Shannons Abtasttheorem](shannons-abtasttheorem)
@@ -249,6 +270,7 @@
 * [Skewing](scherung)
 * [Slit Illumination](slit-illumination)
 * [Slope](steigung)
+* [Sobel-Operator](sobel-operator)
 * [Spaltlampenverfahren](slit-illumination)
 * [Spatial Domain](raumdomaene)
 * [Spektrale Bildeigenschaften](spektrale-bildeigenschaften)
@@ -280,6 +302,7 @@
 ***
 
 * [Wahrscheinlichkeitsdichte](wahrscheinlichkeitsdichte)
+* [Wasserscheiden-Segmentation](wasserscheiden-segmentation)
 
 
 ***

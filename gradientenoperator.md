@@ -10,4 +10,4 @@ Gradientenoperator findet Differenzen zwischen einzelnen [Pixeln](pixel).
 * [Go to Overview](Home)
 * See also [Scharr-Operator](scharr-operator)
 * Previous: [Gouraud-Shading](gouraud-shading)
-* Next: [Grenzfrequenz](grenzfrequenz)
+* Next: [Grauwert-Unterbrechungen](grauwert-unterbrechungen)

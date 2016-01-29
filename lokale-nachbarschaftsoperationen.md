@@ -8,5 +8,5 @@ Lokale Nachbarschaftsoperationen siehe [Durchschnittberechnung](durchschnittbere
 ***
 
 * [Go to Overview](Home)
-* Previous: [Lochkamera](lochkamera)
+* Previous: [LoG](laplacian-of-gaussian)
 * Next: [Lossless Predictive Coding](lossless-predictive-coding)

@@ -11,4 +11,4 @@ Wahrscheinlichkeitsdichte ist ein Hilfsmittel zur Beschreibung einer stetigen Wa
 * See also [Gauß'sche Wahrscheinlichkeitsdichte](gauss-sche-wahrscheinlichkeitsdichte)
 * See also [Optimale Quantisierung](optimale-quantisierung)
 * Previous: [Voxel](voxel)
-* Next: [Weight Space](weight-space)
+* Next: [Wasserscheiden-Segmentation](wasserscheiden-segmentation)

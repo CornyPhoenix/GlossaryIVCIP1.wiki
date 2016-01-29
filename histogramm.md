@@ -12,5 +12,6 @@ Histogramm ![h_f(z)](https://latex.codecogs.com/gif.latex?h_f%28z%29) eines [Bil
 * [Go to Overview](Home)
 * See also [Histogramm-Angleichung](histogramm-angleichung)
 * See also [Histogramm-Projektionen](histogramm-projektionen)
+* See also [Regionen](regionen)
 * Previous: [Hexagonale Raster](hexagonale-raster)
 * Next: [Histogramm-Angleichung](histogramm-angleichung)

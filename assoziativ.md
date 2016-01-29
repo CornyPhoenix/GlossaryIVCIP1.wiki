@@ -7,5 +7,5 @@ _See_ [Assoziativgesetz](assoziativgesetz)
 ***
 
 * [Go to Overview](Home)
-* Previous: [Approximation](approximation)
+* Previous: [Arkustangens mit 2 Argumenten](arkustangens-mit-2-argumenten)
 * Next: [Assoziativgesetz](assoziativgesetz)

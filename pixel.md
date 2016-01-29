@@ -17,6 +17,7 @@ Pixel ist eine Rasterelement eines gerasterten [Bildes](bild) (Picture Cell).
 * See also [Hexagonale Raster](hexagonale-raster)
 * See also [Konnektivität](konnektivitaet)
 * See also [Lossless Predictive Coding](lossless-predictive-coding)
+* See also [Non-Maximal Suppression](non-maximal-suppression)
 * See also [Querschnitt](querschnitt)
 * See also [Räumliche Quantisierung](raeumliche-quantisierung)
 * See also [Rechteckige Raster](rechteckige-raster)

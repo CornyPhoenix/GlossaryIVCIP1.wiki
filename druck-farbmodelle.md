@@ -8,5 +8,5 @@ Druck-Farbmodelle sind [Farbmodelle](farbmodelle), die extra für Druckmedien ge
 
 * [Go to Overview](Home)
 * See also [CMYK](cmyk)
-* Previous: [Distributivgesetz](distributivgesetz)
+* Previous: [DoG](difference-of-gaussians)
 * Next: [Durchschnittberechnung](durchschnittberechnung)

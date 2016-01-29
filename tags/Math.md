@@ -2,7 +2,9 @@
 
 * [Abstand](abstand)
 * [Approximation](approximation)
+* [Arkustangens mit 2 Argumenten](arkustangens-mit-2-argumenten)
 * [Assoziativgesetz](assoziativgesetz)
+* [Difference of Gaussians](difference-of-gaussians)
 * [Diskretisierung](diskretisierung)
 * [Distributivgesetz](distributivgesetz)
 * [Eigenvektor](eigenvektor)
@@ -18,6 +20,7 @@
 * [Korrelation](korrelation)
 * [Krümmung](kruemmung)
 * [Manhattan-Distanz](manhattan-distanz)
+* [Maximum-Likelihood-Methode](maximum-likelihood-methode)
 * [MSE](mse)
 * [Normalenvektor](normalenvektor)
 * [Schachbrett-Distanz](schachbrett-distanz)

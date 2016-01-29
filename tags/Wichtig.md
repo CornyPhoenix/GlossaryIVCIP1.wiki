@@ -10,7 +10,7 @@
 * [Generality Assumption](generality-assumption)
 * [General Model vs. Appearance Model](general-model-vs-appearance-model)
 * [Grouping](grouping)
-* [Hough-Transform](hough-transform)
+* [Hough-Transformation](hough-transformation)
 * [JPEG](jpeg)
 * [Kantenerkennung](kantenerkennung)
 * [Karhunen-Loève-Transformation](karhunen-lo-ve-transformation)
