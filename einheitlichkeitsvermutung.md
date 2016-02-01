@@ -9,4 +9,4 @@ Einheitlichkeitsvermutung besagt, dass bedeutungsvolle [Objekte](objekte) in [Re
 
 * [Go to Overview](Home)
 * Previous: [Einfache Glättung](einfache-glaettung)
-* Next: [Empirischer Mittelwert](empirischer-mittelwert)
+* Next: [Einschränkungsgleichung des Optischen Flusses](einschraenkungsgleichung-des-optischen-flusses)

@@ -9,4 +9,4 @@ _There is no content for Basic Interpretation Algorithm yet!_
 
 * [Go to Overview](Home)
 * Previous: [Bandpassfilter](bandpassfilter)
-* Next: [Basic Pattern Recognition](basic-pattern-recognition)
+* Next: [Bayes' Entscheidungsregel](bayes-entscheidungsregel)

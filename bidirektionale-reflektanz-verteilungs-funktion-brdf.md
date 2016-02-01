@@ -10,5 +10,5 @@ _There is no content for Bidirektionale Reflektanz-Verteilungs-Funktion (BRDF) y
 
 * [Go to Overview](Home)
 * See also [Photometrische Oberflächeneigenschaften](photometrische-oberflaecheneigenschaften)
-* Previous: [Beidäugiges Stereo](beidaeugiges-stereo)
+* Previous: [Bewegungsanalyse](bewegungsanalyse)
 * Next: [Bikubische Interpolation](bikubische-interpolation)

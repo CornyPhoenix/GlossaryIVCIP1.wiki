@@ -7,5 +7,5 @@ _See_ [Scherung](scherung)
 ***
 
 * [Go to Overview](Home)
-* Previous: [Skalierung](skalierung)
+* Previous: [Skeletonization](skeletonization)
 * Next: [Slit Illumination](slit-illumination)

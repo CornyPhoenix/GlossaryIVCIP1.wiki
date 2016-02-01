@@ -12,5 +12,5 @@ Form-konservierendes Abtasttheorem (Shape-preserving Sampling of Binary Images) 
 ***
 
 * [Go to Overview](Home)
-* Previous: [Foo](foo)
+* Previous: [Flat-Shading](flat-shading)
 * Next: [Fourier-Dekomposition](fourier-dekomposition)

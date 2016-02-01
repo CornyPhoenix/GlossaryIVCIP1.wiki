@@ -7,5 +7,5 @@ _See_ [Schwellwert](schwellwert)
 ***
 
 * [Go to Overview](Home)
-* Previous: [Szeneninterpretation](szeneninterpretation)
+* Previous: [Template](template)
 * Next: [Thresholding](thresholding)

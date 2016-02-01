@@ -12,4 +12,4 @@ Trianguläre Raster ist ein [Raster](raster) mit dreieckigen [Pixeln](pixel).
 * [Go to Overview](Home)
 * See also [Raster](raster)
 * Previous: [Treppeneffekt](treppeneffekt)
-* Next: [Varianz](empirische-varianz)
+* Next: [Triangulation](constrained-delaunay-triangulation)

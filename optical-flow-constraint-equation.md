@@ -1,12 +1,11 @@
 # Optical Flow Constraint Equation
-> tagged with: [#BV1](BV1), [#Wichtig](Wichtig)
 
-_There is no content for Optical Flow Constraint Equation yet!_
+_See_ [Einschränkungsgleichung des Optischen Flusses](einschraenkungsgleichung-des-optischen-flusses)
 
 
 
 ***
 
 * [Go to Overview](Home)
-* Previous: [Octree](octree)
+* Previous: [OFCE](einschraenkungsgleichung-des-optischen-flusses)
 * Next: [Optimale Quantisierung](optimale-quantisierung)

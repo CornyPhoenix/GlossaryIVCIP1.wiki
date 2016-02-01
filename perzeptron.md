@@ -1,5 +1,5 @@
 # Perzeptron
-> tagged with: [#BV1](BV1)
+> tagged with: [#BV1](BV1), [#Wichtig](Wichtig)
 
 _There is no content for Perzeptron yet!_
 

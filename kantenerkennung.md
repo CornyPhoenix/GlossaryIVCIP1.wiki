@@ -1,7 +1,7 @@
 # Kantenerkennung
 > tagged with: [#BV1](BV1), [#IVC](IVC), [#Wichtig](Wichtig)
 
-_There is no content for Kantenerkennung yet!_
+Kantenerkennung beschreibt die Aufgabe, in einem [Bild](bild) Kanten eines [Objekts](objekte) oder einer Region festzustellen.  
 
 
 

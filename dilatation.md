@@ -14,5 +14,5 @@ Dilatation umrahmt das Äußere einer Form. Es entspricht einer *ODER*-Operation
 * [Go to Overview](Home)
 * See also [Erosion](erosion)
 * See also [Morphologische Operationen](morphologische-operationen)
-* Previous: [Difference of Gaussians](difference-of-gaussians)
+* Previous: [Differenzbilder](differenzbilder)
 * Next: [Diskretisierung](diskretisierung)

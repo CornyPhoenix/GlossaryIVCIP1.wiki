@@ -10,4 +10,4 @@ Entropie einer Pixelquelle ist die durchschnittliche Anzahl an Bits, die benöti
 * [Go to Overview](Home)
 * See also [Redundanz](redundanz)
 * Previous: [Empirische Varianz](empirische-varianz)
-* Next: [Erosion](erosion)
+* Next: [Entscheidungstheorie](entscheidungstheorie)

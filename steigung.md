@@ -14,5 +14,5 @@ Steigung ist der Abstand eines Signals zur nächsten Stelle. Bei einer Funktion 
 * See also [Krümmung](kruemmung)
 * See also [Robert's Cross-Operator](robert-s-cross-operator)
 * See also [Sobel-Operator](sobel-operator)
-* Previous: [Statistical Decision Theory](statistical-decision-theory)
+* Previous: [Spektrum](spektrum)
 * Next: [Subtraktive Farbmischung](subtraktive-farbmischung)

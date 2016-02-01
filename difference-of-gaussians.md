@@ -12,4 +12,4 @@ Difference of Gaussians (DoG) nähert den Laplacian of Gaussian mithilfe der Dif
 * [Go to Overview](Home)
 * See also [Laplacian of Gaussian](laplacian-of-gaussian)
 * Previous: [DFT](dft)
-* Next: [Dilatation](dilatation)
+* Next: [Differenzbilder](differenzbilder)

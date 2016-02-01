@@ -12,5 +12,5 @@ Krümmung ist der Abstand der [Steigung](steigung) eines Signals zur nächsten S
 * See also [k-Steigung und k-Krümmung](k-steigung-und-k-kruemmung)
 * See also [Laplace-Operator](laplace-operator)
 * See also [Marr-Hildreth-Operator](marr-hildreth-operator)
-* Previous: [Kovarianzmatrix](kovarianzmatrix)
+* Previous: [Kreuzkorrelation](kreuzkorrelation)
 * Next: [k-Steigung und k-Krümmung](k-steigung-und-k-kruemmung)

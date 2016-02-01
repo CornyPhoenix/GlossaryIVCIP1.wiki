@@ -9,6 +9,7 @@ Skalierung ist eine [Koordinaten-Transformation](koordinaten-transformationen) f
 
 * [Go to Overview](Home)
 * See also [Koordinaten-Transformationen](koordinaten-transformationen)
+* See also [Template](template)
 * See also [Translation](translation)
 * Previous: [Simple 2D Shape Features](simple-2d-shape-features)
-* Next: [Skewing](scherung)
+* Next: [Skeletonization](skeletonization)

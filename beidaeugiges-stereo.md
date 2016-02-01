@@ -10,5 +10,6 @@ Beidäugiges Stereo ist ein Prinzip, bei welchem zwei Kameras eine [Szene](szene
 ***
 
 * [Go to Overview](Home)
-* Previous: [Bayes Classification](bayes-classification)
-* Next: [Bidirektionale Reflektanz-Verteilungs-Funktion (BRDF)](bidirektionale-reflektanz-verteilungs-funktion-brdf)
+* See also [Korrespondenzproblem](korrespondenzproblem)
+* Previous: [Bayes' Formel](bayes-formel)
+* Next: [Bewegungsanalyse](bewegungsanalyse)

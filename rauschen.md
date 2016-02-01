@@ -8,6 +8,7 @@ Rauschen sind zusätzliche Störsignale, welche ein tatsächliches [Bild](bild) 
 ***
 
 * [Go to Overview](Home)
+* See also [Entscheidungstheorie](entscheidungstheorie)
 * See also [Laplace-Operator](laplace-operator)
 * See also [Salz-und-Pfeffer-Rauschen](salz-und-pfeffer-rauschen)
 * See also [Spektrale Bildeigenschaften](spektrale-bildeigenschaften)

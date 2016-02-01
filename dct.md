@@ -11,4 +11,4 @@ DCT steht für Diskrete [Kosinustransformation](kosinustransformation).
 * See also [JPEG](jpeg)
 * See also [MPEG](mpeg)
 * Previous: [Curvature](kruemmung)
-* Next: [DFT](dft)
+* Next: [Decision Theory](entscheidungstheorie)

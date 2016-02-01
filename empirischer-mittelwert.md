@@ -12,5 +12,5 @@ Empirischer Mittelwert ist der Durchschnitt aller [Pixel](pixel) eines [Bildes](
 * [Go to Overview](Home)
 * See also [Empirische Varianz](empirische-varianz)
 * See also [Rauschen](rauschen)
-* Previous: [Einheitlichkeitsvermutung](einheitlichkeitsvermutung)
+* Previous: [Einschränkungsgleichung des Optischen Flusses](einschraenkungsgleichung-des-optischen-flusses)
 * Next: [Empirische Varianz](empirische-varianz)
