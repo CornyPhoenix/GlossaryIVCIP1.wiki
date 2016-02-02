@@ -12,5 +12,6 @@ Kettencode ist ein gegen den Uhrzeigersinn formulierter Code, welcher die (Himme
 * [Go to Overview](Home)
 * See also [Gerade Linien in diskreter Darstellung](gerade-linien-in-diskreter-darstellung)
 * See also [k-Steigung und k-Krümmung](k-steigung-und-k-kruemmung)
+* See also [Regionen](regionen)
 * Previous: [Karhunen-Loève-Transformation](karhunen-lo-ve-transformation)
 * Next: [Kirsch-Operator](kirsch-operator)

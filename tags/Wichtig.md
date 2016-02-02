@@ -19,6 +19,7 @@
 * [Korrespondenzproblem](korrespondenzproblem)
 * [Mustererkennung](mustererkennung)
 * [Perzeptron](perzeptron)
+* [Shannons Abtasttheorem](shannons-abtasttheorem)
 * [Simple 2D Shape Features](simple-2d-shape-features)
 * [Supervised Learning](supervised-learning)
 * [Tiefpassfilter](tiefpassfilter)

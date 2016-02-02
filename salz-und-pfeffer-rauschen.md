@@ -11,4 +11,4 @@ Salz-und-Pfeffer-Rauschen ist ein [Rauschen](rauschen) welches Punkte und Linien
 
 * [Go to Overview](Home)
 * Previous: [Run-Length Encoding](lauflaengenkodierung)
-* Next: [Sampling](abtasten)
+* Next: [Schachbrett-Distanz](schachbrett-distanz)

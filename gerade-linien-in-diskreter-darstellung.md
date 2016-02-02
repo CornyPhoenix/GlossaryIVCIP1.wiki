@@ -10,5 +10,6 @@ Gerade Linien in diskreter Darstellung stellen eine Herausforderung dar, da diag
 ***
 
 * [Go to Overview](Home)
+* See also [Regionen](regionen)
 * Previous: [General Model vs. Appearance Model](general-model-vs-appearance-model)
 * Next: [Gouraud-Shading](gouraud-shading)

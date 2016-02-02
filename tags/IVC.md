@@ -1,6 +1,5 @@
 # Tag #IVC
 
-* [Abtasten](abtasten)
 * [Additive Farbmischung](additive-farbmischung)
 * [Affine Koordinaten-Transformationen](affine-koordinaten-transformationen)
 * [Antialiasing-Filter](antialiasing-filter)

@@ -15,4 +15,4 @@ Erosion trägt das Innere einer Form ab. Es entspricht einer *UND*-Operation mit
 * See also [Dilatation](dilatation)
 * See also [Morphologische Operationen](morphologische-operationen)
 * Previous: [Entscheidungstheorie](entscheidungstheorie)
-* Next: [Euklidischen Abstand](euklidischen-abstand)
+* Next: [Essentielle Matrix](essentielle-matrix)

@@ -90,6 +90,7 @@
 * [Entropie](entropie)
 * [Entscheidungstheorie](entscheidungstheorie)
 * [Erosion](erosion)
+* [Essentielle Matrix](essentielle-matrix)
 * [Euklidischen Abstand](euklidischen-abstand)
 * [Eulersche Formel](eulersche-formel)
 
@@ -154,6 +155,7 @@
 
 ***
 
+* [Kalman-Filter](kalman-filter)
 * [Kantenerkennung](kantenerkennung)
 * [Karhunen-Loève-Transformation](karhunen-lo-ve-transformation)
 * [Kettencode](kettencode)
@@ -231,6 +233,7 @@
 * [PCA](karhunen-lo-ve-transformation)
 * [Perspektische Projektionstransformation](perspektische-projektionstransformation)
 * [Perspektivische Projektionsgeometrie](perspektivische-projektionsgeometrie)
+* [Perzeptron](perzeptron)
 * [Photometrische Oberflächeneigenschaften](photometrische-oberflaecheneigenschaften)
 * [Pixel](pixel)
 * [Progressive Kodierung](progressive-kodierung)
@@ -267,7 +270,6 @@
 ***
 
 * [Salz-und-Pfeffer-Rauschen](salz-und-pfeffer-rauschen)
-* [Sampling](abtasten)
 * [Schachbrett-Distanz](schachbrett-distanz)
 * [Schärfen](schaerfen)
 * [Scharr-Operator](scharr-operator)
@@ -291,6 +293,7 @@
 * [Spektrale Bildeigenschaften](spektrale-bildeigenschaften)
 * [Spektrum](spektrum)
 * [Steigung](steigung)
+* [Supervised Learning](supervised-learning)
 * [Szene](szene)
 
 

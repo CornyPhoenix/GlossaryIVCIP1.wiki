@@ -3,6 +3,8 @@
 
 Optischer Fluss einer Bildsequenz ist das Vektorfeld der in die [Bildebene](bild) projizierten Geschwindigkeit von sichtbaren Punkten des Objektraumes im Bezugssystem der Abbildungsoptik.  
 
+![opticalflow](img/opticalflow.png)
+
 
 
 ***

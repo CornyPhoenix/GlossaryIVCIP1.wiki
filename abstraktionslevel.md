@@ -9,4 +9,4 @@ Abstraktionslevel bestehen aus Wissenslevel, algorithmischem Level und Implement
 
 * [Go to Overview](Home)
 * Previous: [Abstand](abstand)
-* Next: [Abtasten](abtasten)
+* Next: [Additive Farbmischung](additive-farbmischung)

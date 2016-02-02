@@ -9,5 +9,5 @@ Euklidischen Abstand ![D_E((i,j),(h,k)) = \sqrt{(i - h)^2 + (j - k)^2}](https://
 
 * [Go to Overview](Home)
 * See also [Abstand](abstand)
-* Previous: [Erosion](erosion)
+* Previous: [Essentielle Matrix](essentielle-matrix)
 * Next: [Eulersche Formel](eulersche-formel)

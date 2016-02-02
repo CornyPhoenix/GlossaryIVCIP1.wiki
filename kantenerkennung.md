@@ -16,5 +16,5 @@ Kantenerkennung beschreibt die Aufgabe, in einem [Bild](bild) Kanten eines [Obje
 * See also [Hough-Transformation](hough-transformation)
 * See also [Marr-Hildreth-Operator](marr-hildreth-operator)
 * See also [Maximum-Likelihood-Edge-Finding](maximum-likelihood-edge-finding)
-* Previous: [JPEG](jpeg)
+* Previous: [Kalman-Filter](kalman-filter)
 * Next: [Karhunen-Loève-Transformation](karhunen-lo-ve-transformation)

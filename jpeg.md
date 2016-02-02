@@ -12,4 +12,4 @@ JPEG ist ein [Bildformat](bildformate) und steht für „Joint Photographic Expe
 * See also [Verlustbehaftete Kompression](verlustbehaftete-kompression)
 * See also [YUV](yuv)
 * Previous: [Inverse Perspektivische Gleichungen](inverse-perspektivische-gleichungen)
-* Next: [Kantenerkennung](kantenerkennung)
+* Next: [Kalman-Filter](kalman-filter)

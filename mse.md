@@ -11,5 +11,6 @@ MSE (Minimum Squared Error) steht für den kleinsten quadratischen Fehler. Er wi
 * See also [Approximation](approximation)
 * See also [Bildrestauration](bildrestauration)
 * See also [Optimale Quantisierung](optimale-quantisierung)
+* See also [Perzeptron](perzeptron)
 * Previous: [MPEG-Kompression](mpeg)
 * Next: [Multimedia](multimedia)

@@ -10,6 +10,7 @@ Lauflängenkodierung speichert Informationen als Sammlung von Tupeln der Form (I
 ***
 
 * [Go to Overview](Home)
+* See also [Regionen](regionen)
 * See also [Verlustfreie Kompression](verlustfreie-kompression)
 * Previous: [Laplacian of Gaussian](laplacian-of-gaussian)
 * Next: [Lochkamera](lochkamera)
